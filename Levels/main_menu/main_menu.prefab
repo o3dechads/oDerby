@@ -168,12 +168,84 @@
                     "$type": "EditorEntitySortComponent",
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
-                        "Entity_[1370859868003]"
+                        "Entity_[1370859868003]",
+                        "Entity_[356845488283]"
                     ]
                 },
                 "Component_[9277695270015777859]": {
                     "$type": "EditorEntityIconComponent",
                     "Id": 9277695270015777859
+                },
+                "EditorScriptCanvasComponent": {
+                    "$type": "EditorScriptCanvasComponent",
+                    "Id": 6039967761881272410,
+                    "configuration": {
+                        "sourceHandle": {
+                            "id": "{6BC3FB1E-F028-5304-AB71-68C34D991469}",
+                            "path": "Assets/ScriptCanvas/SC_cursor.scriptcanvas"
+                        },
+                        "sourceName": "SC_cursor.scriptcanvas",
+                        "propertyOverrides": {
+                            "source": {
+                                "id": "{6BC3FB1E-F028-5304-AB71-68C34D991469}",
+                                "path": "Assets/ScriptCanvas/SC_cursor.scriptcanvas"
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "Entity_[356845488283]": {
+            "Id": "Entity_[356845488283]",
+            "Name": "canvas",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 267374777896990415
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12875427996484953350
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 12065216262836512391
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 11659076613855050389
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 15936263435615172961
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 2670527334694286309
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 8633088620853684456
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 12876905902200010688
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 14386515564596449353,
+                    "Parent Entity": "Entity_[1379449802595]"
+                },
+                "UiCanvasAssetRefComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 6373212413681955337,
+                    "m_template": {
+                        "$type": "UiCanvasAssetRefComponent",
+                        "CanvasAssetRef": {
+                            "AssetPath": "assets/ui/main_menu.uicanvas"
+                        },
+                        "IsAutoLoad": true
+                    }
                 }
             }
         }
