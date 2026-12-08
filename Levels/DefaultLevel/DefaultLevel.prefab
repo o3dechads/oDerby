@@ -3,6 +3,28 @@
         "Id": "Entity_[1146574390643]",
         "Name": "Level",
         "Components": {
+            "AZ::Render::EditorDiffuseGlobalIlluminationComponent": {
+                "$type": "AZ::Render::EditorDiffuseGlobalIlluminationComponent",
+                "Id": 2098258829127571517,
+                "Controller": {
+                    "Configuration": {
+                        "QualityLevel": 1
+                    }
+                }
+            },
+            "AZ::Render::EditorSpecularReflectionsComponent": {
+                "$type": "AZ::Render::EditorSpecularReflectionsComponent",
+                "Id": 14517155175102744196,
+                "Controller": {
+                    "Configuration": {
+                        "SSR": {
+                            "Options": {
+                                "Enable": true
+                            }
+                        }
+                    }
+                }
+            },
             "Component_[10641544592923449938]": {
                 "$type": "EditorInspectorComponent",
                 "Id": 10641544592923449938
@@ -99,11 +121,6 @@
                     "Id": 7892834440890947578,
                     "Parent Entity": "Entity_[1180934129011]",
                     "Transform Data": {
-                        "Translate": [
-                            0.0,
-                            0.0,
-                            13.487043380737305
-                        ],
                         "Rotate": [
                             -76.1310043334961,
                             -0.8469989895820618,
@@ -218,70 +235,6 @@
                 }
             }
         },
-        "Entity_[1163754259827]": {
-            "Id": "Entity_[1163754259827]",
-            "Name": "Camera",
-            "Components": {
-                "Component_[11895140916889160460]": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 11895140916889160460
-                },
-                "Component_[16880285896855930892]": {
-                    "$type": "{CA11DA46-29FF-4083-B5F6-E02C3A8C3A3D} EditorCameraComponent",
-                    "Id": 16880285896855930892,
-                    "Controller": {
-                        "Configuration": {
-                            "Field of View": 55.0
-                        }
-                    }
-                },
-                "Component_[17187464423780271193]": {
-                    "$type": "EditorLockComponent",
-                    "Id": 17187464423780271193
-                },
-                "Component_[17495696818315413311]": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 17495696818315413311
-                },
-                "Component_[18086214374043522055]": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 18086214374043522055,
-                    "Parent Entity": "Entity_[1176639161715]",
-                    "Transform Data": {
-                        "Translate": [
-                            -2.3000001907348633,
-                            -3.9368600845336914,
-                            1.0
-                        ],
-                        "Rotate": [
-                            -2.050307512283325,
-                            1.9552897214889526,
-                            -43.623355865478516
-                        ]
-                    }
-                },
-                "Component_[2654521436129313160]": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 2654521436129313160
-                },
-                "Component_[5265045084611556958]": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 5265045084611556958
-                },
-                "Component_[7169798125182238623]": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 7169798125182238623
-                },
-                "Component_[8866210352157164042]": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 8866210352157164042
-                },
-                "Component_[9129253381063760879]": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 9129253381063760879
-                }
-            }
-        },
         "Entity_[1176639161715]": {
             "Id": "Entity_[1176639161715]",
             "Name": "Atom Default Environment",
@@ -325,8 +278,8 @@
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
                         "Entity_[1180934129011]",
-                        "Entity_[1163754259827]",
-                        "Entity_[1159459292531]"
+                        "Entity_[1159459292531]",
+                        "Instance_[500214662691]/ContainerEntity"
                     ]
                 },
                 "Component_[9277695270015777859]": {
@@ -431,6 +384,18 @@
                     "Id": 931091830724002070
                 }
             }
+        }
+    },
+    "Instances": {
+        "Instance_[500214662691]": {
+            "Source": "Prefabs/Player.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../Entity_[1176639161715]"
+                }
+            ]
         }
     }
 }
