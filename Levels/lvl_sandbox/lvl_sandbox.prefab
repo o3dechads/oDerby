@@ -3,28 +3,6 @@
         "Id": "Entity_[1146574390643]",
         "Name": "Level",
         "Components": {
-            "AZ::Render::EditorDiffuseGlobalIlluminationComponent": {
-                "$type": "AZ::Render::EditorDiffuseGlobalIlluminationComponent",
-                "Id": 2098258829127571517,
-                "Controller": {
-                    "Configuration": {
-                        "QualityLevel": 1
-                    }
-                }
-            },
-            "AZ::Render::EditorSpecularReflectionsComponent": {
-                "$type": "AZ::Render::EditorSpecularReflectionsComponent",
-                "Id": 14517155175102744196,
-                "Controller": {
-                    "Configuration": {
-                        "SSR": {
-                            "Options": {
-                                "Enable": true
-                            }
-                        }
-                    }
-                }
-            },
             "Component_[10641544592923449938]": {
                 "$type": "EditorInspectorComponent",
                 "Id": 10641544592923449938
@@ -71,8 +49,8 @@
             },
             "LocalViewBookmarkComponent": {
                 "$type": "LocalViewBookmarkComponent",
-                "Id": 15646370697722364603,
-                "LocalBookmarkFileName": "Default_16934136868968486.setreg"
+                "Id": 8180115046653336330,
+                "LocalBookmarkFileName": "lvl_sandbox_17967130796564247.setreg"
             }
         }
     },
@@ -121,6 +99,11 @@
                     "Id": 7892834440890947578,
                     "Parent Entity": "Entity_[1180934129011]",
                     "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            0.0,
+                            13.487043380737305
+                        ],
                         "Rotate": [
                             -76.1310043334961,
                             -0.8469989895820618,
@@ -237,7 +220,7 @@
         },
         "Entity_[1176639161715]": {
             "Id": "Entity_[1176639161715]",
-            "Name": "Atom Default Environment",
+            "Name": "Environment",
             "Components": {
                 "Component_[10757302973393310045]": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
@@ -279,7 +262,7 @@
                     "Child Entity Order": [
                         "Entity_[1180934129011]",
                         "Entity_[1159459292531]",
-                        "Instance_[500214662691]/ContainerEntity"
+                        "Instance_[821291731104]/ContainerEntity"
                     ]
                 },
                 "Component_[9277695270015777859]": {
@@ -387,7 +370,7 @@
         }
     },
     "Instances": {
-        "Instance_[500214662691]": {
+        "Instance_[821291731104]": {
             "Source": "Prefabs/Player.prefab",
             "Patches": [
                 {
