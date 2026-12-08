@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "O3DE": {
+      "type": "http",
+      "url": "http://127.0.0.1:9066/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[Bb]uild/
+[Cc]ache/
+[Uu]ser/
+.vscode/
+[Uu]ser_test*/
+[Ii]nstall
+_savebackup/
+CMakeUserPresets.json

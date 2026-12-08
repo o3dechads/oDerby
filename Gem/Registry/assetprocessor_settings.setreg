@@ -1,0 +1,18 @@
+{
+    "Amazon": {
+        "AssetProcessor": {
+            "Settings": {
+                "ScanFolder oDerby/Assets": {
+                    "watch": "@GEMROOT:oDerby@/Assets",
+                    "recursive": 1,
+                    "order": 101
+                },
+                "ScanFolder oDerby/Registry": {
+                    "watch": "@GEMROOT:oDerby@/Registry",
+                    "recursive": 1,
+                    "order": 102
+                }
+            }
+        }
+    }
+}

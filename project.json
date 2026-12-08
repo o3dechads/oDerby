@@ -1,0 +1,47 @@
+{
+    "project_name": "oDerby",
+    "version": "1.0.0",
+    "project_id": "{CEECBF18-E72D-4873-943A-F5A2B7D3D6D3}",
+    "origin": "The primary repo for oDerby goes here: i.e. http://www.mydomain.com",
+    "license": "What license oDerby uses goes here: i.e. https://opensource.org/licenses/Apache-2.0 Or https://opensource.org/licenses/MIT etc.",
+    "display_name": "oDerby",
+    "summary": "A short description of oDerby.",
+    "canonical_tags": [
+        "Project"
+    ],
+    "user_tags": [
+        "oDerby"
+    ],
+    "icon_path": "preview.png",
+    "engine": "o3de",
+    "external_subdirectories": [
+        "Gem"
+    ],
+    "restricted": "oDerby",
+    "gem_names": [
+        "oDerby",
+        "Atom",
+        "AudioSystem",
+        "CameraFramework",
+        "DebugDraw",
+        "DiffuseProbeGrid",
+        "EditorPythonBindings",
+        "EMotionFX",
+        "GameState",
+        "ImGui",
+        "LandscapeCanvas",
+        "LyShine",
+        "MiniAudio",
+        "PhysX5",
+        "PrimitiveAssets",
+        "PrefabBuilder",
+        "SaveData",
+        "ScriptCanvasPhysics",
+        "ScriptEvents",
+        "StartingPointInput",
+        "TextureAtlas",
+        "WhiteBox",
+        "RemoteTools"
+    ],
+    "engine_version": "2.8.0"
+}
