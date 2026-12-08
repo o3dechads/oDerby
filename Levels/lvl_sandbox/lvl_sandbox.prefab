@@ -3,6 +3,28 @@
         "Id": "Entity_[1146574390643]",
         "Name": "Level",
         "Components": {
+            "AZ::Render::EditorDiffuseGlobalIlluminationComponent": {
+                "$type": "AZ::Render::EditorDiffuseGlobalIlluminationComponent",
+                "Id": 1385738952365098937,
+                "Controller": {
+                    "Configuration": {
+                        "QualityLevel": 1
+                    }
+                }
+            },
+            "AZ::Render::EditorSpecularReflectionsComponent": {
+                "$type": "AZ::Render::EditorSpecularReflectionsComponent",
+                "Id": 2126667338169262282,
+                "Controller": {
+                    "Configuration": {
+                        "SSR": {
+                            "Options": {
+                                "Enable": true
+                            }
+                        }
+                    }
+                }
+            },
             "Component_[10641544592923449938]": {
                 "$type": "EditorInspectorComponent",
                 "Id": 10641544592923449938
@@ -268,6 +290,28 @@
                 "Component_[9277695270015777859]": {
                     "$type": "EditorEntityIconComponent",
                     "Id": 9277695270015777859
+                },
+                "SimpleStateComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 16042713514152142173,
+                    "m_template": {
+                        "$type": "SimpleStateComponent",
+                        "InitialStateName": "Play",
+                        "States": [
+                            {
+                                "Name": "Play",
+                                "EntityIds": [
+                                    "Entity_[1176639161715]"
+                                ]
+                            },
+                            {
+                                "Name": "Pause",
+                                "EntityIds": [
+                                    "Entity_[1176639161715]"
+                                ]
+                            }
+                        ]
+                    }
                 }
             }
         },
