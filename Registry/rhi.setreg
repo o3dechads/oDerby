@@ -1,0 +1,15 @@
+{
+    "O3DE": {
+        "Atom": {
+            "RHI": {
+                "FactoryManager": {
+                    "factoriesPriority": [
+                        "Vulkan",
+                        "DX12"
+                    ]
+                }
+            },
+            "rhi-device-validation": "disable"
+        }
+    }
+}

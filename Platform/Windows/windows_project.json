@@ -1,3 +1,11 @@
 {
-  "Tags": ["Windows"]
+    "Tags": [
+        "Windows"
+    ],
+    "windows_settings": {
+        "graphics": {
+            "graphicsAPI": "Vulkan",
+            "validationMode": 0
+        }
+    }
 }
