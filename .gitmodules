@@ -7,3 +7,6 @@
 [submodule "Submodules/O3deUtils_Misc"]
 	path = Submodules/O3deUtils_Misc
 	url = https://github.com/ChristianHinkle/O3deUtils_Misc.git
+[submodule "Submodules/AtomUtils_Core"]
+	path = Submodules/AtomUtils_Core
+	url = https://github.com/ChristianHinkle/AtomUtils_Core.git

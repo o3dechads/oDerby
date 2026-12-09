@@ -15,6 +15,7 @@
   "icon_path": "preview.png",
   "engine": "o3de",
   "external_subdirectories": [
+    "Submodules/AtomUtils_Core",
     "Submodules/CppUtilsO3deGem",
     "Submodules/O3deUtils_Core",
     "Submodules/O3deUtils_Misc",
@@ -24,6 +25,7 @@
   "gem_names": [
     "oDerby",
     "Atom",
+    "AtomUtils_Core",
     "AudioSystem",
     "CameraFramework",
     "DebugDraw",
