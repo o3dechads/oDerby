@@ -1,5 +1,5 @@
 {
-   "O3DE": {
+    "O3DE": {
         "Autoexec": {
             "ConsoleCommands": {
                 "LoadLevel": "main_menu"

@@ -1,32 +1,29 @@
 
-#include <AzCore/Memory/SystemAllocator.h>
 #include <AzCore/Module/Module.h>
-
-#include "oDerbySystemComponent.h"
-
-#include <oDerby/oDerbyTypeIds.h>
+#include <AzCore/Memory/SystemAllocator.h>
+#include <oDerbyTypeIds.h>
+#include <Source/oDerbySystemComponent.h>
+#include <Source/AutoGen/AutoComponentTypes.h>
 
 namespace oDerby
 {
-    class oDerbyModule
-        : public AZ::Module
+    class oDerbyModule : public AZ::Module
     {
     public:
         AZ_RTTI(oDerbyModule, oDerbyModuleTypeId, AZ::Module);
         AZ_CLASS_ALLOCATOR(oDerbyModule, AZ::SystemAllocator);
 
         oDerbyModule()
-            : AZ::Module()
         {
-            // Push results of [MyComponent]::CreateDescriptor() into m_descriptors here.
             m_descriptors.insert(m_descriptors.end(), {
                 oDerbySystemComponent::CreateDescriptor(),
-            });
+                }
+            );
+
+            // Create descriptors for our auto-components. Important: These are supposed to be the last descriptors added.
+            CreateComponentDescriptors(m_descriptors);
         }
 
-        /**
-         * Add required SystemComponents to the SystemEntity.
-         */
         AZ::ComponentTypeList GetRequiredSystemComponents() const override
         {
             return AZ::ComponentTypeList{
@@ -34,7 +31,7 @@ namespace oDerby
             };
         }
     };
-}// namespace oDerby
+}
 
 #if defined(O3DE_GEM_NAME)
 AZ_DECLARE_MODULE_CLASS(AZ_JOIN(Gem_, O3DE_GEM_NAME), oDerby::oDerbyModule)

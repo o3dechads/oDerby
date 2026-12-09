@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+
+<Component
+    Name="PlaceholderMultiplayerComponent"
+    Namespace="oDerby"
+    OverrideComponent="true"
+    OverrideController="true"
+    OverrideInclude="Source/Components/PlaceholderMultiplayerComponent.h"
+    Description=""
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+</Component>

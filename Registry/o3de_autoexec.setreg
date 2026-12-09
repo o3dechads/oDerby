@@ -1,0 +1,18 @@
+{
+    "O3DE": {
+        "Autoexec": {
+            "ConsoleCommands": {
+                // Automatic commands from the MinimalProject's game.cfg file: Enable warnings when asset loads take longer than the given millisecond threshold.
+                "cl_assetLoadWarningEnable": true,
+                "cl_assetLoadWarningMsThreshold": 100,
+
+                // Disable VSync by default.
+                "vsync_interval": 0,
+                // Ensure that max FPS is disabled by default. @Christian: TODO: [settings] This seems to be having no effect for some
+                // reason. The default value of the engine is already `-1` so it's not a problem for us. But if you set it to `30` for example, there is
+                // no change when testing it. The VSync setting above is working, however.
+                "sys_MaxFPS": -1
+            }
+        }
+    }
+}
