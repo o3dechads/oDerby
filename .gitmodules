@@ -1,0 +1,9 @@
+[submodule "Submodules/CppUtilsO3deGem"]
+	path = Submodules/CppUtilsO3deGem
+	url = https://github.com/ChristianHinkle/CppUtilsO3deGem.git
+[submodule "Submodules/O3deUtils_Core"]
+	path = Submodules/O3deUtils_Core
+	url = https://github.com/ChristianHinkle/O3deUtils_Core.git
+[submodule "Submodules/O3deUtils_Misc"]
+	path = Submodules/O3deUtils_Misc
+	url = https://github.com/ChristianHinkle/O3deUtils_Misc.git
