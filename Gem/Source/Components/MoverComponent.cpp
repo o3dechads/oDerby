@@ -136,4 +136,9 @@ namespace oDerby
     {
         TickGameplay(deltaTime);
     }
+
+    int MoverComponent::GetTickOrder()
+    {
+        return AZ::ComponentTickBus::TICK_GAME;
+    }
 }
