@@ -3,4 +3,6 @@
 set(FILES)
 
 list(APPEND FILES
+    Source/Client/Input/ClientMoverInputInjector.h
+    Source/Client/Input/ClientMoverInputInjector.cpp
 )

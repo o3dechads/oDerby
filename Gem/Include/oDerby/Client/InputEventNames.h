@@ -7,4 +7,7 @@
 
 namespace oDerby::InputEventNames
 {
+    constexpr char MoveForwardAxis[] = "MoveForwardAxis";
+    constexpr char MoveRightAxis[] = "MoveRightAxis";
+    constexpr char Jump[] = "Jump";
 }

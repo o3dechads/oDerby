@@ -41,7 +41,8 @@
                 "$type": "EditorEntitySortComponent",
                 "Id": 14126657869720434043,
                 "Child Entity Order": [
-                    "Entity_[1176639161715]"
+                    "Entity_[1176639161715]",
+                    "Instance_[387830148158]/ContainerEntity"
                 ]
             },
             "Component_[15230859088967841193]": {
@@ -111,7 +112,7 @@
                     "Controller": {
                         "Configuration": {
                             "Intensity": 1.0,
-                            "CameraEntityId": "Instance_[821291731104]/Entity_[805157340707]",
+                            "CameraEntityId": "",
                             "ShadowFilterMethod": 1
                         }
                     }
@@ -175,41 +176,48 @@
                 },
                 "Component_[5679760548946028854]": {
                     "$type": "EditorDisabledCompositionComponent",
-                    "Id": 5679760548946028854
+                    "Id": 5679760548946028854,
+                    "DisabledComponents": {
+                        "SimpleStateComponent": {
+                            "$type": "GenericComponentWrapper",
+                            "Id": 16042713514152142173,
+                            "m_template": {
+                                "$type": "SimpleStateComponent",
+                                "InitialStateName": "Play",
+                                "States": [
+                                    {
+                                        "Name": "Play",
+                                        "EntityIds": [
+                                            "Entity_[1176639161715]"
+                                        ]
+                                    },
+                                    {
+                                        "Name": "Pause",
+                                        "EntityIds": [
+                                            "Entity_[1176639161715]"
+                                        ]
+                                    }
+                                ]
+                            }
+                        }
+                    }
                 },
                 "Component_[5855590796136709437]": {
                     "$type": "EditorEntitySortComponent",
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
                         "Entity_[1180934129011]",
-                        "Instance_[821291731104]/ContainerEntity"
+                        "Entity_[413632705939]"
                     ]
                 },
                 "Component_[9277695270015777859]": {
                     "$type": "EditorEntityIconComponent",
                     "Id": 9277695270015777859
                 },
-                "SimpleStateComponent": {
-                    "$type": "GenericComponentWrapper",
-                    "Id": 16042713514152142173,
-                    "m_template": {
-                        "$type": "SimpleStateComponent",
-                        "InitialStateName": "Play",
-                        "States": [
-                            {
-                                "Name": "Play",
-                                "EntityIds": [
-                                    "Entity_[1176639161715]"
-                                ]
-                            },
-                            {
-                                "Name": "Pause",
-                                "EntityIds": [
-                                    "Entity_[1176639161715]"
-                                ]
-                            }
-                        ]
-                    }
+                "EditorCommentComponent": {
+                    "$type": "EditorCommentComponent",
+                    "Id": 15443344588289110544,
+                    "Configuration": "@Christian: Idk what this \"Simple State\" component is for, but it is causing an annoying assertion on activate, so I have disabled it for now. TODO: Ask @P-Rose about this, or delete it, or look into whether it's important to keep / fix it the right way.\n\nAssertion output:\n> Environment: ApplyEffectiveActiveState called from invalid state 3. Only Init or Active are valid; the activation layer must settle before applying."
                 }
             }
         },
@@ -310,16 +318,140 @@
                     "Id": 931091830724002070
                 }
             }
+        },
+        "Entity_[413632705939]": {
+            "Id": "Entity_[413632705939]",
+            "Name": "FloorMesh",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 3190802542324734777,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 284301017
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 8355296629177486651
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 1109293132582443642
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 1608047458787000750
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 14751451815716578187
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 7878937872749773395
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 12370303976851552685
+                },
+                "EditorMeshColliderComponent": {
+                    "$type": "EditorMeshColliderComponent",
+                    "Id": 151954440545551531,
+                    "ColliderConfiguration": {
+                        "Simulated": false,
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "_Box_1x1__1__MiddleGrey__physNone"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "PhysicsAsset": {
+                            "Asset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 858390244
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.pxmesh"
+                            },
+                            "Configuration": {
+                                "Scale": [
+                                    12.0,
+                                    12.0,
+                                    1.0
+                                ],
+                                "PhysicsAsset": {
+                                    "assetId": {
+                                        "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                        "subId": 858390244
+                                    },
+                                    "loadBehavior": "QueueLoad",
+                                    "assetHint": "objects/_primitives/_box_1x1.fbx.pxmesh"
+                                }
+                            }
+                        },
+                        "HasNonUniformScale": true
+                    },
+                    "HasNonUniformScale": true
+                },
+                "EditorNonUniformScaleComponent": {
+                    "$type": "EditorNonUniformScaleComponent",
+                    "Id": 11750489347151497603,
+                    "NonUniformScale": [
+                        12.0,
+                        12.0,
+                        1.0
+                    ]
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1826905582002779670
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 7246650361889122160
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 9879066911557559588
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 6880691656458574169
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 2909294727232020931,
+                    "Parent Entity": "Entity_[1176639161715]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            0.0,
+                            -4.145528316497803
+                        ]
+                    }
+                }
+            }
         }
     },
     "Instances": {
-        "Instance_[821291731104]": {
+        "Instance_[387830148158]": {
             "Source": "Prefabs/Player.prefab",
             "Patches": [
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../Entity_[1176639161715]"
+                    "value": "../Entity_[1146574390643]"
                 }
             ]
         }

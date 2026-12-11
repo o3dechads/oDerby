@@ -2,9 +2,10 @@
     "O3DE": {
         "Autoexec": {
             "ConsoleCommands": {
-                "editorsv_clientserver": true,
-                "editorsv_enabled": true,
-                "editorsv_hidden": true
+                // Uncomment to enable multiplayer code to work correctly in editor (hosts the unified editor build as a server):
+                //"editorsv_clientserver": true,
+                //"editorsv_enabled": true,
+                //"editorsv_hidden": true
             }
         }
     }
