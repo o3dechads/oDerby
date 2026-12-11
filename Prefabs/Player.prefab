@@ -106,6 +106,49 @@
                 }
             }
         },
+        "Entity_[405399622060]": {
+            "Id": "Entity_[405399622060]",
+            "Name": "QueryOrigin",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 3430982532399403022
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 16976758808984691565
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 9648430088223161028
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 17186601841434486705
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 14081976844719461560
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 15620795019209803373
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 4314520164940676862
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 16973932512390798115
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 9811762935619109851,
+                    "Parent Entity": "Entity_[508804597283]"
+                }
+            }
+        },
         "Entity_[500086558265]": {
             "Id": "Entity_[500086558265]",
             "Name": "Mesh",
@@ -160,7 +203,14 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 11143872250089315378,
-                    "Parent Entity": "Entity_[508804597283]"
+                    "Parent Entity": "Entity_[508804597283]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            0.0,
+                            0.5
+                        ]
+                    }
                 }
             }
         },
@@ -188,7 +238,8 @@
                     "Child Entity Order": [
                         "Entity_[805157340707]",
                         "Entity_[1028495640099]",
-                        "Entity_[500086558265]"
+                        "Entity_[500086558265]",
+                        "Entity_[405399622060]"
                     ]
                 },
                 "EditorInspectorComponent": {
@@ -222,7 +273,8 @@
                     "$type": "GenericComponentWrapper",
                     "Id": 5169172893871948451,
                     "m_template": {
-                        "$type": "MoverComponent"
+                        "$type": "MoverComponent",
+                        "QueryOriginEntityRef": "Entity_[405399622060]"
                     }
                 },
                 "TransformComponent": {
@@ -275,7 +327,14 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 223783024769305783,
-                    "Parent Entity": "Entity_[508804597283]"
+                    "Parent Entity": "Entity_[508804597283]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            -5.0,
+                            2.0
+                        ]
+                    }
                 }
             }
         }

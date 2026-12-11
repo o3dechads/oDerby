@@ -15,7 +15,7 @@ namespace oDerby
         {
             serializeContext->Class<MyExperimentComponent, AZ::Component>()
                 ->Version(1)
-                ->Field("MyEntity", &MyExperimentComponent::m_myEntity);
+                ->Field("MyEntity", &MyExperimentComponent::m_myEntity)
                 ;
 
             if (AZ::EditContext* editContext = serializeContext->GetEditContext())

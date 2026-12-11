@@ -2,9 +2,14 @@
 #include <Source/Components/MoverComponent.h>
 
 #include <AzCore/Debug/Trace.h>
+#include <AzCore/Serialization/SerializeContext.h>
+#include <AzCore/Serialization/EditContext.h>
+#include <AzCore/RTTI/BehaviorContext.h>
 #include <O3deUtils/Core/AzCoreUtils.h>
 #include <O3deUtils/Core/AzCoreUtils.inl>
 #include <AzCore/Component/TransformBus.h>
+#include <AzFramework/Physics/Common/PhysicsSceneQueries.h>
+#include <AzFramework/Physics/PhysicsScene.h>
 
 namespace
 {
@@ -25,6 +30,7 @@ namespace oDerby
         {
             serializeContext->Class<MoverComponent, AZ::Component>()
                 ->Version(1)
+                ->Field("QueryOriginEntityRef", &MoverComponent::m_queryOriginEntityRef)
                 ;
 
             if (AZ::EditContext* editContext = serializeContext->GetEditContext())
@@ -34,8 +40,16 @@ namespace oDerby
                     ->Attribute(AZ::Edit::Attributes::Category, "ComponentCategory")
                     ->Attribute(AZ::Edit::Attributes::Icon, "Icons/Components/Component_Placeholder.svg")
                     ->Attribute(AZ::Edit::Attributes::AppearsInAddComponentMenu, AZ_CRC_CE("Game"))
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "Query Origin Entity Ref", "")
                     ;
             }
+        }
+
+        if (AZ::BehaviorContext* behaviorContext = azrtti_cast<AZ::BehaviorContext*>(context))
+        {
+            behaviorContext->Class<MoverComponent>("MoverComponent Group")
+                ->Attribute(AZ::Script::Attributes::Category, "oDerby Gem Group")
+                ;
         }
     }
 
@@ -71,7 +85,7 @@ namespace oDerby
 
     void MoverComponent::TickGameplay(float deltaTime) const
     {
-        // Log current net input values.
+        // Log current gameplay input values.
         if (oDerby_moverComponent_enableInputLogs)
         {
             AZStd::fixed_string<256> logString;
@@ -102,14 +116,71 @@ namespace oDerby
 
         // Now, actually move the entity.
 
-        AZ::Vector2 netMoveAxisInputVector = AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
+        //const AZ::Vector3 trackForwardDir = AZ::Vector3::CreateAxisY(1);
+
+        // Initial writing of kinematic movement physics, very rough, very undocumented, very not handling edge cases, etc.:
+
+        AZ::Vector2 moveAxisInputVector = AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
         constexpr float maxMoveSpeed = 4.f;
 
-        AZ::Vector3 velocity = AZ::Vector3(netMoveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
+        const AZ::Vector3 velocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
+        const AZ::Vector3 displacement = velocity * deltaTime;
 
+        // Start the ground scene cast at where we will be displaced in this tick.
+        const AZ::Vector3 currentQueryOrigin = GetQueryOrigin() + displacement;
+        const AZ::Vector3 downDir = AZ::Vector3::CreateAxisZ(-1);
+        constexpr float groundRayCastDistance = 100.f;
+
+        AzPhysics::RayCastRequest groundRayCastRequest;
+        groundRayCastRequest.m_start = currentQueryOrigin;
+        groundRayCastRequest.m_direction = downDir;
+        groundRayCastRequest.m_distance = groundRayCastDistance;
+        groundRayCastRequest.m_collisionGroup = AzPhysics::CollisionGroup::All;
+        groundRayCastRequest.m_queryType = AzPhysics::SceneQuery::QueryType::Static;
+        groundRayCastRequest.m_filterCallback =
+            [selfEntityId = GetEntityId()](const AzPhysics::SimulatedBody* body, const Physics::Shape* /*shape*/) -> AzPhysics::SceneQuery::QueryHitType
+            {
+                if (!body)
+                {
+                    return AzPhysics::SceneQuery::QueryHitType::Block;
+                }
+
+                if (body->GetEntityId() == selfEntityId)
+                {
+                    return AzPhysics::SceneQuery::QueryHitType::None;
+                }
+
+                return AzPhysics::SceneQuery::QueryHitType::Block;
+            };
+
+        AzPhysics::SceneInterface* sceneInterface = AZ::Interface<AzPhysics::SceneInterface>::Get();
+        if (!sceneInterface)
+        {
+            return;
+        }
+
+        AzPhysics::SceneHandle sceneHandle = sceneInterface->GetSceneHandle(AzPhysics::DefaultPhysicsSceneName);
+        if (sceneHandle == AzPhysics::InvalidSceneHandle)
+        {
+            return;
+        }
+
+        AzPhysics::SceneQueryHits hits = sceneInterface->QueryScene(sceneHandle, &groundRayCastRequest);
+
+        AZ_Assert(hits.m_hits.size() <= 1, "We only did not query for multiple hits.");
+        if (hits.m_hits.empty())
+        {
+            return;
+        }
+
+        AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
+
+        AZ::Vector3 hitPositionToCurrentQueryOriginDelta = hit.m_position - currentQueryOrigin;
+
+        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with displacement applied.
         AZ::Vector3 currentTranslation{};
         AZ::TransformBus::EventResult(currentTranslation, GetEntityId(), &AZ::TransformBus::Events::GetWorldTranslation);
-        AZ::TransformBus::Event(GetEntityId(), &AZ::TransformBus::Events::SetWorldTranslation, currentTranslation + (velocity * deltaTime));
+        AZ::TransformBus::Event(GetEntityId(), &AZ::TransformBus::Events::SetWorldTranslation, currentTranslation + hitPositionToCurrentQueryOriginDelta + displacement);
     }
 
     float MoverComponent::GetMoveForwardAxis() const
@@ -130,6 +201,29 @@ namespace oDerby
     void MoverComponent::SetMoveRightAxis(float newValue)
     {
         m_localGameplayInputs.m_moveRightAxis = newValue;
+    }
+
+    AZ::Vector3 MoverComponent::GetQueryOrigin() const
+    {
+        if (m_queryOriginEntityRef.IsValid())
+        {
+            AZ::Vector3 queryOrigin{};
+            AZ::TransformBus::EventResult(queryOrigin, m_queryOriginEntityRef, &AZ::TransformBus::Events::GetWorldTranslation);
+            return queryOrigin;
+        }
+
+        {
+            AZStd::fixed_string<128> logString;
+
+            logString += __func__;
+            logString += ": Query location entity ref ID is invalid. Falling back on current entity's location.";
+
+            AZLOG_INFO(logString.data());
+        }
+
+        AZ::Vector3 currentTranslation{};
+        AZ::TransformBus::EventResult(currentTranslation, GetEntityId(), &AZ::TransformBus::Events::GetWorldTranslation);
+        return currentTranslation;
     }
 
     void MoverComponent::OnTick(float deltaTime, [[maybe_unused]] AZ::ScriptTimePoint time)

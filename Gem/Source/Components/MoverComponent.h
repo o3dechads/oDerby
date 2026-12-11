@@ -5,11 +5,6 @@
 #include <oDerby/MoverInterface.h>
 #include <AzCore/Component/TickBus.h>
 
-namespace Multiplayer
-{
-    class NetworkCharacterComponentController;
-}
-
 namespace oDerby
 {
     //! @class MoverComponent
@@ -50,6 +45,8 @@ namespace oDerby
         void SetMoveRightAxis(float newValue) override;
         //! @}
 
+        AZ::Vector3 GetQueryOrigin() const;
+
     private:
 
         //! AZ::TickBus::Handler overrides.
@@ -59,6 +56,8 @@ namespace oDerby
         //! @}
 
     private:
+
+        AZ::EntityId m_queryOriginEntityRef;
 
         //! @brief Local values that will determine the gameplay of this component whenever ticked.
         struct
