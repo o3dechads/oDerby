@@ -12,4 +12,10 @@ list(APPEND FILES
     Source/Components/PlaceholderMultiplayerComponentController.cpp
     Source/Components/MyExperimentComponent.h
     Source/Components/MyExperimentComponent.cpp
+    Source/Components/MoverComponent.h
+    Source/Components/MoverComponent.cpp
+    Source/Components/MoverNetworkInputComponent.h
+    Source/Components/MoverNetworkInputComponent.cpp
+    Source/Components/MoverClientInputInjectorComponent.h
+    Source/Components/MoverClientInputInjectorComponent.cpp
 )

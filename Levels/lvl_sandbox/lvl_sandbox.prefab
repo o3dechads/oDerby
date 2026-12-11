@@ -73,6 +73,25 @@
                 "$type": "LocalViewBookmarkComponent",
                 "Id": 8180115046653336330,
                 "LocalBookmarkFileName": "lvl_sandbox_17967130796564247.setreg"
+            },
+            "Multiplayer::SimplePlayerSpawnerComponent": {
+                "$type": "GenericComponentWrapper",
+                "Id": 1077928337379699806,
+                "m_template": {
+                    "$type": "Multiplayer::SimplePlayerSpawnerComponent",
+                    "PlayerSpawnable": {
+                        "Spawnable": {
+                            "assetId": {
+                                "guid": "{13BAFCBF-6669-5E4E-B3B0-8610349B2C01}",
+                                "subId": 738868766
+                            },
+                            "assetHint": "prefabs/player.network.spawnable"
+                        }
+                    },
+                    "SpawnPoints": [
+                        "Entity_[945089964089]"
+                    ]
+                }
             }
         }
     },
@@ -111,7 +130,7 @@
                     "Controller": {
                         "Configuration": {
                             "Intensity": 1.0,
-                            "CameraEntityId": "Instance_[821291731104]/Entity_[805157340707]",
+                            "CameraEntityId": "",
                             "ShadowFilterMethod": 1
                         }
                     }
@@ -182,7 +201,8 @@
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
                         "Entity_[1180934129011]",
-                        "Instance_[821291731104]/ContainerEntity"
+                        "Entity_[413632705939]",
+                        "Entity_[945089964089]"
                     ]
                 },
                 "Component_[9277695270015777859]": {
@@ -310,18 +330,127 @@
                     "Id": 931091830724002070
                 }
             }
-        }
-    },
-    "Instances": {
-        "Instance_[821291731104]": {
-            "Source": "Prefabs/Player.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../Entity_[1176639161715]"
+        },
+        "Entity_[413632705939]": {
+            "Id": "Entity_[413632705939]",
+            "Name": "FloorMesh",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 3190802542324734777,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 284301017
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 8355296629177486651
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 1109293132582443642
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 1608047458787000750
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 14751451815716578187
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 7878937872749773395
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 12370303976851552685
+                },
+                "EditorNonUniformScaleComponent": {
+                    "$type": "EditorNonUniformScaleComponent",
+                    "Id": 11750489347151497603,
+                    "NonUniformScale": [
+                        12.0,
+                        12.0,
+                        1.0
+                    ]
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1826905582002779670
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 7246650361889122160
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 6880691656458574169
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 2909294727232020931,
+                    "Parent Entity": "Entity_[1176639161715]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            0.0,
+                            -4.145528316497803
+                        ]
+                    }
                 }
-            ]
+            }
+        },
+        "Entity_[945089964089]": {
+            "Id": "Entity_[945089964089]",
+            "Name": "SpawnPointA",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10433211645896643993
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12561116215983221784
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 5409903516854647081
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 10196641622699048551
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 17844141130227310319
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 2438853012180797750
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 5886742741533543865
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 876512703678517858
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11368315210390192044,
+                    "Parent Entity": "Entity_[1176639161715]"
+                }
+            }
         }
     }
 }

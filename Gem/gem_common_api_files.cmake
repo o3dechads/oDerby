@@ -9,4 +9,6 @@ list(APPEND FILES
     Include/oDerby/SettingsRegistryAccessors.h
     Include/oDerby/LevelNames.h
     Include/oDerby/MyExperimentInterface.h
+    Include/oDerby/MoverInterface.h
+    Include/oDerby/MoverNetworkInputInterface.h
 )

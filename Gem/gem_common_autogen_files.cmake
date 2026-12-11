@@ -22,4 +22,6 @@ list(APPEND FILES
 # Append our AutoGen xml files.
 list(APPEND FILES
     Source/AutoGen/PlaceholderMultiplayerComponent.AutoComponent.xml
+    Source/AutoGen/MoverNetworkInputComponent.AutoComponent.xml
+    Source/AutoGen/MoverClientInputInjectorComponent.AutoComponent.xml
 )

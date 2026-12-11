@@ -106,6 +106,64 @@
                 }
             }
         },
+        "Entity_[397779676342]": {
+            "Id": "Entity_[397779676342]",
+            "Name": "Mesh",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 8802461588287329134,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{F322592F-43BC-50E7-903C-CC231846093F}",
+                                    "subId": 276443623
+                                },
+                                "assetHint": "objects/_primitives/_cylinder_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 2692247330025984247
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 5802295742509270516
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 1068562723900678732
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 1430367691945002187
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 15421536451838237819
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 813767220652218042
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 9698668636663663680
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 16179608284632216676
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11858522905240280304,
+                    "Parent Entity": "Entity_[508804597283]"
+                }
+            }
+        },
         "Entity_[508804597283]": {
             "Id": "Entity_[508804597283]",
             "Name": "Player",
@@ -118,7 +176,7 @@
                 },
                 "EditorCharacterControllerComponent": {
                     "$type": "EditorCharacterControllerComponent",
-                    "Id": 3228070770748677485,
+                    "Id": 10951533425994390528,
                     "Configuration": {
                         "entityId": "",
                         "MaterialSlots": {
@@ -129,10 +187,6 @@
                             ]
                         }
                     }
-                },
-                "EditorCharacterGameplayComponent": {
-                    "$type": "EditorCharacterGameplayComponent",
-                    "Id": 13165520720699914354
                 },
                 "EditorDisabledCompositionComponent": {
                     "$type": "EditorDisabledCompositionComponent",
@@ -147,7 +201,8 @@
                     "Id": 13413298628285613244,
                     "Child Entity Order": [
                         "Entity_[805157340707]",
-                        "Entity_[1028495640099]"
+                        "Entity_[1028495640099]",
+                        "Entity_[397779676342]"
                     ]
                 },
                 "EditorInspectorComponent": {
@@ -170,10 +225,72 @@
                     "$type": "EditorVisibilityComponent",
                     "Id": 11830825466026466674
                 },
+                "InputConfigurationComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 14699643431003298449,
+                    "m_template": {
+                        "$type": "InputConfigurationComponent",
+                        "Input Event Bindings": {
+                            "assetId": {
+                                "guid": "{D6CEB08C-7F33-59E2-A631-BA42E5492369}"
+                            },
+                            "assetHint": "assets/input/ib_gameplay.inputbindings"
+                        }
+                    }
+                },
+                "MoverComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 3806487138761713409,
+                    "m_template": {
+                        "$type": "MoverComponent"
+                    }
+                },
+                "Multiplayer::LocalPredictionPlayerInputComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 8155822914959259516,
+                    "m_template": {
+                        "$type": "Multiplayer::LocalPredictionPlayerInputComponent"
+                    }
+                },
+                "Multiplayer::NetworkCharacterComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 14233919688631879078,
+                    "m_template": {
+                        "$type": "Multiplayer::NetworkCharacterComponent"
+                    }
+                },
+                "Multiplayer::NetworkTransformComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 16687623914980036109,
+                    "m_template": {
+                        "$type": "Multiplayer::NetworkTransformComponent"
+                    }
+                },
+                "NetBindComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 1904646534492360698,
+                    "m_template": {
+                        "$type": "NetBindComponent"
+                    }
+                },
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 16396198651694244670,
                     "Parent Entity": "ContainerEntity"
+                },
+                "oDerby::MoverClientInputInjectorComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 9743002947577657998,
+                    "m_template": {
+                        "$type": "oDerby::MoverClientInputInjectorComponent"
+                    }
+                },
+                "oDerby::MoverNetworkInputComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 16565644881103579501,
+                    "m_template": {
+                        "$type": "oDerby::MoverNetworkInputComponent"
+                    }
                 }
             }
         },
