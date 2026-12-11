@@ -10,4 +10,6 @@ list(APPEND FILES
     Source/Components/PlaceholderMultiplayerComponent.cpp
     Source/Components/PlaceholderMultiplayerComponentController.h
     Source/Components/PlaceholderMultiplayerComponentController.cpp
+    Source/Components/MyExperimentComponent.h
+    Source/Components/MyExperimentComponent.cpp
 )

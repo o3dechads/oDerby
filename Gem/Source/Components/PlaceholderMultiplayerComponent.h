@@ -28,3 +28,5 @@ namespace oDerby
         //! @}
     };
 }
+
+#include <Source/Components/PlaceholderMultiplayerComponentController.h>

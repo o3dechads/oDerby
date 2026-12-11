@@ -8,4 +8,5 @@ list(APPEND FILES
     Include/oDerbyTypeIds.h
     Include/oDerby/SettingsRegistryAccessors.h
     Include/oDerby/LevelNames.h
+    Include/oDerby/MyExperimentInterface.h
 )
