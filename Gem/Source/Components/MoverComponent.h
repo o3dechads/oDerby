@@ -3,6 +3,7 @@
 
 #include <AzCore/Component/Component.h>
 #include <oDerby/MoverInterface.h>
+#include <AzCore/Component/TickBus.h>
 
 namespace Multiplayer
 {
@@ -17,6 +18,7 @@ namespace oDerby
     class MoverComponent
         : public AZ::Component
         , protected MoverRequestBus::Handler
+        , private AZ::TickBus::Handler
     {
     public:
 
@@ -39,7 +41,7 @@ namespace oDerby
         void Deactivate() override;
         //! @}
 
-        //! MoverGameplayInputRequestBus::Handler overrides.
+        //! MoverRequestBus::Handler overrides.
         //! @{
         void TickGameplay(float deltaTime) const override;
         float GetMoveForwardAxis() const override;
@@ -48,7 +50,12 @@ namespace oDerby
         void SetMoveRightAxis(float newValue) override;
         //! @}
 
-        Multiplayer::NetworkCharacterComponentController& GetNetworkCharacterComponentControllerAsserted() const;
+    private:
+
+        //! AZ::TickBus::Handler overrides.
+        //! @{
+        void OnTick(float deltaTime, AZ::ScriptTimePoint time) override;
+        //! @}
 
     private:
 

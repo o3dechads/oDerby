@@ -41,7 +41,8 @@
                 "$type": "EditorEntitySortComponent",
                 "Id": 14126657869720434043,
                 "Child Entity Order": [
-                    "Entity_[1176639161715]"
+                    "Entity_[1176639161715]",
+                    "Instance_[387830148158]/ContainerEntity"
                 ]
             },
             "Component_[15230859088967841193]": {
@@ -73,25 +74,6 @@
                 "$type": "LocalViewBookmarkComponent",
                 "Id": 8180115046653336330,
                 "LocalBookmarkFileName": "lvl_sandbox_17967130796564247.setreg"
-            },
-            "Multiplayer::SimplePlayerSpawnerComponent": {
-                "$type": "GenericComponentWrapper",
-                "Id": 1077928337379699806,
-                "m_template": {
-                    "$type": "Multiplayer::SimplePlayerSpawnerComponent",
-                    "PlayerSpawnable": {
-                        "Spawnable": {
-                            "assetId": {
-                                "guid": "{13BAFCBF-6669-5E4E-B3B0-8610349B2C01}",
-                                "subId": 738868766
-                            },
-                            "assetHint": "prefabs/player.network.spawnable"
-                        }
-                    },
-                    "SpawnPoints": [
-                        "Entity_[945089964089]"
-                    ]
-                }
             }
         }
     },
@@ -201,8 +183,7 @@
                     "Id": 5855590796136709437,
                     "Child Entity Order": [
                         "Entity_[1180934129011]",
-                        "Entity_[413632705939]",
-                        "Entity_[945089964089]"
+                        "Entity_[413632705939]"
                     ]
                 },
                 "Component_[9277695270015777859]": {
@@ -408,49 +389,18 @@
                     }
                 }
             }
-        },
-        "Entity_[945089964089]": {
-            "Id": "Entity_[945089964089]",
-            "Name": "SpawnPointA",
-            "Components": {
-                "EditorDisabledCompositionComponent": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 10433211645896643993
-                },
-                "EditorEntityIconComponent": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 12561116215983221784
-                },
-                "EditorEntitySortComponent": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 5409903516854647081
-                },
-                "EditorInspectorComponent": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 10196641622699048551
-                },
-                "EditorLockComponent": {
-                    "$type": "EditorLockComponent",
-                    "Id": 17844141130227310319
-                },
-                "EditorOnlyEntityComponent": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 2438853012180797750
-                },
-                "EditorPendingCompositionComponent": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 5886742741533543865
-                },
-                "EditorVisibilityComponent": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 876512703678517858
-                },
-                "TransformComponent": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 11368315210390192044,
-                    "Parent Entity": "Entity_[1176639161715]"
+        }
+    },
+    "Instances": {
+        "Instance_[387830148158]": {
+            "Source": "Prefabs/Player.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../Entity_[1146574390643]"
                 }
-            }
+            ]
         }
     }
 }

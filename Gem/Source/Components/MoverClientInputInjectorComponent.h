@@ -1,7 +1,7 @@
 
 #pragma once
 
-#include <Source/AutoGen/MoverClientInputInjectorComponent.AutoComponent.h>
+#include <AzCore/Component/Component.h>
 #if AZ_TRAIT_CLIENT
 #include <Source/Client/Input/ClientMoverInputInjector.h>
 #endif // #if AZ_TRAIT_CLIENT
@@ -9,39 +9,31 @@
 namespace oDerby
 {
     //! @class MoverClientInputInjectorComponent
+    //! @brief Listens for local input events and injects values into the `MoverComponent` via the `MoverRequestBus`.
     class MoverClientInputInjectorComponent
-        : public MoverClientInputInjectorComponentBase
+        : public AZ::Component
     {
     public:
 
-        AZ_MULTIPLAYER_COMPONENT(oDerby::MoverClientInputInjectorComponent, s_moverClientInputInjectorComponentConcreteUuid, oDerby::MoverClientInputInjectorComponentBase);
+        AZ_COMPONENT_DECL(MoverClientInputInjectorComponent);
+
+        MoverClientInputInjectorComponent();
 
         //! Component descriptor interface.
         //! @{
         static void Reflect(AZ::ReflectContext* context);
+        static void GetProvidedServices(AZ::ComponentDescriptor::DependencyArrayType& provided);
+        static void GetIncompatibleServices(AZ::ComponentDescriptor::DependencyArrayType& incompatible);
         static void GetRequiredServices(AZ::ComponentDescriptor::DependencyArrayType& required);
         static void GetDependentServices(AZ::ComponentDescriptor::DependencyArrayType& dependent);
         //! @}
 
-        //! MoverClientInputInjectorComponentBase public overrides.
+    protected:
+
+        //! AZ::Component overrides.
         //! @{
-        void OnActivate(Multiplayer::EntityIsMigrating entityIsMigrating) override;
-        void OnDeactivate(Multiplayer::EntityIsMigrating entityIsMigrating) override;
-        //! @}
-    };
-
-    //! @class MoverClientInputInjectorComponentController
-    class MoverClientInputInjectorComponentController
-        : public MoverClientInputInjectorComponentControllerBase
-    {
-    public:
-
-        explicit MoverClientInputInjectorComponentController(MoverClientInputInjectorComponent& parent);
-
-        //! MoverClientInputInjectorComponentControllerBase public overrides.
-        //! @{
-        void OnActivate(Multiplayer::EntityIsMigrating entityIsMigrating) override;
-        void OnDeactivate(Multiplayer::EntityIsMigrating entityIsMigrating) override;
+        void Activate() override;
+        void Deactivate() override;
         //! @}
 
     private:

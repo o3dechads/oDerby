@@ -1,10 +1,10 @@
 
 #include <Source/Components/MoverComponent.h>
 
-#include <Multiplayer/Components/NetworkCharacterComponent.h>
 #include <AzCore/Debug/Trace.h>
 #include <O3deUtils/Core/AzCoreUtils.h>
 #include <O3deUtils/Core/AzCoreUtils.inl>
+#include <AzCore/Component/TransformBus.h>
 
 namespace
 {
@@ -41,15 +41,16 @@ namespace oDerby
 
     void MoverComponent::GetProvidedServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& provided)
     {
+        provided.push_back(AZ_CRC_CE("MoverComponent"));
     }
 
     void MoverComponent::GetIncompatibleServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& incompatible)
     {
+        incompatible.push_back(AZ_CRC_CE("MoverComponent"));
     }
 
-    void MoverComponent::GetRequiredServices(AZ::ComponentDescriptor::DependencyArrayType& required)
+    void MoverComponent::GetRequiredServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& required)
     {
-        required.push_back(AZ_CRC_CE("NetworkCharacterComponent"));
     }
 
     void MoverComponent::GetDependentServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& dependent)
@@ -59,11 +60,13 @@ namespace oDerby
     void MoverComponent::Activate()
     {
         MoverRequestBus::Handler::BusConnect(GetEntityId());
+        AZ::TickBus::Handler::BusConnect();
     }
 
     void MoverComponent::Deactivate()
     {
         MoverRequestBus::Handler::BusDisconnect(GetEntityId());
+        AZ::TickBus::Handler::BusDisconnect();
     }
 
     void MoverComponent::TickGameplay(float deltaTime) const
@@ -104,7 +107,9 @@ namespace oDerby
 
         AZ::Vector3 velocity = AZ::Vector3(netMoveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
 
-        GetNetworkCharacterComponentControllerAsserted().TryMoveWithVelocity(velocity, deltaTime);
+        AZ::Vector3 currentTranslation{};
+        AZ::TransformBus::EventResult(currentTranslation, GetEntityId(), &AZ::TransformBus::Events::GetWorldTranslation);
+        AZ::TransformBus::Event(GetEntityId(), &AZ::TransformBus::Events::SetWorldTranslation, currentTranslation + (velocity * deltaTime));
     }
 
     float MoverComponent::GetMoveForwardAxis() const
@@ -127,18 +132,8 @@ namespace oDerby
         m_localGameplayInputs.m_moveRightAxis = newValue;
     }
 
-    Multiplayer::NetworkCharacterComponentController& MoverComponent::GetNetworkCharacterComponentControllerAsserted() const
+    void MoverComponent::OnTick(float deltaTime, [[maybe_unused]] AZ::ScriptTimePoint time)
     {
-        const AZ::Entity* entityPtr = GetEntity();
-        AZ_Assert(entityPtr, "");
-        const AZ::Entity& entity = *entityPtr;
-
-        Multiplayer::MultiplayerController* controllerPtr =
-            O3deUtils::FindComponent<Multiplayer::NetworkCharacterComponent&>(entity).GetController();
-        AZ_Assert(controllerPtr, "");
-        Multiplayer::MultiplayerController& controller = *controllerPtr;
-
-        // TODO: Assert static cast with dynamic cast result.
-        return static_cast<Multiplayer::NetworkCharacterComponentController&>(controller);
+        TickGameplay(deltaTime);
     }
 }

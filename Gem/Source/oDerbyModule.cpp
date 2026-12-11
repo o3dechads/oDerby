@@ -6,6 +6,7 @@
 #include <Source/AutoGen/AutoComponentTypes.h>
 #include <Source/Components/MyExperimentComponent.h>
 #include <Source/Components/MoverComponent.h>
+#include <Source/Components/MoverClientInputInjectorComponent.h>
 
 namespace oDerby
 {
@@ -21,6 +22,7 @@ namespace oDerby
                 oDerbySystemComponent::CreateDescriptor(),
                 MyExperimentComponent::CreateDescriptor(),
                 MoverComponent::CreateDescriptor(),
+                MoverClientInputInjectorComponent::CreateDescriptor(),
                 }
             );
 

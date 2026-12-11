@@ -6,11 +6,10 @@
 #include <Source/Client/Input/ClientMoverInputInjector.h>
 
 #include <oDerby/Client/InputEventNames.h>
-#include <oDerby/MoverNetworkInputInterface.h>
-#include <Multiplayer/Components/NetBindComponent.h>
+#include <oDerby/MoverInterface.h>
 #include <AzCore/Console/ILogger.h>
+#include <AzCore/Console/IConsole.h>
 #include <AzCore/Debug/Trace.h>
-#include <O3deUtils/Misc/MultiplayerUtils.h>
 #include <CppUtils/Core/Algorithm.h>
 
 namespace
@@ -36,58 +35,41 @@ namespace oDerby
 
     void ClientMoverInputInjector::GetRequiredServices(AZ::ComponentDescriptor::DependencyArrayType& required)
     {
-        constexpr AZ::ComponentServiceType netBindService = AZ_CRC_CE("NetBindService");
-        // Require the `MoverNetworkInputComponent`, as that is the component we will inject values into.
-        constexpr AZ::ComponentServiceType moverNetworkInputComponentService = AZ_CRC_CE("MoverNetworkInputComponent");
+        // Require the `MoverComponent`, as that is the component we will inject values into.
+        constexpr AZ::ComponentServiceType moverComponentService = AZ_CRC_CE("MoverComponent");
 
         // Add them, if not already.
 
-        if (!CppUtils::contains(required, netBindService))
+        if (!CppUtils::contains(required, moverComponentService))
         {
-            required.push_back(netBindService);
-        }
-
-        if (!CppUtils::contains(required, moverNetworkInputComponentService))
-        {
-            required.push_back(moverNetworkInputComponentService);
+            required.push_back(moverComponentService);
         }
     }
 
-    void ClientMoverInputInjector::GetDependentServices(AZ::ComponentDescriptor::DependencyArrayType& dependent)
+    void ClientMoverInputInjector::GetDependentServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& dependent)
     {
-        constexpr AZ::ComponentServiceType netBindService = AZ_CRC_CE("NetBindService");
-
-        // Add them, if not already.
-
-        if (!CppUtils::contains(dependent, netBindService))
-        {
-            dependent.push_back(netBindService);
-        }
     }
 
     void ClientMoverInputInjector::OnActivate()
     {
-        if (O3deUtils::GetNetBindComponentAsserted(m_parentComponent.GetEntityId()).IsNetEntityRoleAutonomous())
-        {
-            // @Christian: TODO: [todo][techdebt][local_multiplayer] Actually get the local user id of the player that owns
-            // this component. Important for supporting local multiplayer / splitscreen.
-            const AzFramework::LocalUserId& localUserId = AzFramework::LocalUserIdAny;
+        // @Christian: TODO: [todo][techdebt][local_multiplayer] Actually get the local user id of the player that owns
+        // this component. Important for supporting local multiplayer / splitscreen.
+        const AzFramework::LocalUserId& localUserId = AzFramework::LocalUserIdAny;
 
-            m_moveForwardAxisNotificationId =
-                StartingPointInput::InputEventNotificationId(
-                    localUserId,
-                    AZ::Crc32(InputEventNames::MoveForwardAxis)
-                );
+        m_moveForwardAxisNotificationId =
+            StartingPointInput::InputEventNotificationId(
+                localUserId,
+                AZ::Crc32(InputEventNames::MoveForwardAxis)
+            );
 
-            m_moveRightAxisNotificationId =
-                StartingPointInput::InputEventNotificationId(
-                    localUserId,
-                    AZ::Crc32(InputEventNames::MoveRightAxis)
-                );
+        m_moveRightAxisNotificationId =
+            StartingPointInput::InputEventNotificationId(
+                localUserId,
+                AZ::Crc32(InputEventNames::MoveRightAxis)
+            );
 
-            StartingPointInput::InputEventNotificationBus::MultiHandler::BusConnect(m_moveForwardAxisNotificationId);
-            StartingPointInput::InputEventNotificationBus::MultiHandler::BusConnect(m_moveRightAxisNotificationId);
-        }
+        StartingPointInput::InputEventNotificationBus::MultiHandler::BusConnect(m_moveForwardAxisNotificationId);
+        StartingPointInput::InputEventNotificationBus::MultiHandler::BusConnect(m_moveRightAxisNotificationId);
     }
 
     void ClientMoverInputInjector::OnDeactivate()
@@ -117,13 +99,13 @@ namespace oDerby
         {
             eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
             eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)
@@ -142,15 +124,15 @@ namespace oDerby
 
         if (currentBusId == m_moveForwardAxisNotificationId)
         {
-            eventNameString = InputEventNames::MoveRightAxis;
+            eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
-            eventNameString = InputEventNames::MoveForwardAxis;
+            eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)
@@ -171,13 +153,13 @@ namespace oDerby
         {
             eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
             eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverNetworkInputRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)
