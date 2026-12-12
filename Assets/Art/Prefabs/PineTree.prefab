@@ -1,0 +1,188 @@
+{
+    "ContainerEntity": {
+        "Id": "ContainerEntity",
+        "Name": "PineTree",
+        "Components": {
+            "EditorDisabledCompositionComponent": {
+                "$type": "EditorDisabledCompositionComponent",
+                "Id": 12272199851107185681
+            },
+            "EditorEntityIconComponent": {
+                "$type": "EditorEntityIconComponent",
+                "Id": 8399560018330429872
+            },
+            "EditorEntitySortComponent": {
+                "$type": "EditorEntitySortComponent",
+                "Id": 15641071399374988650,
+                "Child Entity Order": [
+                    "Entity_[438001349348]"
+                ]
+            },
+            "EditorInspectorComponent": {
+                "$type": "EditorInspectorComponent",
+                "Id": 5956648212390027588
+            },
+            "EditorLockComponent": {
+                "$type": "EditorLockComponent",
+                "Id": 8078625842509146944
+            },
+            "EditorOnlyEntityComponent": {
+                "$type": "EditorOnlyEntityComponent",
+                "Id": 17271945499314624235
+            },
+            "EditorPendingCompositionComponent": {
+                "$type": "EditorPendingCompositionComponent",
+                "Id": 9172469233185878713
+            },
+            "EditorPrefabComponent": {
+                "$type": "EditorPrefabComponent",
+                "Id": 4343049933078265794
+            },
+            "EditorVisibilityComponent": {
+                "$type": "EditorVisibilityComponent",
+                "Id": 14507481148363512852
+            },
+            "TransformComponent": {
+                "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                "Id": 18146218200781459678,
+                "Parent Entity": ""
+            }
+        }
+    },
+    "Entities": {
+        "Entity_[438001349348]": {
+            "Id": "Entity_[438001349348]",
+            "Name": "PineTree",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 415275141429714170,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{7976B487-4620-5FA3-8F6A-EACE9236513D}",
+                                    "subId": 269111320
+                                },
+                                "assetHint": "assets/art/meshes/pinetree.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorColliderComponent": {
+                    "$type": "EditorColliderComponent",
+                    "Id": 10911147000628522565,
+                    "ColliderConfiguration": {
+                        "Position": [
+                            0.0,
+                            0.0,
+                            1.5399999618530273
+                        ],
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "Entire object"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "ShapeType": 1,
+                        "Box": {
+                            "Configuration": [
+                                2.0,
+                                2.0,
+                                3.0
+                            ]
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 15960957312645927637
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12951705871509267400
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 4903115276581327436
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 5940483097275675182,
+                    "ComponentOrderEntryArray": [
+                        {
+                            "ComponentId": 569734085290581588
+                        },
+                        {
+                            "ComponentId": 17806834722331958929,
+                            "SortIndex": 1
+                        },
+                        {
+                            "ComponentId": 10911147000628522565,
+                            "SortIndex": 2
+                        },
+                        {
+                            "ComponentId": 415275141429714170,
+                            "SortIndex": 3
+                        },
+                        {
+                            "ComponentId": 18092083639532309885,
+                            "SortIndex": 4
+                        }
+                    ]
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 17000227693689961327
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 18092083639532309885,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": [
+                                {
+                                    "Key": {
+                                        "materialSlotStableId": 1263404059
+                                    },
+                                    "Value": {
+                                        "MaterialAsset": {
+                                            "assetId": {
+                                                "guid": "{B17D5E16-9A7B-584C-B9B3-8BD9075E9AE3}"
+                                            },
+                                            "assetHint": "assets/art/materials/pineleaves.azmaterial"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1278477180463804816
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 8757736885021796535
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 17806834722331958929
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 15391056921301069946
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 569734085290581588,
+                    "Parent Entity": "ContainerEntity"
+                }
+            }
+        }
+    }
+}

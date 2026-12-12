@@ -1,0 +1,11 @@
+{
+    "materialType": "@gemroot:Atom_Feature_Common@/Assets/Materials/Types/StandardPBR.materialtype",
+    "materialTypeVersion": 5,
+    "propertyValues": {
+        "baseColor.textureMap": "../Textures/PineLeaves.png",
+        "general.doubleSided": true,
+        "opacity.alphaAffectsSpecular": 0.12999999523162842,
+        "opacity.mode": "Cutout",
+        "specularF0.factor": 0.0
+    }
+}
