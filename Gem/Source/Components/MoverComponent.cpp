@@ -10,6 +10,9 @@
 #include <AzCore/Component/TransformBus.h>
 #include <AzFramework/Physics/Common/PhysicsSceneQueries.h>
 #include <AzFramework/Physics/PhysicsScene.h>
+#include <PhysX/CharacterControllerBus.h>
+#include <AzFramework/Physics/CharacterBus.h>
+#include <AzFramework/Physics/Character.h>
 
 namespace
 {
@@ -65,6 +68,7 @@ namespace oDerby
 
     void MoverComponent::GetRequiredServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& required)
     {
+        required.push_back(AZ_CRC_CE("PhysicsCharacterControllerService"));
     }
 
     void MoverComponent::GetDependentServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& dependent)
@@ -120,20 +124,37 @@ namespace oDerby
 
         // Initial writing of kinematic movement physics, very rough, very undocumented, very not handling edge cases, etc.:
 
+        Physics::Character* character{};
+        Physics::CharacterRequestBus::EventResult(character, GetEntityId(), &Physics::CharacterRequestBus::Events::GetCharacter);
+
+        if (!character)
+        {
+            AZStd::fixed_string<256> logString;
+
+            logString += __func__;
+            logString += ": PhysX character is null!";
+
+            AZLOG_ERROR(logString.data());
+            return;
+        }
+
+        const AZ::Vector3 characterCenterPosition = character->GetCenterPosition();
+        const AZ::Vector3 characterBasePosition = character->GetBasePosition();
+
         AZ::Vector2 moveAxisInputVector = AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
         constexpr float maxMoveSpeed = 4.f;
 
-        const AZ::Vector3 velocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
-        const AZ::Vector3 displacement = velocity * deltaTime;
+        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
+        const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
 
         // Start the ground scene cast at where we will be displaced in this tick.
-        const AZ::Vector3 currentQueryOrigin = GetQueryOrigin() + displacement;
-        const AZ::Vector3 downDir = AZ::Vector3::CreateAxisZ(-1);
+        const AZ::Vector3 upDir = AZ::Vector3::CreateAxisZ(1);
+        const AZ::Vector3 groundCastStart = characterBasePosition + inputDisplacement + (upDir * 0.1f);
         constexpr float groundRayCastDistance = 100.f;
 
         AzPhysics::RayCastRequest groundRayCastRequest;
-        groundRayCastRequest.m_start = currentQueryOrigin;
-        groundRayCastRequest.m_direction = downDir;
+        groundRayCastRequest.m_start = groundCastStart;
+        groundRayCastRequest.m_direction = upDir * -1;
         groundRayCastRequest.m_distance = groundRayCastDistance;
         groundRayCastRequest.m_collisionGroup = AzPhysics::CollisionGroup::All;
         groundRayCastRequest.m_queryType = AzPhysics::SceneQuery::QueryType::Static;
@@ -175,12 +196,10 @@ namespace oDerby
 
         AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
 
-        AZ::Vector3 hitPositionToCurrentQueryOriginDelta = hit.m_position - currentQueryOrigin;
+        AZ::Vector3 hitPositionToCurrentQueryOriginDelta = hit.m_position - groundCastStart;
 
-        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with displacement applied.
-        AZ::Vector3 currentTranslation{};
-        AZ::TransformBus::EventResult(currentTranslation, GetEntityId(), &AZ::TransformBus::Events::GetWorldTranslation);
-        AZ::TransformBus::Event(GetEntityId(), &AZ::TransformBus::Events::SetWorldTranslation, currentTranslation + hitPositionToCurrentQueryOriginDelta + displacement);
+        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with input displacement applied.
+        character->Move(hitPositionToCurrentQueryOriginDelta + inputDisplacement, deltaTime);
     }
 
     float MoverComponent::GetMoveForwardAxis() const
