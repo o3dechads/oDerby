@@ -36,7 +36,8 @@ namespace oDerby
             serializeContext->Class<MoverComponent, AZ::Component>()
                 ->Version(1)
                 ->Field("QueryOriginEntityRef", &MoverComponent::m_queryOriginEntityRef)
-                ->Field("MoveInputSpeed", &MoverComponent::m_moveInputSpeed)
+                ->Field("MoveInputSpeedX", &MoverComponent::m_moveInputSpeedX)
+                ->Field("MoveInputSpeedY", &MoverComponent::m_moveInputSpeedY)
                 ->Field("SlideForwardDir", &MoverComponent::m_slideForwardDir)
                 ->Field("AutoSlideSpeed", &MoverComponent::m_autoSlideSpeed)
                 ->Field("SteepnessSpeedMultiplier", &MoverComponent::m_steepnessSpeedMultiplier)
@@ -51,7 +52,8 @@ namespace oDerby
                     ->Attribute(AZ::Edit::Attributes::Icon, "Icons/Components/Component_Placeholder.svg")
                     ->Attribute(AZ::Edit::Attributes::AppearsInAddComponentMenu, AZ_CRC_CE("Game"))
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "Query Origin Entity Ref", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeed, "Move Input Speed", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedX, "Move Input Speed X", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedY, "Move Input Speed Y", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_slideForwardDir, "Slide Forward Dir", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_autoSlideSpeed, "Auto Slide Speed", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_steepnessSpeedMultiplier, "Steepness Speed Multiplier", "")
@@ -155,7 +157,7 @@ namespace oDerby
 
         AZ::Vector2 moveAxisInputVector = GetGameplayInputVectorUnnormalized();
 
-        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * m_moveInputSpeed;
+        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.m_x * m_moveInputSpeedX, moveAxisInputVector.m_y * m_moveInputSpeedY, 0.f);
         const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
 
         const AZ::Vector3 slideVelocity = GetCurrentSlideVelocity();

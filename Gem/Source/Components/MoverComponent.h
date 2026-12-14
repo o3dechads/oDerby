@@ -85,7 +85,9 @@ namespace oDerby
             float m_moveRightAxis = 0.f;
         } m_localGameplayInputs;
 
-        float m_moveInputSpeed{0.5f};
+        float m_moveInputSpeedX{0.75f};
+
+        float m_moveInputSpeedY{0.5f};
 
         float m_autoSlideSpeed{0.5f};
 
