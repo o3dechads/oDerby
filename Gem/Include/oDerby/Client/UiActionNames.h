@@ -7,4 +7,6 @@
 
 namespace oDerby::UiActionNames
 {
+    constexpr char MainMenu_Play[] = "MainMenu_Play";
+    constexpr char MainMenu_Quit[] = "MainMenu_Quit";
 }

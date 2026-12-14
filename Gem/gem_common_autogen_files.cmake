@@ -17,9 +17,12 @@ endblock()
 
 # Append our custom AutoGen jinja files.
 list(APPEND FILES
+    Include/oDerby/AutoGen/GameStateLevelComponent_Header.jinja
+    Include/oDerby/AutoGen/GameStateLevelComponent_Source.jinja
 )
 
 # Append our AutoGen xml files.
 list(APPEND FILES
     Source/AutoGen/PlaceholderMultiplayerComponent.AutoComponent.xml
+    Source/AutoGen/MainMenuGameStateLevelComponent.GameStateLevelComponent.xml
 )

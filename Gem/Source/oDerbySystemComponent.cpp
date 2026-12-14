@@ -7,6 +7,7 @@
 #if AZ_TRAIT_CLIENT
 #include <LyShine/Bus/UiCursorBus.h>
 #endif // #if AZ_TRAIT_CLIENT
+#include <oDerby/SettingsRegistryAccessors.h>
 #include <AzCore/Component/TickBus.h>
 
 namespace oDerby
@@ -87,5 +88,14 @@ namespace oDerby
 
     void oDerbySystemComponent::OnCrySystemInitialized(ISystem&, const SSystemInitParams&)
     {
+#if AZ_TRAIT_CLIENT
+        // Schedule UI cursor to be set after this event is finished broadcasting, because we want our code to happen after `LyShineSystemComponent`'s callback.
+        AZ::TickBus::QueueFunction(
+            []()
+            {
+                UiCursorBus::Broadcast(&UiCursorInterface::SetUiCursor, SettingsRegistryAccessors::UI::GetCursorTexturePathname().data());
+            }
+        );
+#endif // #if AZ_TRAIT_CLIENT
     }
 }

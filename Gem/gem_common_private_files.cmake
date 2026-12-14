@@ -16,4 +16,6 @@ list(APPEND FILES
     Source/Components/MoverComponent.cpp
     Source/Components/MoverClientInputInjectorComponent.h
     Source/Components/MoverClientInputInjectorComponent.cpp
+    Source/GameStates/MainMenu.h
+    Source/GameStates/MainMenu.cpp
 )

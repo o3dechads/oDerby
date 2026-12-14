@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+
+<Component
+    Name="MainMenuGameStateLevelComponent"
+    Namespace="oDerby"
+    GameStateType="oDerby::GameStates::MainMenu"
+    GameStateInclude="Source/GameStates/MainMenu.h"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+</Component>

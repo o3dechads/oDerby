@@ -7,6 +7,8 @@
 #include <Source/Components/MyExperimentComponent.h>
 #include <Source/Components/MoverComponent.h>
 #include <Source/Components/MoverClientInputInjectorComponent.h>
+// @Christian: TODO: [todo] Make our own `CreateComponentDescriptors` function for our own custom AutoGen components, similar to the Multiplayer gem's AutoComponents.
+#include <Source/AutoGen/MainMenuGameStateLevelComponent.GameStateLevelComponent.h>
 
 namespace oDerby
 {
@@ -23,6 +25,7 @@ namespace oDerby
                 MyExperimentComponent::CreateDescriptor(),
                 MoverComponent::CreateDescriptor(),
                 MoverClientInputInjectorComponent::CreateDescriptor(),
+                MainMenuGameStateLevelComponent::CreateDescriptor(),
                 }
             );
 
