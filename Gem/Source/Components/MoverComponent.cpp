@@ -13,6 +13,8 @@
 #include <PhysX/CharacterControllerBus.h>
 #include <AzFramework/Physics/CharacterBus.h>
 #include <AzFramework/Physics/Character.h>
+#include <AzCore/std/math.h>
+#include <AzCore/std/algorithm.h>
 
 namespace
 {
@@ -34,6 +36,11 @@ namespace oDerby
             serializeContext->Class<MoverComponent, AZ::Component>()
                 ->Version(1)
                 ->Field("QueryOriginEntityRef", &MoverComponent::m_queryOriginEntityRef)
+                ->Field("MoveInputSpeed", &MoverComponent::m_moveInputSpeed)
+                ->Field("SlideForwardDir", &MoverComponent::m_slideForwardDir)
+                ->Field("AutoSlideSpeed", &MoverComponent::m_autoSlideSpeed)
+                ->Field("SteepnessSpeedMultiplier", &MoverComponent::m_steepnessSpeedMultiplier)
+                ->Field("PreserveSpeedRatio", &MoverComponent::m_preserveSpeedRatio)
                 ;
 
             if (AZ::EditContext* editContext = serializeContext->GetEditContext())
@@ -44,6 +51,11 @@ namespace oDerby
                     ->Attribute(AZ::Edit::Attributes::Icon, "Icons/Components/Component_Placeholder.svg")
                     ->Attribute(AZ::Edit::Attributes::AppearsInAddComponentMenu, AZ_CRC_CE("Game"))
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "Query Origin Entity Ref", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeed, "Move Input Speed", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_slideForwardDir, "Slide Forward Dir", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_autoSlideSpeed, "Auto Slide Speed", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_steepnessSpeedMultiplier, "Steepness Speed Multiplier", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_preserveSpeedRatio, "Preserve Speed Ratio", "")
                     ;
             }
         }
@@ -68,6 +80,7 @@ namespace oDerby
 
     void MoverComponent::GetRequiredServices([[maybe_unused]] AZ::ComponentDescriptor::DependencyArrayType& required)
     {
+        // @Christian: Note: We only use O3DE's character controller as a nice simple wrapper to PhysX's character controller. We ignore the additional features added on top.
         required.push_back(AZ_CRC_CE("PhysicsCharacterControllerService"));
     }
 
@@ -87,7 +100,7 @@ namespace oDerby
         AZ::TickBus::Handler::BusDisconnect();
     }
 
-    void MoverComponent::TickGameplay(float deltaTime) const
+    void MoverComponent::TickGameplay(float deltaTime)
     {
         // Log current gameplay input values.
         if (oDerby_moverComponent_enableInputLogs)
@@ -120,10 +133,9 @@ namespace oDerby
 
         // Now, actually move the entity.
 
-        //const AZ::Vector3 trackForwardDir = AZ::Vector3::CreateAxisY(1);
-
         // Initial writing of kinematic movement physics, very rough, very undocumented, very not handling edge cases, etc.:
 
+        // @Christian: Note: We only use O3DE's character controller as a nice simple wrapper to PhysX's character controller. We ignore the additional features added on top.
         Physics::Character* character{};
         Physics::CharacterRequestBus::EventResult(character, GetEntityId(), &Physics::CharacterRequestBus::Events::GetCharacter);
 
@@ -141,15 +153,20 @@ namespace oDerby
         const AZ::Vector3 characterCenterPosition = character->GetCenterPosition();
         const AZ::Vector3 characterBasePosition = character->GetBasePosition();
 
-        AZ::Vector2 moveAxisInputVector = AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
-        constexpr float maxMoveSpeed = 4.f;
+        AZ::Vector2 moveAxisInputVector = GetGameplayInputVectorUnnormalized();
 
-        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * maxMoveSpeed;
+        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.GetNormalizedSafe(), 0.f) * m_moveInputSpeed;
         const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
 
+        const AZ::Vector3 slideVelocity = GetCurrentSlideVelocity();
+        const AZ::Vector3 slideDisplacement = slideVelocity * deltaTime;
+
+        const AZ::Vector3 combinedVelocity = inputVelocity + slideVelocity;
+        const AZ::Vector3 combinedDisplacement = inputDisplacement + slideDisplacement;
+
         // Start the ground scene cast at where we will be displaced in this tick.
-        const AZ::Vector3 upDir = AZ::Vector3::CreateAxisZ(1);
-        const AZ::Vector3 groundCastStart = characterBasePosition + inputDisplacement + (upDir * 0.1f);
+        const AZ::Vector3 upDir = GetUpDir();
+        const AZ::Vector3 groundCastStart = characterBasePosition + combinedDisplacement + (upDir * 1.f);
         constexpr float groundRayCastDistance = 100.f;
 
         AzPhysics::RayCastRequest groundRayCastRequest;
@@ -196,10 +213,31 @@ namespace oDerby
 
         AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
 
-        AZ::Vector3 hitPositionToCurrentQueryOriginDelta = hit.m_position - groundCastStart;
+        AZ::Vector3 queryStartToHitPositionDelta = hit.m_position - groundCastStart;
 
-        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with input displacement applied.
-        character->Move(hitPositionToCurrentQueryOriginDelta + inputDisplacement, deltaTime);
+        AZ::Vector3 positionPreMove = character->GetBasePosition();
+
+        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with our displacements applied.
+        character->Move(queryStartToHitPositionDelta + combinedDisplacement, deltaTime);
+
+        AZ::Vector3 positionPostMove = character->GetBasePosition();
+
+        const AZ::Vector3 actualDisplacement = positionPostMove - positionPreMove;
+
+        {
+            AZStd::fixed_string<128> logString;
+
+            logString += "actualDisplacement.m_z: ";
+            AZStd::fixed_string<32> valueString;
+            AZStd::to_string(valueString, actualDisplacement.m_z);
+
+            logString += valueString;
+            AZLOG_INFO(logString.data());
+        }
+
+        m_previousTickDeltaTime = deltaTime;
+        m_previousTickNetMoveDisplacement = actualDisplacement;
+        m_previousTickGroundNormal = hit.m_normal;
     }
 
     float MoverComponent::GetMoveForwardAxis() const
@@ -253,5 +291,57 @@ namespace oDerby
     int MoverComponent::GetTickOrder()
     {
         return AZ::ComponentTickBus::TICK_GAME;
+    }
+
+    AZ::Vector3 MoverComponent::GetUpDir() const
+    {
+        return AZ::Vector3::CreateAxisZ(1);
+    }
+
+    AZ::Vector3 MoverComponent::GetCurrentSlideVelocity() const
+    {
+        AZ::Vector3 resultVelocity{};
+
+        // Preserve momentum from previous tick's velocity.
+        {
+            resultVelocity = GetPreviousTickNetMoveVelocity() * m_preserveSpeedRatio;
+        }
+
+        // Apply auto-slide velocity.
+        resultVelocity += m_slideForwardDir * m_autoSlideSpeed;
+
+        // Apply speed multiplier for steeper slopes. We simply use the previous displacement vector to determine the "steepness" of
+        // what we just moved on. The more downward the previous displacement vector is pointing, the steeper we consider it.
+        {
+            const AZ::Vector3 previousTickMoveDir = m_previousTickNetMoveDisplacement.GetNormalizedSafe();
+            const float previousTickMoveDirUpComponent = previousTickMoveDir.Dot(GetUpDir());
+
+            if (previousTickMoveDirUpComponent < 0)
+            {
+                const float steepnessAngle = AZStd::asin(-previousTickMoveDirUpComponent);
+                const float steepnessRatio = steepnessAngle / AZ::Constants::HalfPi;
+
+                constexpr float maxSteepAngleRatio = 5.f / 6.f; // 75 out of 90 degrees
+
+                resultVelocity += resultVelocity * (std::min(maxSteepAngleRatio, steepnessRatio) * m_steepnessSpeedMultiplier);
+            }
+        }
+
+        return resultVelocity;
+    }
+
+    AZ::Vector2 MoverComponent::GetGameplayInputVectorUnnormalized() const
+    {
+        return AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
+    }
+
+    AZ::Vector3 MoverComponent::GetPreviousTickNetMoveVelocity() const
+    {
+        if (m_previousTickDeltaTime == 0.f)
+        {
+            return {};
+        }
+
+        return m_previousTickNetMoveDisplacement / m_previousTickDeltaTime;
     }
 }

@@ -12,7 +12,7 @@ namespace oDerby
 
         AZ_RTTI(oDerby::MoverRequests, "{35B456CC-FE8F-41B5-80EB-AB07C13F3AB4}");
 
-        virtual void TickGameplay(float deltaTime) const = 0;
+        virtual void TickGameplay(float deltaTime) = 0;
 
         virtual float GetMoveForwardAxis() const = 0;
         virtual float GetMoveRightAxis() const = 0;

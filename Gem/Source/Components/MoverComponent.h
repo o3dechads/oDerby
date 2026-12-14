@@ -4,6 +4,8 @@
 #include <AzCore/Component/Component.h>
 #include <oDerby/MoverInterface.h>
 #include <AzCore/Component/TickBus.h>
+#include <AzCore/Math/Vector3.h>
+#include <AzCore/Math/Vector2.h>
 
 namespace oDerby
 {
@@ -38,7 +40,7 @@ namespace oDerby
 
         //! MoverRequestBus::Handler overrides.
         //! @{
-        void TickGameplay(float deltaTime) const override;
+        void TickGameplay(float deltaTime) override;
         float GetMoveForwardAxis() const override;
         float GetMoveRightAxis() const override;
         void SetMoveForwardAxis(float newValue) override;
@@ -55,9 +57,26 @@ namespace oDerby
         int GetTickOrder() override;
         //! @}
 
+        AZ::Vector3 GetUpDir() const;
+
+        AZ::Vector3 GetCurrentSlideVelocity() const;
+
+        AZ::Vector2 GetGameplayInputVectorUnnormalized() const;
+
+        AZ::Vector3 GetPreviousTickNetMoveVelocity() const;
+
     private:
 
-        AZ::EntityId m_queryOriginEntityRef;
+        AZ::EntityId m_queryOriginEntityRef{};
+
+        //! @todo @Christian: TODO: This should not be configured on the character. Instead, this is information that is related to the
+        //!       level. Maybe a level component along with a request bus to get this data would work better. We could also imagine there might
+        //!       be a spline in the level to determine the direction of the track, if we decided to scope this out to be that complex.
+        AZ::Vector3 m_slideForwardDir{};
+
+        AZ::Vector3 m_previousTickNetMoveDisplacement{};
+
+        AZ::Vector3 m_previousTickGroundNormal{};
 
         //! @brief Local values that will determine the gameplay of this component whenever ticked.
         struct
@@ -65,5 +84,16 @@ namespace oDerby
             float m_moveForwardAxis = 0.f;
             float m_moveRightAxis = 0.f;
         } m_localGameplayInputs;
+
+        float m_moveInputSpeed{0.5f};
+
+        float m_autoSlideSpeed{0.5f};
+
+        float m_steepnessSpeedMultiplier{0.5f};
+
+        // This is basically like friction, but, the lower the value, the higher the friction.
+        float m_preserveSpeedRatio{0.9f};
+
+        float m_previousTickDeltaTime{};
     };
 }

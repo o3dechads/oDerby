@@ -293,7 +293,12 @@
                     "Id": 5169172893871948451,
                     "m_template": {
                         "$type": "MoverComponent",
-                        "QueryOriginEntityRef": "Entity_[405399622060]"
+                        "QueryOriginEntityRef": "Entity_[405399622060]",
+                        "SlideForwardDir": [
+                            0.0,
+                            1.0,
+                            0.0
+                        ]
                     }
                 },
                 "TransformComponent": {
