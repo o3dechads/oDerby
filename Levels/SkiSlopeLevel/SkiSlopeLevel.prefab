@@ -42,7 +42,8 @@
                     "Entity_[540834492765]",
                     "Entity_[484489373954]",
                     "Entity_[31937011665647]",
-                    "Instance_[45728151653103]/ContainerEntity"
+                    "Instance_[45728151653103]/ContainerEntity",
+                    "Entity_[1883926648764]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -135,6 +136,67 @@
         }
     },
     "Entities": {
+        "Entity_[1883926648764]": {
+            "Id": "Entity_[1883926648764]",
+            "Name": "AudioPlayer",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 4388098458968842018
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 14674338531666415461
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 581819433092602120
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 18069335427070426660
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 285413913733241697
+                },
+                "EditorMiniAudioPlaybackComponent": {
+                    "$type": "EditorMiniAudioPlaybackComponent",
+                    "Id": 9168394506782858759,
+                    "Controller": {
+                        "Config": {
+                            "Autoplay": true,
+                            "Sound": {
+                                "assetId": {
+                                    "guid": "{10FBB8E1-0ADD-586D-BCA3-683DA2803EC0}",
+                                    "subId": 1
+                                },
+                                "assetHint": "assets/art/audio/dragon-studio-freezing-winter-wind-499654.mp3.miniaudio"
+                            },
+                            "Volume": 33.0,
+                            "Loop": true
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 2364925398272061867
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 12052548308291986512
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 11999149241172536572
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 4848936984567329665,
+                    "Parent Entity": "ContainerEntity"
+                }
+            }
+        },
         "Entity_[1992601815650]": {
             "Id": "Entity_[1992601815650]",
             "Name": "Environment",
@@ -1101,7 +1163,8 @@
                                         "MaterialAsset": {
                                             "assetId": {
                                                 "guid": "{6DB0D1D3-5743-5D56-A77B-585B5CB02B6B}"
-                                            }
+                                            },
+                                            "assetHint": "assets/art/materials/sun.azmaterial"
                                         }
                                     }
                                 }
