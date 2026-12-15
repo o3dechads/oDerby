@@ -160,10 +160,10 @@
                         "Configuration": {
                             "ModelAsset": {
                                 "assetId": {
-                                    "guid": "{F322592F-43BC-50E7-903C-CC231846093F}",
-                                    "subId": 276443623
+                                    "guid": "{56EC4519-12D6-51C4-8AB6-542819F045BB}",
+                                    "subId": 284797218
                                 },
-                                "assetHint": "objects/_primitives/_cylinder_1x1.fbx.azmodel"
+                                "assetHint": "assets/art/meshes/default_sled_b34c462b_c0e1_5163_b4e8_5736f114d8da_.fbx.azmodel"
                             }
                         }
                     }
@@ -188,6 +188,41 @@
                     "$type": "EditorLockComponent",
                     "Id": 10322838744740336474
                 },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 9275757642943626162,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": [
+                                {
+                                    "Key": {
+                                        "materialSlotStableId": 380654261
+                                    },
+                                    "Value": {
+                                        "MaterialAsset": {
+                                            "assetId": {
+                                                "guid": "{405C947A-C7B8-53CA-8029-134A3009DAEA}"
+                                            },
+                                            "assetHint": "assets/art/meshes/sleigh/sleigh_nonmetal.azmaterial"
+                                        }
+                                    }
+                                },
+                                {
+                                    "Key": {
+                                        "materialSlotStableId": 3459783776
+                                    },
+                                    "Value": {
+                                        "MaterialAsset": {
+                                            "assetId": {
+                                                "guid": "{DDB6E0E2-EBC7-5015-8393-E0BDDB942B4E}"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                },
                 "EditorOnlyEntityComponent": {
                     "$type": "EditorOnlyEntityComponent",
                     "Id": 2585471161627307265
@@ -206,9 +241,14 @@
                     "Parent Entity": "Entity_[508804597283]",
                     "Transform Data": {
                         "Translate": [
+                            -1.0,
                             0.0,
-                            0.0,
-                            0.5
+                            1.0
+                        ],
+                        "Rotate": [
+                            180.0,
+                            -90.0,
+                            90.0
                         ]
                     }
                 }

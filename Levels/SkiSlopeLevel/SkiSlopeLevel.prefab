@@ -1405,7 +1405,7 @@
                                 "Scale": [
                                     20.0,
                                     1.0,
-                                    5.0
+                                    10.0
                                 ],
                                 "PhysicsAsset": {
                                     "assetId": {
@@ -1427,7 +1427,7 @@
                     "NonUniformScale": [
                         20.0,
                         1.0,
-                        5.0
+                        10.0
                     ]
                 },
                 "EditorOnlyEntityComponent": {
@@ -1454,7 +1454,7 @@
                         "Translate": [
                             0.1345362663269043,
                             -2.71221923828125,
-                            -0.7192268371582031
+                            -2.0545120239257813
                         ],
                         "Rotate": [
                             -60.0,
@@ -3338,16 +3338,6 @@
             "Patches": [
                 {
                     "op": "replace",
-                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 0.10000000149011612
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 0.25
-                },
-                {
-                    "op": "replace",
                     "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/0",
                     "value": 0.25
                 },
@@ -3440,6 +3430,21 @@
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
                     "value": 0.9800000190734864
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 0.25
                 }
             ]
         },
