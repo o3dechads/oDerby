@@ -48,6 +48,7 @@ namespace oDerby
                 ->Field("SteepnessSpeedMultiplier", &MoverComponent::m_steepnessSpeedMultiplier)
                 ->Field("PreserveSpeedRatio", &MoverComponent::m_preserveSpeedRatio)
                 ->Field("AirbornePreserveSpeedRatio", &MoverComponent::m_airbornePreserveSpeedRatio)
+                ->Field("ObstaclePushBackVelocity", &MoverComponent::m_obstaclePushBackVelocity)
                 ;
 
             if (AZ::EditContext* editContext = serializeContext->GetEditContext())
@@ -67,6 +68,7 @@ namespace oDerby
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_steepnessSpeedMultiplier, "SteepnessSpeedMultiplier", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_preserveSpeedRatio, "PreserveSpeedRatio", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_airbornePreserveSpeedRatio, "AirbornePreserveSpeedRatio", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_obstaclePushBackVelocity, "ObstaclePushBackVelocity", "")
                     ;
             }
         }
@@ -228,6 +230,8 @@ namespace oDerby
 
     void MoverComponent::OnEnteredObstacle()
     {
+        // TODO: untested
+        m_nextTickLaunchVelocity += (m_slideForwardDir * -1) * m_obstaclePushBackVelocity;
     }
 
     void MoverComponent::OnGameOver()
