@@ -19,7 +19,7 @@
                 {
                     "Name": "TrailMaskBuffer",
                     "Lifetime": "Imported",
-                    "SizeSource": { 
+                    "SizeSource": {
                         "Multipliers": {
                             "WidthMultiplier": 512,
                             "HeightMultiplier": 512,
@@ -48,7 +48,7 @@
                 "ShaderAsset": {
                     "FilePath": "Shaders/Snow/SnowTrailCompute.shader"
                 },
-                "Make Fullscreen Pass": true
+                "FullscreenDispatch": true
             }
         }
     }
