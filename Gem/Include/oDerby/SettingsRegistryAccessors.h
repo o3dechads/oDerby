@@ -10,8 +10,10 @@ namespace oDerby::SettingsRegistryAccessors
     namespace Canvases
     {
         constexpr AZStd::string_view MainMenuCanvasPathnameRegistryPath = "/oDerby/Canvases/MainMenuPathname";
+        constexpr AZStd::string_view GameOverCanvasPathnameRegistryPath = "/oDerby/Canvases/GameOverPathname";
 
         ODERBY_API AZ::SettingsRegistryInterface::FixedValueString GetMainMenuCanvasPathname();
+        ODERBY_API AZ::SettingsRegistryInterface::FixedValueString GetGameOverCanvasPathname();
     }
 #endif // #if AZ_TRAIT_CLIENT
 

@@ -16,6 +16,8 @@
 #include <AzCore/std/math.h>
 #include <AzCore/std/algorithm.h>
 #include <CppUtils/Core/Algorithm.h>
+#include <GameState/GameStateRequestBus.h>
+#include <Source/GameStates/GameOver.h>
 
 namespace
 {
@@ -142,14 +144,17 @@ namespace oDerby
             AZLOG_INFO(logString.data());
         }
 
-        // Now, actually move the entity.
-        if (GetIsGrounded())
+        if (!m_isGameOver)
         {
-            TickGroundedMovement(deltaTime);
-        }
-        else
-        {
-            TickAirborneMovement(deltaTime);
+            // Now, actually move the entity.
+            if (GetIsGrounded())
+            {
+                TickGroundedMovement(deltaTime);
+            }
+            else
+            {
+                TickAirborneMovement(deltaTime);
+            }
         }
 
         m_previousTickDeltaTime = deltaTime;
@@ -223,6 +228,15 @@ namespace oDerby
 
     void MoverComponent::OnEnteredObstacle()
     {
+    }
+
+    void MoverComponent::OnGameOver()
+    {
+        // @Christian: [editor] Usages of the GameState gem are disabled in editor because the GameState gem does not provide an editor version of their target. So
+        // their system component does not activate or anything.
+#ifndef EDITOR
+        GameState::GameStateRequests::CreateAndPushNewOverridableGameStateOfType<oDerby::GameStates::GameOver>();
+#endif // #ifndef EDITOR
     }
 
     void MoverComponent::OnTick(float deltaTime, [[maybe_unused]] AZ::ScriptTimePoint time)
@@ -481,6 +495,13 @@ namespace oDerby
         }
 
         MoverNotificationBus::Event(GetEntityId(), &MoverNotificationBus::Events::OnMoved, actualDisplacement);
+
+        const AZ::Vector3 actualNetVelocity = actualDisplacement / deltaTime;
+        if (actualNetVelocity.GetLengthSq() < AZStd::pow(10.f, 2.f)) // GAME OVER CONDITION
+        {
+            m_isGameOver = true;
+            OnGameOver();
+        }
 
         m_previousTickNetMoveDisplacement = actualDisplacement;
         m_previousTickGroundNormal = AZ::Vector3{};

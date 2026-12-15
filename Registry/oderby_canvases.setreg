@@ -1,7 +1,8 @@
 {
     "oDerby": {
         "Canvases": {
-            "MainMenuPathname": "assets/ui/canvases/mainmenu.uicanvas"
+            "MainMenuPathname": "assets/ui/canvases/mainmenu.uicanvas",
+            "GameOverPathname": "assets/ui/canvases/gameover.uicanvas"
         }
     }
 }

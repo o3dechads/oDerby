@@ -1058,7 +1058,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 13.671365737915039
+                    "value": 13.67136573791504
                 },
                 {
                     "op": "replace",
@@ -1084,6 +1084,11 @@
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AutoSlideSpeed",
                     "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/FinalRampLaunchMultiplier",
+                    "value": 10.0
                 },
                 {
                     "op": "replace",
