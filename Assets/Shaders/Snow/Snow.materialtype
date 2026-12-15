@@ -12,7 +12,7 @@
                         "name": "trailMask",
                         "displayName": "Trail Mask",
                         "type": "Image",
-                        "defaultValue": "Textures/Default/black.dds",
+                        "defaultValue": "Textures/Default/default_basecolor.tif",
                         "connection": {
                             "type": "ShaderInput",
                             "name": "m_trailMask"
