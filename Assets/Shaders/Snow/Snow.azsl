@@ -4,9 +4,16 @@
 // pass treats this surface as fully opaque.
 #define FORCE_OPAQUE 1
 
-// View constants (camera matrices, world position) and scene SRG bindings.
-#include <scenesrg.srgi>
-#include <viewsrg.srgi>
+// Ensure a single shading view.
+#define GET_SHADING_VIEW_COUNT 1
+
+// Pull in all standard scene SRG definitions (DirectionalLight, MeshInfo,
+// MaterialInfo, etc.) via the engine-provided wrapper.
+#include <scenesrg_all.srgi>
+
+// Pull in all standard view SRG definitions (Decal, SimplePointLight,
+// SimpleSpotLight, PointLight, DiskLight, CapsuleLight, etc.).
+#include <viewsrg_all.srgi>
 
 // DefaultDrawSrg declares DrawSrg : SRG_PerDraw.
 // SRG_PerDraw is predefined with ShaderVariantFallback = 128, so it owns the
@@ -28,6 +35,12 @@
 
 // Standard SRG semantic names (SRG_PerMaterial, SRG_PerObject, ...).
 #include <Atom/Features/SrgSemantics.azsli>
+
+// Provides GetObjectToWorldMatrix and GetObjectToWorldMatrixInverseTranspose.
+#include <Atom/Features/InstancedTransforms.azsli>
+
+// Provides ApplyIblForward.
+#include <Atom/Features/PBR/Lights/IblForward.azsli>
 
 // Per-material Shader Resource Group populated from Snow.materialtype.
 ShaderResourceGroup MaterialSrg : SRG_PerMaterial
@@ -84,13 +97,13 @@ VSOutput Snow_MainVS(VSInput IN, uint instanceId : SV_InstanceID)
     // Per-instance world transform and its inverse-transpose for correct
     // normal transformation under non-uniform scale.
     float4x4 objectToWorld   = GetObjectToWorldMatrix(instanceId);
-    float4x4 objectToWorldIT = GetObjectToWorldMatrixInverseTranspose(instanceId);
+    float3x3 objectToWorldIT = GetObjectToWorldMatrixInverseTranspose(instanceId);
 
     float4 worldPos = mul(objectToWorld, float4(IN.m_position, 1.0));
 
     OUT.m_worldPosition = worldPos.xyz;
     OUT.m_position      = mul(ViewSrg::m_viewProjectionMatrix, worldPos);
-    OUT.m_normal        = mul((float3x3)objectToWorldIT, IN.m_normal);
+    OUT.m_normal        = mul(objectToWorldIT, IN.m_normal);
     OUT.m_uv            = IN.m_uv;
 
     return OUT;
@@ -139,16 +152,19 @@ ForwardPassOutput Snow_MainPS(VSOutput IN)
     surface.SetAlbedoAndSpecularF0(albedo, 0.04, 0.0); // Non-metallic dielectric snow (F0 = 0.04)
     surface.clearCoat.InitializeToZero();
 
-    // Current LightingData::Init expects an array of view positions.
-    float3 views[MAX_SHADING_VIEWS];
-    views[0] = ViewSrg::m_worldPosition.xyz;
-
+    // Use the single-view Init overload.
     LightingData lightingData;
     lightingData.Init(
         surface.position,
         surface.normal,
         surface.roughnessLinear,
-        views);
+        ViewSrg::m_worldPosition.xyz);
+
+    // Occlusion factors are not set by LightingData::Init. Without these,
+    // they remain undefined and DXC validation fails with an
+    // "Instructions should not read uninitialized value" error.
+    lightingData.diffuseAmbientOcclusion = 1.0; // no AO map → full diffuse contribution
+    lightingData.specularOcclusion       = 1.0; // no AO map → full specular contribution
 
     // Energy-conserving multiscatter compensation for rough dielectric surfaces.
     lightingData.CalculateMultiscatterCompensation(surface.specularF0, true);
