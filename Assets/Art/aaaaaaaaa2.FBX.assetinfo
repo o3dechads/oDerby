@@ -1,0 +1,120 @@
+{
+    "values": [
+        {
+            "$type": "{5B03C8E6-8CEE-4DA0-A7FA-CD88689DD45B} MeshGroup",
+            "id": "{F00B645C-E5B3-5167-914D-5ED0FB582FD2}",
+            "name": "aaaaaaaaa2",
+            "NodeSelectionList": {
+                "selectedNodes": [
+                    "RootNode.Plane001",
+                    "RootNode.Plane002"
+                ],
+                "unselectedNodes": [
+                    {},
+                    "RootNode"
+                ]
+            },
+            "PhysicsMaterialSlots": {
+                "Slots": [
+                    {
+                        "Name": "Material #58"
+                    },
+                    {
+                        "Name": "01 - Default"
+                    },
+                    {
+                        "Name": "DefaultMaterial"
+                    }
+                ]
+            }
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "aaaaaaaaa2",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    {},
+                    "RootNode",
+                    "RootNode.Plane001",
+                    "RootNode.Plane002"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "MaterialRule"
+                    }
+                ]
+            },
+            "id": "{6C5633F8-8D9D-5022-8596-BF79C5BA4142}"
+        },
+        {
+            "$type": "{41DCBEAB-203C-4A05-96FA-98E1D8A96FA1} ImportGroup"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_aaaaaaaaa2_EA38DE5E_EDC1_5A51_9093_AF58480CCDE1_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "RootNode.Plane001"
+                ],
+                "unselectedNodes": [
+                    "RootNode.Plane002"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{EA38DE5E-EDC1-5A51-9093-AF58480CCDE1}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_aaaaaaaaa2_9F3B4A0D_5B7D_5A3A_8298_5A70F30EA276_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "RootNode.Plane002"
+                ],
+                "unselectedNodes": [
+                    "RootNode.Plane001"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{9F3B4A0D-5B7D-5A3A-8298-5A70F30EA276}"
+        },
+        {
+            "$type": "PrefabGroup",
+            "name": "Assets/Art/aaaaaaaaa2_FBX.procprefab",
+            "id": "{C570167D-3F3E-566C-9A75-5FB0541AB666}"
+        }
+    ]
+}

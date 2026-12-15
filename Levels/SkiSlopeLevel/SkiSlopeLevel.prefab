@@ -1,0 +1,917 @@
+{
+    "ContainerEntity": {
+        "Id": "ContainerEntity",
+        "Name": "Empty",
+        "Components": {
+            "AZ::Render::EditorDiffuseGlobalIlluminationComponent": {
+                "$type": "AZ::Render::EditorDiffuseGlobalIlluminationComponent",
+                "Id": 16699578319528697510,
+                "Controller": {
+                    "Configuration": {
+                        "QualityLevel": 1
+                    }
+                }
+            },
+            "AZ::Render::EditorSpecularReflectionsComponent": {
+                "$type": "AZ::Render::EditorSpecularReflectionsComponent",
+                "Id": 3487792529931284607,
+                "Controller": {
+                    "Configuration": {
+                        "SSR": {
+                            "Options": {
+                                "Enable": true
+                            }
+                        }
+                    }
+                }
+            },
+            "EditorDisabledCompositionComponent": {
+                "$type": "EditorDisabledCompositionComponent",
+                "Id": 8611973200134490790
+            },
+            "EditorEntityIconComponent": {
+                "$type": "EditorEntityIconComponent",
+                "Id": 13866291754745243353
+            },
+            "EditorEntitySortComponent": {
+                "$type": "EditorEntitySortComponent",
+                "Id": 11308258569464746462,
+                "Child Entity Order": [
+                    "Entity_[1992601815650]",
+                    "Instance_[2336199199330]/ContainerEntity",
+                    "Entity_[4664071473762]",
+                    "Entity_[5789352905314]",
+                    "Entity_[429867055128]"
+                ]
+            },
+            "EditorInspectorComponent": {
+                "$type": "EditorInspectorComponent",
+                "Id": 13346180695510936422,
+                "ComponentOrderEntryArray": [
+                    {
+                        "ComponentId": 1490963492073209460
+                    },
+                    {
+                        "ComponentId": 8028054537994963878,
+                        "SortIndex": 1
+                    },
+                    {
+                        "ComponentId": 6914292562463244336,
+                        "SortIndex": 2
+                    },
+                    {
+                        "ComponentId": 13346180695510936422,
+                        "SortIndex": 3
+                    },
+                    {
+                        "ComponentId": 11308258569464746462,
+                        "SortIndex": 4
+                    },
+                    {
+                        "ComponentId": 6621068513440965206,
+                        "SortIndex": 5
+                    },
+                    {
+                        "ComponentId": 15623568576066927103,
+                        "SortIndex": 6
+                    },
+                    {
+                        "ComponentId": 7447420731766263213,
+                        "SortIndex": 7
+                    },
+                    {
+                        "ComponentId": 3894950446147918300,
+                        "SortIndex": 8
+                    },
+                    {
+                        "ComponentId": 13866291754745243353,
+                        "SortIndex": 9
+                    },
+                    {
+                        "ComponentId": 8611973200134490790,
+                        "SortIndex": 10
+                    },
+                    {
+                        "ComponentId": 16699578319528697510,
+                        "SortIndex": 11
+                    },
+                    {
+                        "ComponentId": 3487792529931284607,
+                        "SortIndex": 12
+                    }
+                ]
+            },
+            "EditorLockComponent": {
+                "$type": "EditorLockComponent",
+                "Id": 7447420731766263213
+            },
+            "EditorOnlyEntityComponent": {
+                "$type": "EditorOnlyEntityComponent",
+                "Id": 6914292562463244336
+            },
+            "EditorPendingCompositionComponent": {
+                "$type": "EditorPendingCompositionComponent",
+                "Id": 3894950446147918300
+            },
+            "EditorPrefabComponent": {
+                "$type": "EditorPrefabComponent",
+                "Id": 6621068513440965206
+            },
+            "EditorVisibilityComponent": {
+                "$type": "EditorVisibilityComponent",
+                "Id": 15623568576066927103
+            },
+            "LocalViewBookmarkComponent": {
+                "$type": "LocalViewBookmarkComponent",
+                "Id": 8028054537994963878,
+                "LocalBookmarkFileName": "SkiSlopeLevel_17973383142479756.setreg"
+            },
+            "TransformComponent": {
+                "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                "Id": 1490963492073209460,
+                "Parent Entity": ""
+            }
+        }
+    },
+    "Entities": {
+        "Entity_[1992601815650]": {
+            "Id": "Entity_[1992601815650]",
+            "Name": "Environment",
+            "Components": {
+                "EditorCommentComponent": {
+                    "$type": "EditorCommentComponent",
+                    "Id": 13370307467630608096,
+                    "Configuration": "@Christian: Idk what this \"Simple State\" component is for, but it is causing an annoying assertion on activate, so I have disabled it for now. TODO: Ask @P-Rose about this, or delete it, or look into whether it's important to keep / fix it the right way.\n\nAssertion output:\n> Environment: ApplyEffectiveActiveState called from invalid state 3. Only Init or Active are valid; the activation layer must settle before applying."
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 9644560530772157953,
+                    "DisabledComponents": {
+                        "SimpleStateComponent": {
+                            "$type": "GenericComponentWrapper",
+                            "Id": 11972412753629647491,
+                            "m_template": {
+                                "$type": "SimpleStateComponent",
+                                "InitialStateName": "Play",
+                                "States": [
+                                    {
+                                        "Name": "Play",
+                                        "EntityIds": [
+                                            ""
+                                        ]
+                                    },
+                                    {
+                                        "Name": "Pause",
+                                        "EntityIds": [
+                                            ""
+                                        ]
+                                    }
+                                ]
+                            }
+                        }
+                    }
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 6342485252337148077
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 13240558687808959225,
+                    "Child Entity Order": [
+                        "Entity_[2125745801826]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 7101172901914368433,
+                    "ComponentOrderEntryArray": [
+                        {
+                            "ComponentId": 4735634146800169004
+                        },
+                        {
+                            "ComponentId": 11972412753629647491,
+                            "SortIndex": 1
+                        },
+                        {
+                            "ComponentId": 13370307467630608096,
+                            "SortIndex": 2
+                        }
+                    ]
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 822486438696983585
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 16896393074329056645
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 5839866591903863147
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 6138459018990253797
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 4735634146800169004,
+                    "Parent Entity": "ContainerEntity",
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[2125745801826]": {
+            "Id": "Entity_[2125745801826]",
+            "Name": "Global Sky",
+            "Components": {
+                "AZ::Render::EditorHDRiSkyboxComponent": {
+                    "$type": "AZ::Render::EditorHDRiSkyboxComponent",
+                    "Id": 8868856483139829950,
+                    "Controller": {
+                        "Configuration": {
+                            "CubemapAsset": {
+                                "assetId": {
+                                    "guid": "{FE008EDF-709B-5F56-AADF-A1FE4231F9EF}",
+                                    "subId": 1000
+                                },
+                                "assetHint": "assets/skybox/painterly sky bgs (158)_skyboxcm.png.streamingimage"
+                            }
+                        }
+                    }
+                },
+                "AZ::Render::EditorImageBasedLightComponent": {
+                    "$type": "AZ::Render::EditorImageBasedLightComponent",
+                    "Id": 11713094392811153221,
+                    "Controller": {
+                        "Configuration": {
+                            "diffuseImageAsset": {
+                                "assetId": {
+                                    "guid": "{2081FA34-0967-5E1B-984B-8D4A553A09C6}",
+                                    "subId": 3000
+                                },
+                                "assetHint": "assets/skybox/painterly sky bgs (158)_iblglobalcm_ibldiffuse.png.streamingimage"
+                            },
+                            "specularImageAsset": {
+                                "assetId": {
+                                    "guid": "{2081FA34-0967-5E1B-984B-8D4A553A09C6}",
+                                    "subId": 2000
+                                },
+                                "assetHint": "assets/skybox/painterly sky bgs (158)_iblglobalcm_iblspecular.png.streamingimage"
+                            }
+                        }
+                    },
+                    "diffuseImageAsset": {
+                        "assetId": {
+                            "guid": "{2081FA34-0967-5E1B-984B-8D4A553A09C6}",
+                            "subId": 3000
+                        },
+                        "assetHint": "assets/skybox/painterly sky bgs (158)_iblglobalcm_ibldiffuse.png.streamingimage"
+                    },
+                    "specularImageAsset": {
+                        "assetId": {
+                            "guid": "{2081FA34-0967-5E1B-984B-8D4A553A09C6}",
+                            "subId": 2000
+                        },
+                        "assetHint": "assets/skybox/painterly sky bgs (158)_iblglobalcm_iblspecular.png.streamingimage"
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 2192476824702620858
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12465262372597409305
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 7295059197762940960
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 17799424192281456270,
+                    "ComponentOrderEntryArray": [
+                        {
+                            "ComponentId": 3755692276109167337
+                        },
+                        {
+                            "ComponentId": 6553706497599922432,
+                            "SortIndex": 1
+                        },
+                        {
+                            "ComponentId": 17799424192281456270,
+                            "SortIndex": 2
+                        },
+                        {
+                            "ComponentId": 7295059197762940960,
+                            "SortIndex": 3
+                        },
+                        {
+                            "ComponentId": 10372667056807733738,
+                            "SortIndex": 4
+                        },
+                        {
+                            "ComponentId": 15060492502822703358,
+                            "SortIndex": 5
+                        },
+                        {
+                            "ComponentId": 1046625533322153349,
+                            "SortIndex": 6
+                        },
+                        {
+                            "ComponentId": 12465262372597409305,
+                            "SortIndex": 7
+                        },
+                        {
+                            "ComponentId": 2192476824702620858,
+                            "SortIndex": 8
+                        },
+                        {
+                            "ComponentId": 11713094392811153221,
+                            "SortIndex": 9
+                        },
+                        {
+                            "ComponentId": 8868856483139829950,
+                            "SortIndex": 10
+                        }
+                    ]
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 15060492502822703358
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 6553706497599922432
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 1046625533322153349
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10372667056807733738
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 3755692276109167337,
+                    "Parent Entity": "Entity_[1992601815650]",
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[429867055128]": {
+            "Id": "Entity_[429867055128]",
+            "Name": "aaaaaaaaa2_FBX",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 1440636659508264597
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 2596735366779574577
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 12615988188889886278,
+                    "Child Entity Order": [
+                        "Entity_[434162022424]",
+                        "Entity_[438456989720]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 255541582182792023
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 4027211895342631020
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 592714543217788285
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 14147199961550049631
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 4053866038574645764
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11242334538511947913,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Rotate": [
+                            0.0,
+                            0.0,
+                            180.0
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[434162022424]": {
+            "Id": "Entity_[434162022424]",
+            "Name": "Plane001",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 12644837545972680629,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
+                                    "subId": 279625919
+                                },
+                                "assetHint": "assets/art/default_aaaaaaaaa2_ea38de5e_edc1_5a51_9093_af58480ccde1_.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 12191322828338546224
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 3778282108183434633
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 4861163707928106145
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 15716509756731319197
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 5447872030085389772
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1345074932835042096
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 2789646388541839175
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 10389792225534691596
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 629513513356758006
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 8956918467793209100,
+                    "Parent Entity": "Entity_[429867055128]",
+                    "Transform Data": {
+                        "Translate": [
+                            5.573305606842041,
+                            -2.1891140937805176,
+                            -0.13126610219478607
+                        ],
+                        "Rotate": [
+                            0.000002504477834008867,
+                            0.000002504477834008867,
+                            -89.99998474121094
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[438456989720]": {
+            "Id": "Entity_[438456989720]",
+            "Name": "Plane002",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 12050080317557370084,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
+                                    "subId": 275115166
+                                },
+                                "assetHint": "assets/art/default_aaaaaaaaa2_9f3b4a0d_5b7d_5a3a_8298_5a70f30ea276_.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 7953177289152072297
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 7950972185408974902
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 15924030219054722017
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 6048460991986303881
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 468334567430939233
+                },
+                "EditorMeshColliderComponent": {
+                    "$type": "EditorMeshColliderComponent",
+                    "Id": 6683183840025884478,
+                    "ColliderConfiguration": {
+                        "Simulated": false,
+                        "Position": [
+                            0.0,
+                            0.0,
+                            -6.0
+                        ],
+                        "Rotation": [
+                            -0.7071067690849304,
+                            0.0,
+                            0.0,
+                            0.7071067094802856
+                        ],
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "DefaultMaterial"
+                                },
+                                {
+                                    "Name": "Material #58"
+                                },
+                                {
+                                    "Name": "01 - Default"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "PhysicsAsset": {
+                            "Asset": {
+                                "assetId": {
+                                    "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
+                                    "subId": 119678449
+                                },
+                                "assetHint": "assets/art/aaaaaaaaa2.fbx.pxmesh"
+                            },
+                            "Configuration": {
+                                "PhysicsAsset": {
+                                    "assetId": {
+                                        "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
+                                        "subId": 119678449
+                                    },
+                                    "loadBehavior": "QueueLoad",
+                                    "assetHint": "assets/art/aaaaaaaaa2.fbx.pxmesh"
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 7573345921537928622
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 6093962974731973794
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 15664680819584170534
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 18039059923071953119
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 6563209543287249272,
+                    "Parent Entity": "Entity_[429867055128]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.07463110238313675,
+                            -5.70721435546875,
+                            0.0
+                        ],
+                        "Rotate": [
+                            89.99998474121094,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[4664071473762]": {
+            "Id": "Entity_[4664071473762]",
+            "Name": "Obstacle",
+            "Components": {
+                "EditorColliderComponent": {
+                    "$type": "EditorColliderComponent",
+                    "Id": 3752214508933063833,
+                    "ColliderConfiguration": {
+                        "Trigger": true,
+                        "Simulated": false,
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "Entire object"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "ShapeType": 1,
+                        "Box": {
+                            "Configuration": [
+                                4.0,
+                                4.0,
+                                4.0
+                            ]
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 8626353080760578226
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 7733037360185240380
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 15199747483087101169
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4458890388227178154,
+                    "ComponentOrderEntryArray": [
+                        {
+                            "ComponentId": 8443077284358483364
+                        },
+                        {
+                            "ComponentId": 5599105269768519023,
+                            "SortIndex": 1
+                        },
+                        {
+                            "ComponentId": 4458890388227178154,
+                            "SortIndex": 2
+                        },
+                        {
+                            "ComponentId": 15199747483087101169,
+                            "SortIndex": 3
+                        },
+                        {
+                            "ComponentId": 11354923655947605563,
+                            "SortIndex": 4
+                        },
+                        {
+                            "ComponentId": 16504306514456530123,
+                            "SortIndex": 5
+                        },
+                        {
+                            "ComponentId": 18329375102908498425,
+                            "SortIndex": 6
+                        },
+                        {
+                            "ComponentId": 7733037360185240380,
+                            "SortIndex": 7
+                        },
+                        {
+                            "ComponentId": 8626353080760578226,
+                            "SortIndex": 8
+                        },
+                        {
+                            "ComponentId": 886344863453351047,
+                            "SortIndex": 9
+                        },
+                        {
+                            "ComponentId": 3752214508933063833,
+                            "SortIndex": 10
+                        }
+                    ]
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 16504306514456530123
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 5599105269768519023
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 18329375102908498425
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 16807235159024821226
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 886344863453351047,
+                    "Tags": [
+                        "oDerby.Trigger",
+                        "oDerby.Trigger.Obstacle"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 11354923655947605563
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 8443077284358483364,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            -0.1345362663269043,
+                            34.74700927734375,
+                            -9.623146057128906
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[5789352905314]": {
+            "Id": "Entity_[5789352905314]",
+            "Name": "Ramp",
+            "Components": {
+                "EditorColliderComponent": {
+                    "$type": "EditorColliderComponent",
+                    "Id": 3752214508933063833,
+                    "ColliderConfiguration": {
+                        "Trigger": true,
+                        "Simulated": false,
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "Entire object"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "ShapeType": 1,
+                        "Box": {
+                            "Configuration": [
+                                40.0,
+                                4.0,
+                                4.0
+                            ]
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 8626353080760578226
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 7733037360185240380
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 15199747483087101169
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4458890388227178154,
+                    "ComponentOrderEntryArray": [
+                        {
+                            "ComponentId": 8443077284358483364
+                        },
+                        {
+                            "ComponentId": 5599105269768519023,
+                            "SortIndex": 1
+                        },
+                        {
+                            "ComponentId": 4458890388227178154,
+                            "SortIndex": 2
+                        },
+                        {
+                            "ComponentId": 15199747483087101169,
+                            "SortIndex": 3
+                        },
+                        {
+                            "ComponentId": 11354923655947605563,
+                            "SortIndex": 4
+                        },
+                        {
+                            "ComponentId": 16504306514456530123,
+                            "SortIndex": 5
+                        },
+                        {
+                            "ComponentId": 18329375102908498425,
+                            "SortIndex": 6
+                        },
+                        {
+                            "ComponentId": 7733037360185240380,
+                            "SortIndex": 7
+                        },
+                        {
+                            "ComponentId": 8626353080760578226,
+                            "SortIndex": 8
+                        },
+                        {
+                            "ComponentId": 886344863453351047,
+                            "SortIndex": 9
+                        },
+                        {
+                            "ComponentId": 3752214508933063833,
+                            "SortIndex": 10
+                        }
+                    ]
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 16504306514456530123
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 5599105269768519023
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 18329375102908498425
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 16807235159024821226
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 886344863453351047,
+                    "Tags": [
+                        "oDerby.Trigger",
+                        "oDerby.Trigger.Ramp"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 11354923655947605563
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 8443077284358483364,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            -0.1345362663269043,
+                            119.83809661865234,
+                            -30.74567222595215
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        }
+    },
+    "Instances": {
+        "Instance_[2336199199330]": {
+            "Source": "Prefabs/Player.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 1.2357234954833984
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 12.473795890808104
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -2.456367015838623
+                }
+            ]
+        }
+    }
+}
