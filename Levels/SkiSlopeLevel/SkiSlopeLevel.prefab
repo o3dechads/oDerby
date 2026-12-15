@@ -42,7 +42,8 @@
                     "Entity_[4664071473762]",
                     "Entity_[5789352905314]",
                     "Entity_[429867055128]",
-                    "Entity_[900430188881]"
+                    "Entity_[900430188881]",
+                    "Instance_[598096736081]/ContainerEntity"
                 ]
             },
             "EditorInspectorComponent": {
@@ -1037,6 +1038,1011 @@
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
                     "value": -2.456367015838623
+                }
+            ]
+        },
+        "Instance_[598096736081]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -22.933961868286133
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -11.532479286193848
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 3.9204983711242676
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -25.775720596313477
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 0.06855201721191406
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -0.33733612298965454
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": 11.486930847167969
+                }
+            ]
+        },
+        "Instance_[606686670673]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -28.90364646911621
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -37.04557800292969
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 14.086515426635742
+                }
+            ]
+        },
+        "Instance_[619571572561]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -28.90364646911621
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -31.495712280273438
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 12.720961570739746
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.484009742736816
+                }
+            ]
+        },
+        "Instance_[632456474449]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.15546417236328
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 5.251093864440918
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -3.070626735687256
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 9.468902587890625
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 19.751148223876953
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -6.9573445320129395
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -15.337592124938965
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": 4.020933628082275
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 45.77872848510742
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 4.049798965454102
+                }
+            ]
+        },
+        "Instance_[636751441745]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 12.475929260253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -1.0810720920562744
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -18.693023681640625
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 28.35538101196289
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -9.235006332397461
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.48400592803955
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 88.0340347290039
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.8772004842758179
+                }
+            ]
+        },
+        "Instance_[641046409041]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -22.881942749023438
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -3.4002928733825684
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.4207223653793335
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -25.775726318359375
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": -46.506553649902344
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.7755382061004639
+                }
+            ]
+        },
+        "Instance_[671111180113]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.15546417236328
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -6.02659273147583
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 2.2695133686065674
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.484009742736816
+                }
+            ]
+        },
+        "Instance_[675406147409]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 3.1978185176849365
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 3.1978185176849365
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 3.1978185176849365
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -22.630125045776367
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -28.869415283203125
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 10.872171401977539
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -25.775741577148438
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": 0.000001707547198748216
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 40.43341827392578
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 3.1978185176849365
+                }
+            ]
+        },
+        "Instance_[679701114705]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -28.90364646911621
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -20.21802520751953
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 8.099079132080078
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.8493140935897827
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.8493140935897827
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.8493140935897827
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.8493140935897827
+                }
+            ]
+        },
+        "Instance_[683996082001]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.15546417236328
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -11.576458930969238
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 3.6350669860839844
+                }
+            ]
+        },
+        "Instance_[688291049297]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -23.185779571533203
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 13.936641693115234
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -6.53095006942749
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -25.775726318359375
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": -0.000001707547198748216
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": -61.343544006347656
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.7755382061004639
+                }
+            ]
+        },
+        "Instance_[692586016593]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -28.90364646911621
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -16.55495834350586
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 6.705569744110107
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.484009742736816
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 12.475929260253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -1.9866752624511719
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -1.7218191623687744
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -2.578378915786743
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 2.326709270477295
+                }
+            ]
+        },
+        "Instance_[748420591441]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 12.475929260253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -1.0810720920562744
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.209672927856445
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 53.31289291381836
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -16.428348541259766
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.48400592803955
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 88.0340347290039
+                }
+            ]
+        },
+        "Instance_[761305493329]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -22.881942749023438
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 42.53413772583008
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -12.629984855651855
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -25.77573013305664
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": -46.50657272338867
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.7755382061004639
+                }
+            ]
+        },
+        "Instance_[765600460625]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 12.475929260253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -1.0810720920562744
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.15546417236328
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 8.914163589477539
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -3.7458786964416504
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.4840087890625
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": 4.26886799687054e-7
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 88.0340347290039
+                }
+            ]
+        },
+        "Instance_[769895427921]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 4.36769962310791
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 12.475929260253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -1.0810720920562744
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 2.326709270477295
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -18.693023681640625
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -17.57904815673828
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 3.8157007694244385
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -13.48400592803955
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 88.0340347290039
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.8772004842758179
+                }
+            ]
+        },
+        "Instance_[774190395217]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -29.15546417236328
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 51.185523986816406
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -16.121334075927734
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 4.049798965454102
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": 9.572027206420898
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 20.139190673828125
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -5.54255485534668
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -15.337592124938965
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": 4.020933628082275
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": 45.77872848510742
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 4.049798965454102
+                }
+            ]
+        },
+        "Instance_[778485362513]": {
+            "Source": "Assets/Art/Prefabs/PineTree.prefab",
+            "Patches": [
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
+                    "value": 1.7755382061004639
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
+                    "value": "../ContainerEntity"
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
+                    "value": -23.185779571533203
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": 61.071632385253906
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": -17.095491409301758
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -14.866291999816895
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
+                    "value": 5.905021667480469
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
+                    "value": -61.907901763916016
+                },
+                {
+                    "op": "replace",
+                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 1.7755382061004639
                 }
             ]
         }
