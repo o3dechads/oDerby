@@ -1,0 +1,10 @@
+{
+    "materialType": "@gemroot:Atom_Feature_Common@/Assets/Materials/Types/StandardPBR.materialtype",
+    "materialTypeVersion": 5,
+    "propertyValues": {
+        "baseColor.textureMap": "../Textures/Snow005_2K-PNG_Color.png",
+        "roughness.textureMap": "../Textures/Snow005_2K-PNG_Roughness.png",
+        "uv.tileU": 5.0,
+        "uv.tileV": 5.0
+    }
+}
