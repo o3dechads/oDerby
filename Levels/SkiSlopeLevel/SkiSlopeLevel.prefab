@@ -39,10 +39,7 @@
                 "Child Entity Order": [
                     "Entity_[1992601815650]",
                     "Instance_[2336199199330]/ContainerEntity",
-                    "Entity_[4664071473762]",
-                    "Entity_[5789352905314]",
-                    "Entity_[429867055128]",
-                    "Entity_[900430188881]"
+                    "Entity_[540834492765]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -380,7 +377,6 @@
                     "$type": "EditorEntitySortComponent",
                     "Id": 12615988188889886278,
                     "Child Entity Order": [
-                        "Entity_[434162022424]",
                         "Entity_[438456989720]"
                     ]
                 },
@@ -407,87 +403,12 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 11242334538511947913,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Rotate": [
                             0.0,
                             0.0,
                             180.0
-                        ]
-                    },
-                    "IsStatic": true
-                }
-            }
-        },
-        "Entity_[434162022424]": {
-            "Id": "Entity_[434162022424]",
-            "Name": "Plane001",
-            "Components": {
-                "AZ::Render::EditorMeshComponent": {
-                    "$type": "AZ::Render::EditorMeshComponent",
-                    "Id": 12644837545972680629,
-                    "Controller": {
-                        "Configuration": {
-                            "ModelAsset": {
-                                "assetId": {
-                                    "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
-                                    "subId": 279625919
-                                },
-                                "assetHint": "assets/art/default_aaaaaaaaa2_ea38de5e_edc1_5a51_9093_af58480ccde1_.fbx.azmodel"
-                            }
-                        }
-                    }
-                },
-                "EditorDisabledCompositionComponent": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 12191322828338546224
-                },
-                "EditorEntityIconComponent": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 3778282108183434633
-                },
-                "EditorEntitySortComponent": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 4861163707928106145
-                },
-                "EditorInspectorComponent": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 15716509756731319197
-                },
-                "EditorLockComponent": {
-                    "$type": "EditorLockComponent",
-                    "Id": 5447872030085389772
-                },
-                "EditorOnlyEntityComponent": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 1345074932835042096
-                },
-                "EditorPendingCompositionComponent": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 2789646388541839175
-                },
-                "EditorStaticRigidBodyComponent": {
-                    "$type": "EditorStaticRigidBodyComponent",
-                    "Id": 10389792225534691596
-                },
-                "EditorVisibilityComponent": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 629513513356758006
-                },
-                "TransformComponent": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 8956918467793209100,
-                    "Parent Entity": "Entity_[429867055128]",
-                    "Transform Data": {
-                        "Translate": [
-                            5.573305606842041,
-                            -2.1891140937805176,
-                            -0.13126610219478607
-                        ],
-                        "Rotate": [
-                            0.000002504477834008867,
-                            0.000002504477834008867,
-                            -89.99998474121094
                         ]
                     },
                     "IsStatic": true
@@ -742,7 +663,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 8443077284358483364,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             -0.1345362663269043,
@@ -751,6 +672,62 @@
                         ]
                     },
                     "IsStatic": true
+                }
+            }
+        },
+        "Entity_[540834492765]": {
+            "Id": "Entity_[540834492765]",
+            "Name": "TheSlope",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 6409623453393075945
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12192283193061676548
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 4002902000112747686,
+                    "Child Entity Order": [
+                        "Entity_[4664071473762]",
+                        "Entity_[5789352905314]",
+                        "Entity_[429867055128]",
+                        "Entity_[900430188881]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 16183081352990004274
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 10679484894093718804
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 6621659543822556456
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 12317064529477482321
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10768186932340489846
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 10357985706705010812,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            45.4608268737793,
+                            -18.173419952392578
+                        ]
+                    }
                 }
             }
         },
@@ -875,7 +852,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 8443077284358483364,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             -0.1345362663269043,
@@ -889,7 +866,7 @@
         },
         "Entity_[900430188881]": {
             "Id": "Entity_[900430188881]",
-            "Name": "Entity1",
+            "Name": "PhysicalRamp",
             "Components": {
                 "AZ::Render::EditorMeshComponent": {
                     "$type": "AZ::Render::EditorMeshComponent",
@@ -996,7 +973,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 4519243243796133808,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             0.0,
@@ -1020,6 +997,56 @@
             "Patches": [
                 {
                     "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/0",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/1",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/2",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -2.8873376846313477
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 1.8447595834732056
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -9.99998950958252
+                },
+                {
+                    "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
                     "value": "../ContainerEntity"
                 },
@@ -1031,12 +1058,42 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 12.473795890808104
+                    "value": 13.671365737915039
                 },
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -2.456367015838623
+                    "value": -3.737457752227783
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/EditorCharacterControllerComponent/ShapeConfig/Capsule/Radius",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/MoveInputSpeedX",
+                    "value": 0.20000000298023224
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/MoveInputSpeedY",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AutoSlideSpeed",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/SteepnessSpeedMultiplier",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
+                    "value": 0.9800000190734863
                 }
             ]
         }
