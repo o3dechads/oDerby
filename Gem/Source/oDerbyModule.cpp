@@ -9,6 +9,7 @@
 #include <Source/Components/MoverClientInputInjectorComponent.h>
 // @Christian: TODO: [todo] Make our own `CreateComponentDescriptors` function for our own custom AutoGen components, similar to the Multiplayer gem's AutoComponents.
 #include <Source/AutoGen/MainMenuGameStateLevelComponent.GameStateLevelComponent.h>
+#include <Source/Components/TriggerDetectComponent.h>
 
 namespace oDerby
 {
@@ -26,6 +27,7 @@ namespace oDerby
                 MoverComponent::CreateDescriptor(),
                 MoverClientInputInjectorComponent::CreateDescriptor(),
                 MainMenuGameStateLevelComponent::CreateDescriptor(),
+                TriggerDetectComponent::CreateDescriptor(),
                 }
             );
 

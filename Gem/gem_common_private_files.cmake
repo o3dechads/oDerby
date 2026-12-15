@@ -18,4 +18,6 @@ list(APPEND FILES
     Source/Components/MoverClientInputInjectorComponent.cpp
     Source/GameStates/MainMenu.h
     Source/GameStates/MainMenu.cpp
+    Source/Components/TriggerDetectComponent.h
+    Source/Components/TriggerDetectComponent.cpp
 )

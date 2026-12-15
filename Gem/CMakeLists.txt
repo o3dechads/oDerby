@@ -45,6 +45,7 @@ ly_add_target(
             AZ::AzFramework
             AZ::AzNetworking
             Gem::GameState
+            Gem::LmbrCentral.API
 )
 
 # Add our actual ".API" targets.
@@ -150,6 +151,7 @@ ly_add_target(
             Gem::O3deUtils_Misc.Unified
             Gem::StartingPointInput.Unified
             Gem::LyShine.Unified
+            Gem::LmbrCentral.Unified
 )
 
 ly_add_target(
@@ -166,6 +168,7 @@ ly_add_target(
             Gem::Multiplayer.Server.Static
             Gem::O3deUtils_Core.Servers
             Gem::O3deUtils_Misc.Servers
+            Gem::LmbrCentral.Servers
 )
 
 ly_add_target(
@@ -185,6 +188,7 @@ ly_add_target(
             Gem::O3deUtils_Misc.Clients
             Gem::StartingPointInput.Clients
             Gem::LyShine.Clients
+            Gem::LmbrCentral.Clients
 )
 
 # Unset these variables, as they are no longer needed.

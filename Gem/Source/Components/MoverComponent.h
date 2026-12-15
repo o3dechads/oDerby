@@ -6,9 +6,14 @@
 #include <AzCore/Component/TickBus.h>
 #include <AzCore/Math/Vector3.h>
 #include <AzCore/Math/Vector2.h>
+#include <oDerby/TriggerDetectInterface.h>
 
 namespace oDerby
 {
+    // @Christian: TODO: [techdebt][tag] Use a proper "gameplay tag" system instead of LmbrCentral's tag component.
+    constexpr LmbrCentral::Tag oDerbyTriggerRampTag = AZ_CRC_CE("oDerby.Trigger.Ramp");
+    constexpr LmbrCentral::Tag oDerbyTriggerObstacleTag = AZ_CRC_CE("oDerby.Trigger.Obstacle");
+
     //! @class MoverComponent
     //! @brief Local gameplay functionality of movement. This is driven by local input values and manually ticked which
     //! can be controlled by the `MoverRequestBus`.
@@ -16,6 +21,10 @@ namespace oDerby
         : public AZ::Component
         , protected MoverRequestBus::Handler
         , private AZ::TickBus::Handler
+        // @Christian: TODO: [techdebt] Move this gameplay logic of entering triggers outside of this mover component. This "mover" component is
+        // starting to turn into a monolithic gameplay handling component. That's okay for now since it makes things really easy for this game jam, but
+        // we should have a better design for our gameplay code.
+        , protected TriggerDetectNotificationBus::Handler
     {
     public:
 
@@ -47,7 +56,16 @@ namespace oDerby
         void SetMoveRightAxis(float newValue) override;
         //! @}
 
+        //! TriggerDetectNotificationBus::Handler overrides.
+        //! @{
+        void OnMovedThroughTrigger(const LmbrCentral::Tags& triggerEntityTags) override;
+        //! @}
+
         AZ::Vector3 GetQueryOrigin() const;
+
+        void OnEnteredRamp();
+
+        void OnEnteredObstacle();
 
     private:
 

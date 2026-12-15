@@ -99,13 +99,13 @@ namespace oDerby
         {
             eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
             eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)
@@ -126,13 +126,13 @@ namespace oDerby
         {
             eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
             eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)
@@ -153,13 +153,13 @@ namespace oDerby
         {
             eventNameString = InputEventNames::MoveForwardAxis;
 
-            MoverRequestFunctions::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveForwardAxis(m_parentComponent.GetEntityId(), value);
         }
         else if (currentBusId == m_moveRightAxisNotificationId)
         {
             eventNameString = InputEventNames::MoveRightAxis;
 
-            MoverRequestFunctions::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
+            MoverRequests::SetMoveRightAxis(m_parentComponent.GetEntityId(), value);
         }
 
         if (cl_oDerby_moverInput_enableClientInputEventLogs)

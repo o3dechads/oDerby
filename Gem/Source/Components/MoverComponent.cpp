@@ -15,6 +15,7 @@
 #include <AzFramework/Physics/Character.h>
 #include <AzCore/std/math.h>
 #include <AzCore/std/algorithm.h>
+#include <CppUtils/Core/Algorithm.h>
 
 namespace
 {
@@ -94,12 +95,14 @@ namespace oDerby
     {
         MoverRequestBus::Handler::BusConnect(GetEntityId());
         AZ::TickBus::Handler::BusConnect();
+        TriggerDetectNotificationBus::Handler::BusConnect(GetEntityId());
     }
 
     void MoverComponent::Deactivate()
     {
         MoverRequestBus::Handler::BusDisconnect(GetEntityId());
         AZ::TickBus::Handler::BusDisconnect();
+        TriggerDetectNotificationBus::Handler::BusDisconnect(GetEntityId());
     }
 
     void MoverComponent::TickGameplay(float deltaTime)
@@ -180,11 +183,7 @@ namespace oDerby
         groundRayCastRequest.m_filterCallback =
             [selfEntityId = GetEntityId()](const AzPhysics::SimulatedBody* body, const Physics::Shape* /*shape*/) -> AzPhysics::SceneQuery::QueryHitType
             {
-                if (!body)
-                {
-                    return AzPhysics::SceneQuery::QueryHitType::Block;
-                }
-
+                AZ_Assert(body, "Hit body shouldn't ever be null.");
                 if (body->GetEntityId() == selfEntityId)
                 {
                     return AzPhysics::SceneQuery::QueryHitType::None;
@@ -213,7 +212,7 @@ namespace oDerby
             return;
         }
 
-        AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
+        const AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
 
         AZ::Vector3 queryStartToHitPositionDelta = hit.m_position - groundCastStart;
 
@@ -236,6 +235,8 @@ namespace oDerby
             logString += valueString;
             AZLOG_INFO(logString.data());
         }
+
+        MoverNotificationBus::Event(GetEntityId(), &MoverNotificationBus::Events::OnMoved, actualDisplacement);
 
         m_previousTickDeltaTime = deltaTime;
         m_previousTickNetMoveDisplacement = actualDisplacement;
@@ -262,6 +263,23 @@ namespace oDerby
         m_localGameplayInputs.m_moveRightAxis = newValue;
     }
 
+    void MoverComponent::OnMovedThroughTrigger(const LmbrCentral::Tags& triggerEntityTags)
+    {
+        // @Christian: TODO: [techdebt] Move this gameplay logic of entering triggers outside of this mover component. This "mover" component is
+        // starting to turn into a monolithic gameplay handling component. That's okay for now since it makes things really easy for this game jam, but
+        // we should have a better design for our gameplay code.
+
+        if (CppUtils::contains(triggerEntityTags, oDerbyTriggerObstacleTag))
+        {
+            OnEnteredObstacle();
+        }
+
+        if (CppUtils::contains(triggerEntityTags, oDerbyTriggerRampTag))
+        {
+            OnEnteredRamp();
+        }
+    }
+
     AZ::Vector3 MoverComponent::GetQueryOrigin() const
     {
         if (m_queryOriginEntityRef.IsValid())
@@ -277,12 +295,20 @@ namespace oDerby
             logString += __func__;
             logString += ": Query location entity ref ID is invalid. Falling back on current entity's location.";
 
-            AZLOG_INFO(logString.data());
+            AZLOG_WARN(logString.data());
         }
 
         AZ::Vector3 currentTranslation{};
         AZ::TransformBus::EventResult(currentTranslation, GetEntityId(), &AZ::TransformBus::Events::GetWorldTranslation);
         return currentTranslation;
+    }
+
+    void MoverComponent::OnEnteredRamp()
+    {
+    }
+
+    void MoverComponent::OnEnteredObstacle()
+    {
     }
 
     void MoverComponent::OnTick(float deltaTime, [[maybe_unused]] AZ::ScriptTimePoint time)

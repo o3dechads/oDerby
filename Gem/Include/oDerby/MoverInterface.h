@@ -2,15 +2,28 @@
 #pragma once
 
 #include <AzCore/Component/ComponentBus.h>
+#include <oDerbyConfiguration.h>
+#include <AzCore/Math/Vector3.h>
 
 namespace oDerby
 {
-    class MoverRequests
+    class MoverNotificationInterface
+        : public AZ::ComponentBus
+    {
+    public:
+        virtual ~MoverNotificationInterface() = default;
+
+        virtual void OnMoved(const AZ::Vector3& displacement) = 0;
+    };
+
+    using MoverNotificationBus = AZ::EBus<MoverNotificationInterface>;
+
+    class MoverRequestInterface
         : public AZ::ComponentBus
     {
     public:
 
-        AZ_RTTI(oDerby::MoverRequests, "{35B456CC-FE8F-41B5-80EB-AB07C13F3AB4}");
+        AZ_RTTI(oDerby::MoverRequestInterface, "{35B456CC-FE8F-41B5-80EB-AB07C13F3AB4}");
 
         virtual void TickGameplay(float deltaTime) = 0;
 
@@ -21,38 +34,39 @@ namespace oDerby
         virtual void SetMoveRightAxis(float newValue) = 0;
     };
 
-    using MoverRequestBus = AZ::EBus<MoverRequests>;
+    using MoverRequestBus = AZ::EBus<MoverRequestInterface>;
 
-    namespace MoverRequestFunctions
+    namespace MoverRequests
     {
-        AZ_FORCE_INLINE float TickGameplay(const AZ::EntityId& entityId, float deltaTime)
+        inline float TickGameplay(const AZ::EntityId& entityId, float deltaTime)
         {
             MoverRequestBus::Event(entityId, &MoverRequestBus::Events::TickGameplay, deltaTime);
         }
 
-        AZ_FORCE_INLINE float GetMoveForwardAxis(const AZ::EntityId& entityId)
+        inline float GetMoveForwardAxis(const AZ::EntityId& entityId)
         {
             float result{};
             MoverRequestBus::EventResult(result, entityId, &MoverRequestBus::Events::GetMoveForwardAxis);
             return result;
         }
 
-        AZ_FORCE_INLINE float GetMoveRightAxis(const AZ::EntityId& entityId)
+        inline float GetMoveRightAxis(const AZ::EntityId& entityId)
         {
             float result{};
             MoverRequestBus::EventResult(result, entityId, &MoverRequestBus::Events::GetMoveRightAxis);
             return result;
         }
 
-        AZ_FORCE_INLINE void SetMoveForwardAxis(const AZ::EntityId& entityId, float newValue)
+        inline void SetMoveForwardAxis(const AZ::EntityId& entityId, float newValue)
         {
             MoverRequestBus::Event(entityId, &MoverRequestBus::Events::SetMoveForwardAxis, newValue);
         }
 
-        AZ_FORCE_INLINE void SetMoveRightAxis(const AZ::EntityId& entityId, float newValue)
+        inline void SetMoveRightAxis(const AZ::EntityId& entityId, float newValue)
         {
             MoverRequestBus::Event(entityId, &MoverRequestBus::Events::SetMoveRightAxis, newValue);
         }
     }
-
 }
+
+AZ_DECLARE_EBUS_MULTI_ADDRESS(ODERBY_API, oDerby::MoverNotificationInterface);

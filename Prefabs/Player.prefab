@@ -258,7 +258,8 @@
                         "Entity_[805157340707]",
                         "Entity_[1028495640099]",
                         "Entity_[500086558265]",
-                        "Entity_[405399622060]"
+                        "Entity_[405399622060]",
+                        "Entity_[713369289566]"
                     ]
                 },
                 "EditorInspectorComponent": {
@@ -305,6 +306,94 @@
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 16396198651694244670,
                     "Parent Entity": "ContainerEntity"
+                },
+                "TriggerDetectComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 1318460234797301921,
+                    "m_template": {
+                        "$type": "TriggerDetectComponent",
+                        "SelfColliderEntityRef": "Entity_[713369289566]"
+                    }
+                }
+            }
+        },
+        "Entity_[713369289566]": {
+            "Id": "Entity_[713369289566]",
+            "Name": "SelfCollider",
+            "Components": {
+                "EditorColliderComponent": {
+                    "$type": "EditorColliderComponent",
+                    "Id": 2104414052586647750,
+                    "ColliderConfiguration": {
+                        "Trigger": true,
+                        "Simulated": false,
+                        "InSceneQueries": false,
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "Entire object"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "ShapeType": 3,
+                        "Cylinder": {
+                            "Configuration": {
+                                "CookedData": "TlhTAUNWWE0OAAAAAAAAAElDRQFDTEhMCQAAACAAAAAwAAAAEgAAAGAAAABP85I+h2IxPwAAAL/izQyzAABAPwAAAL/izQyzAABAPwAAAD9P85I+h2IxPwAAAD+2wwc/tsMHPwAAAD+2wwc/tsMHPwAAAL+HYjG/TvOSPgAAAL8AAEC/4s2MswAAAL8AAEC/4s2MswAAAD+HYjG/TvOSPgAAAD+3wwe/tsMHPwAAAD+3wwe/tsMHPwAAAL9U85I+hmIxvwAAAL+4wwc/tcMHvwAAAL+4wwc/tcMHvwAAAD9U85I+hmIxvwAAAD/UNNMzAABAvwAAAD/UNNMzAABAvwAAAL9N85K+h2IxvwAAAD+2wwe/t8MHvwAAAD+2wwe/t8MHvwAAAL9N85K+h2IxvwAAAL+GYjG/UvOSvgAAAD+GYjG/UvOSvgAAAL+IYjE/TPOSvgAAAD8AAEA/AAAAAAAAAD+GYjE/UPOSPgAAAD9R85K+hmIxPwAAAD9R85K+hmIxPwAAAL+IYjE/TPOSvgAAAL8AAEA/AAAAAAAAAL+GYjE/UPOSPgAAAL8AAAAAAAAAAAAAgD8AAAC/AAAQAL/FRz69FHs/AAAAAI5PPL8QAAQQ2zkOPzDbVD8AAAAAjk88vxQABBO9FHu/v8VHPgAAAACOTzy/GAAEGDLbVL/YOQ4/AAAAAI5PPL8cAAQN3DkOPzHbVL8AAAAAkE88vyAABArMxUc+vhR7vwAAAACPTzy/JAAEG9c5Dr8z21S/AAAAAI9PPL8oAAQAv8VHvr0Ue78AAAAAjk88vywABAC9FHu/zcVHvgAAAACPTzy/MAAEGTLbVL/aOQ6/AAAAAI9PPL80AAQa2TkOvzLbVD8AAAAAjk88vzgABAzNxUe+vRR7PwAAAACOTzy/PAAEDL8Uez+4xUe+AAAAAI9PPL9AAAQHMttUP9g5Dr8AAAAAjk88v0QABAYy21Q/2jkOPwAAAACOTzy/SAAEFr0Uez/NxUc+AAAAAI5PPL9MAAQHAAAAAAAAAAAAAIC/AAAAv1AAEAIWExIQDw4YGRoEAwIbCgkIAAECAwADBAUGBwgJBgkKCwwNDg8MDxAREhMUFRIVERAWCAcXFhcUExwLChscGwIBHR4ZGB0YDg0fBQQaHxoZHh8eHQ0MERUUFwcGCxwBAAUACgAHAAgABgAFAA4ADQAQAA8AAgABAAwACwAEAAMACQERAQwBAgIPAhEDEQMJAwQECwQRBREFDgUGBggGEQcKBxEHCAgRCREJCgoRCxELDAwRDRENEA0ODhEPEQ8QEBEBAhEBDBEAAQwAAQIAAg8CDxEDBBEDCREAAwkAAwQABAsECxEFBhEFDhEABQ4ABQYABggGCBEABwgABwoHChEHCBEACQoJChEADQ4ADRAADxAACwwLDBENDhENEBEPEBEAAAAAAABAvwAAQL8AAAC/AABAPwAAQD8AAAA/+GzcP5BRwj4mWN8xBfBdMSZY3zGQUcI+AABAowXwXTEAAECj0K/xPu3MkzLot1IyaKiULwAAgL8AAIC/AAAAP7kZMT86zZM+Os2TPg==",
+                                "Type": 1
+                            },
+                            "Radius": 0.75
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 6187625014645810479
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 7423323228476707452
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 11715758116262656610
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4019480079439039385
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 3188183284000711714
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 3284089294137677135
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 4473119574590595884
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 15064093675079370713
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 2971826996711057114
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 15278886386216344629,
+                    "Parent Entity": "Entity_[508804597283]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            0.0,
+                            0.3891181945800781
+                        ]
+                    }
                 }
             }
         },

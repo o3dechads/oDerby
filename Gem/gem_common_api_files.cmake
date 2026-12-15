@@ -11,4 +11,5 @@ list(APPEND FILES
     Include/oDerby/MyExperimentInterface.h
     Include/oDerby/MoverInterface.h
     Include/oDerby/MoverNetworkInputInterface.h
+    Include/oDerby/TriggerDetectInterface.h
 )
