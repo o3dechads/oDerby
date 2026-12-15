@@ -2,20 +2,13 @@
     "description": "Snow material with compute-driven trail deformation.",
     "version": 1,
     "propertyLayout": {
-        "version": 1,
         "propertyGroups": [
             {
                 "name": "snow",
                 "displayName": "Snow Properties",
-
-                // The automatic prefix would produce "m_snow_trailMask", but
-                // the SRG texture member is named "m_trailMask". The explicit
-                // ShaderInput connections below take precedence over the prefix.
                 "shaderInputsPrefix": "m_snow_",
-
                 "properties": [
                     {
-                        // Bound explicitly to MaterialSrg::m_trailMask.
                         "name": "trailMask",
                         "displayName": "Trail Mask",
                         "type": "Image",
@@ -26,7 +19,6 @@
                         }
                     },
                     {
-                        // Bound explicitly to MaterialSrg::m_snow_trailBlendStrength.
                         "name": "trailBlendStrength",
                         "displayName": "Trail Blend Strength",
                         "type": "Float",
@@ -39,8 +31,6 @@
                         }
                     },
                     {
-                        // Bound explicitly to MaterialSrg::m_snow_worldBoundsMin.
-                        // Must match the bounds used by SnowTrailComputePass.
                         "name": "worldBoundsMin",
                         "displayName": "World Bounds Min (XY)",
                         "type": "Vector2",
@@ -51,8 +41,6 @@
                         }
                     },
                     {
-                        // Bound explicitly to MaterialSrg::m_snow_worldBoundsSize.
-                        // Must match the bounds used by SnowTrailComputePass.
                         "name": "worldBoundsSize",
                         "displayName": "World Bounds Size (XY)",
                         "type": "Vector2",
@@ -68,7 +56,6 @@
     },
     "shaders": [
         {
-            // Links this material type to the ForwardPass shader configuration.
             "file": "./Snow.shader",
             "tag": "ForwardPass"
         }
