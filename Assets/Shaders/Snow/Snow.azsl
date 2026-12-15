@@ -1,56 +1,24 @@
 #pragma once
 
-// FORCE_OPAQUE disables alpha-testing paths in ForwardPassOutput so the forward
-// pass treats this surface as fully opaque.
 #define FORCE_OPAQUE 1
-
-// Ensure a single shading view.
 #define GET_SHADING_VIEW_COUNT 1
 
-// Pull in all standard scene SRG definitions (DirectionalLight, MeshInfo,
-// MaterialInfo, etc.) via the engine-provided wrapper.
 #include <scenesrg_all.srgi>
-
-// Pull in all standard view SRG definitions (Decal, SimplePointLight,
-// SimpleSpotLight, PointLight, DiskLight, CapsuleLight, etc.).
 #include <viewsrg_all.srgi>
 
-// DefaultDrawSrg declares DrawSrg : SRG_PerDraw.
-// SRG_PerDraw is predefined with ShaderVariantFallback = 128, so it owns the
-// fallback key required by the option variables declared inside StandardLighting.
 #include <Atom/RPI/ShaderResourceGroups/DefaultDrawSrg.azsli>
-
-// Per-object transforms (ObjectSrg) used by the vertex shader.
 #include <Atom/Features/PBR/DefaultObjectSrg.azsli>
-
-// Forward-pass SRGs (PassSrg, light culling tile data, etc.) required by
-// ApplyDirectLighting and ApplyIblForward.
 #include <Atom/Features/Pipeline/Forward/ForwardPassSrg.azsli>
-
-// ForwardPassOutput struct definition and EncodeNormalSignedOctahedron helper.
 #include <Atom/Features/Pipeline/Forward/ForwardPassOutput.azsli>
-
-// Surface, LightingData, PbrLightingOutput and lighting/IBL functions.
 #include <Atom/Features/PBR/Lighting/StandardLighting.azsli>
-
-// Standard SRG semantic names (SRG_PerMaterial, SRG_PerObject, ...).
 #include <Atom/Features/SrgSemantics.azsli>
-
-// Provides GetObjectToWorldMatrix and GetObjectToWorldMatrixInverseTranspose.
 #include <Atom/Features/InstancedTransforms.azsli>
-
-// Provides ApplyIblForward.
 #include <Atom/Features/PBR/Lights/IblForward.azsli>
 
-// Per-material Shader Resource Group populated from Snow.materialtype.
 ShaderResourceGroup MaterialSrg : SRG_PerMaterial
 {
-    // Persistent R32_FLOAT trail mask written by SnowTrailComputePass.
-    // Bound explicitly from Snow.materialtype via a ShaderInput connection.
     Texture2D m_trailMask;
 
-    // Linear clamp sampler prevents trails on one edge of the snowfield from
-    // wrapping to the opposite edge.
     Sampler m_trailSampler
     {
         MinFilter = Linear;
@@ -61,18 +29,11 @@ ShaderResourceGroup MaterialSrg : SRG_PerMaterial
         AddressW = Clamp;
     };
 
-    // Scalar multiplier that fades or tunes the visual intensity of the trail.
     float m_snow_trailBlendStrength;
-
-    // Minimum world-space XY corner of the area covered by m_trailMask
-    // (O3DE is Z-up).
     float2 m_snow_worldBoundsMin;
-
-    // Total width and depth (in meters) covered by m_trailMask.
     float2 m_snow_worldBoundsSize;
 };
 
-// Vertex input layout matching Atom's standard static/skinned mesh streams.
 struct VSInput
 {
     float3 m_position : POSITION;
@@ -80,22 +41,18 @@ struct VSInput
     float2 m_uv       : UV0;
 };
 
-// Interpolated data passed from the vertex shader to the pixel shader.
 struct VSOutput
 {
-    float4 m_position      : SV_Position; // Clip-space position for the rasterizer
-    float3 m_worldPosition : TEXCOORD0;   // World-space position for trail-mask lookup
-    float3 m_normal        : TEXCOORD1;   // World-space surface normal
-    float2 m_uv            : TEXCOORD2;   // Mesh UVs (available for future detail maps)
+    float4 m_position      : SV_Position;
+    float3 m_worldPosition : TEXCOORD0;
+    float3 m_normal        : TEXCOORD1;
+    float2 m_uv            : TEXCOORD2;
 };
 
-// Vertex Shader entry point (referenced by Snow.shader as "Snow_MainVS").
 VSOutput Snow_MainVS(VSInput IN, uint instanceId : SV_InstanceID)
 {
     VSOutput OUT;
 
-    // Per-instance world transform and its inverse-transpose for correct
-    // normal transformation under non-uniform scale.
     float4x4 objectToWorld   = GetObjectToWorldMatrix(instanceId);
     float3x3 objectToWorldIT = GetObjectToWorldMatrixInverseTranspose(instanceId);
 
@@ -109,16 +66,12 @@ VSOutput Snow_MainVS(VSInput IN, uint instanceId : SV_InstanceID)
     return OUT;
 }
 
-// Pixel Shader entry point (referenced by Snow.shader as "Snow_MainPS").
 ForwardPassOutput Snow_MainPS(VSOutput IN)
 {
-    // Map world XY into normalized [0, 1] UV space for the trail mask texture.
     float2 trailUV =
         (IN.m_worldPosition.xy - MaterialSrg::m_snow_worldBoundsMin)
         / MaterialSrg::m_snow_worldBoundsSize;
 
-    // Sample the red channel of the R32F mask and scale by the material's
-    // blend strength.
     float trailMask =
         MaterialSrg::m_trailMask
             .Sample(MaterialSrg::m_trailSampler, trailUV).r;
@@ -126,69 +79,54 @@ ForwardPassOutput Snow_MainPS(VSOutput IN)
     trailMask = saturate(trailMask * MaterialSrg::m_snow_trailBlendStrength);
 
     float3 baseNormal = normalize(IN.m_normal);
-
-    // Flatten the snow surface normal toward world +Z where the trail is
-    // pressed down.
     float3 finalNormal =
         normalize(lerp(baseNormal, float3(0.0, 0.0, 1.0), trailMask));
 
-    // Interpolate albedo from bright fluffy snow to slightly darker,
-    // blue-tinted packed snow.
     float3 fluffyColor     = float3(0.92, 0.96, 1.0);
     float3 compressedColor = float3(0.72, 0.79, 0.88);
     float3 albedo          = lerp(fluffyColor, compressedColor, trailMask);
 
-    // Packed snow is smoother and catches more specular highlights than loose
-    // powder.
     float roughness = lerp(0.9, 0.55, trailMask);
 
-    // Initialize Atom's standard PBR Surface structure.
     Surface surface;
     surface.position        = IN.m_worldPosition;
     surface.vertexNormal    = baseNormal;
     surface.normal          = finalNormal;
     surface.roughnessLinear = roughness;
-    surface.CalculateRoughnessA();                    // Convert perceptual roughness to GGX alpha
-    surface.SetAlbedoAndSpecularF0(albedo, 0.04, 0.0); // Non-metallic dielectric snow (F0 = 0.04)
+    surface.CalculateRoughnessA();
+    surface.SetAlbedoAndSpecularF0(albedo, 0.04, 0.0);
     surface.clearCoat.InitializeToZero();
 
-    // Use the single-view Init overload.
+    // O3DE 26.10: Init expects float3 viewPosition[MAX_SHADING_VIEWS]
+    float3 viewPositions[MAX_SHADING_VIEWS];
+    viewPositions[0] = ViewSrg::m_worldPosition.xyz;
+
     LightingData lightingData;
     lightingData.Init(
         surface.position,
         surface.normal,
         surface.roughnessLinear,
-        ViewSrg::m_worldPosition.xyz);
+        viewPositions);
 
-    // Occlusion factors are not set by LightingData::Init. Without these,
-    // they remain undefined and DXC validation fails with an
-    // "Instructions should not read uninitialized value" error.
-    lightingData.diffuseAmbientOcclusion = 1.0; // no AO map → full diffuse contribution
-    lightingData.specularOcclusion       = 1.0; // no AO map → full specular contribution
+    // --- Explicitly initialize fields that Init does not set ---
+    lightingData.diffuseResponse = real3(1.0, 1.0, 1.0); // Required; otherwise uninitialized
+    lightingData.diffuseAmbientOcclusion = 1.0;
+    lightingData.specularOcclusion       = 1.0;
 
-    // Energy-conserving multiscatter compensation for rough dielectric surfaces.
     lightingData.CalculateMultiscatterCompensation(surface.specularF0, true);
 
-    // Light culling tile iterator required by the current ApplyDirectLighting.
+    // Light culling tile iterator.
     LightCullingTileIterator tileIterator;
     tileIterator.Init(
         IN.m_position,
         PassSrg::m_lightListRemapped,
         PassSrg::m_tileLightData);
 
-    // Direct lighting (directional sun, point, spot lights from the culled list).
-    ApplyDirectLighting(
-        surface,
-        lightingData,
-        IN.m_position,
-        tileIterator);
-
-    // Image-based lighting (sky/reflection probes) for forward shading.
+    ApplyDirectLighting(surface, lightingData, IN.m_position, tileIterator);
     ApplyIblForward(surface, lightingData);
-
     lightingData.FinalizeLighting();
 
-    // Pack lighting results into the output expected by Atom's ForwardPass.
+    // Pack lighting results into the output.
     PbrLightingOutput lightingOutput =
         GetPbrLightingOutput(surface, lightingData, 1.0);
 

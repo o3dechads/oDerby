@@ -7,7 +7,6 @@
     "DepthStencilState": {
         "Depth": {
             "Enable": true,
-            "Write": true,
             "CompareFunc": "GreaterEqual"
         }
     },
