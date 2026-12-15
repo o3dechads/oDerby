@@ -7,38 +7,60 @@
             {
                 "name": "snow",
                 "displayName": "Snow Properties",
-                // Automatically prepends 'm_snow_' to scalar/vector properties to match MaterialSrg
+
+                // The automatic prefix would produce "m_snow_trailMask", but
+                // the SRG texture member is named "m_trailMask". The explicit
+                // ShaderInput connections below take precedence over the prefix.
                 "shaderInputsPrefix": "m_snow_",
+
                 "properties": [
                     {
-                        // Binds to MaterialSrg::m_trailMask (Image properties omit the prefix by default or map directly)
+                        // Bound explicitly to MaterialSrg::m_trailMask.
                         "name": "trailMask",
                         "displayName": "Trail Mask",
                         "type": "Image",
-                        "defaultValue": "Textures/Default/black.dds"
+                        "defaultValue": "Textures/Default/black.dds",
+                        "connection": {
+                            "type": "ShaderInput",
+                            "name": "m_trailMask"
+                        }
                     },
                     {
-                        // Binds to MaterialSrg::m_snow_trailBlendStrength
+                        // Bound explicitly to MaterialSrg::m_snow_trailBlendStrength.
                         "name": "trailBlendStrength",
                         "displayName": "Trail Blend Strength",
                         "type": "Float",
                         "defaultValue": 1.0,
                         "min": 0.0,
-                        "max": 1.0
+                        "max": 1.0,
+                        "connection": {
+                            "type": "ShaderInput",
+                            "name": "m_snow_trailBlendStrength"
+                        }
                     },
                     {
-                        // Binds to MaterialSrg::m_snow_worldBoundsMin (must match compute pass bounds)
+                        // Bound explicitly to MaterialSrg::m_snow_worldBoundsMin.
+                        // Must match the bounds used by SnowTrailComputePass.
                         "name": "worldBoundsMin",
                         "displayName": "World Bounds Min (XY)",
                         "type": "Vector2",
-                        "defaultValue": [-50.0, -50.0]
+                        "defaultValue": [-50.0, -50.0],
+                        "connection": {
+                            "type": "ShaderInput",
+                            "name": "m_snow_worldBoundsMin"
+                        }
                     },
                     {
-                        // Binds to MaterialSrg::m_snow_worldBoundsSize (must match compute pass bounds)
+                        // Bound explicitly to MaterialSrg::m_snow_worldBoundsSize.
+                        // Must match the bounds used by SnowTrailComputePass.
                         "name": "worldBoundsSize",
                         "displayName": "World Bounds Size (XY)",
                         "type": "Vector2",
-                        "defaultValue": [100.0, 100.0]
+                        "defaultValue": [100.0, 100.0],
+                        "connection": {
+                            "type": "ShaderInput",
+                            "name": "m_snow_worldBoundsSize"
+                        }
                     }
                 ]
             }
@@ -46,7 +68,7 @@
     },
     "shaders": [
         {
-            // Links this material type to the ForwardPass shader configuration
+            // Links this material type to the ForwardPass shader configuration.
             "file": "./Snow.shader",
             "tag": "ForwardPass"
         }

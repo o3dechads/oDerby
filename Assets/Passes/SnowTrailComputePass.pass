@@ -1,54 +1,74 @@
 {
-    "PassTemplate": {
-        "Name": "SnowTrailComputePass",
-        "PassClass": "ComputePass",
+    "Type": "JsonSerialization",
+    "Version": 1,
+    "ClassName": "PassAsset",
+    "ClassData": {
+        "PassTemplate": {
+            "Name": "SnowTrailComputePass",
+            "PassClass": "ComputePass",
 
-        // Exposes m_trailMaskUAV as an InputOutput slot so Atom preserves its contents across frames
-        "Slots": [
-            {
-                "Name": "TrailMaskUAV",
-                "SlotType": "InputOutput",
-                "ShaderInputName": "m_trailMaskUAV"
-            }
-        ],
+            // Expose m_trailMaskUAV as an InputOutput slot so Atom preserves its
+            // previous contents across frames instead of clearing it.
+            "Slots": [
+                {
+                    "Name": "TrailMaskUAV",
+                    "SlotType": "InputOutput",
+                    "ShaderInputName": "m_trailMaskUAV"
+                }
+            ],
 
-        // Allocates a persistent 512x512 R32_FLOAT GPU image owned by this pass
-        "ImageAttachments": [
-            {
-                "Name": "TrailMaskBuffer",
-                "SizeSource": {
-                    "Type": "Absolute",
-                    "Width": 512,
-                    "Height": 512
+            // Persistent 512x512 R32_FLOAT GPU image owned by this pass.
+            "ImageAttachments": [
+                {
+                    "Name": "TrailMaskBuffer",
+
+                    // "Imported" means the attachment's lifetime is not tied to
+                    // a single pass execution; the resource persists and can be
+                    // referenced by other passes (e.g. ForwardPass sampling it
+                    // through the material SRG). If omitted, the default may not
+                    // guarantee cross-frame persistence.
+                    "Lifetime": "Imported",
+
+                    "SizeSource": {
+                        "Type": "Absolute",
+                        "Width": 512,
+                        "Height": 512
+                    },
+
+                    "ImageDescriptor": {
+                        "Format": "R32_FLOAT",
+
+                        // ShaderReadWrite is required for compute UAV writes;
+                        // ShaderRead allows the ForwardPass to sample the same
+                        // texture through MaterialSrg::m_trailMask.
+                        "BindFlags": ["ShaderReadWrite", "ShaderRead"]
+                    }
+                }
+            ],
+
+            // Connects the local TrailMaskBuffer attachment to the
+            // TrailMaskUAV shader slot.
+            "Connections": [
+                {
+                    "LocalSlot": "TrailMaskUAV",
+                    "AttachmentRef": {
+                        "Pass": "This",
+                        "Attachment": "TrailMaskBuffer"
+                    }
+                }
+            ],
+
+            // Compute dispatch dimensions. Atom divides 512x512 by the shader's
+            // [numthreads(8,8,1)] to compute 64x64 thread groups.
+            "PassData": {
+                "$type": "ComputePassData",
+                "ShaderAsset": {
+                    "FilePath": "Shaders/Snow/SnowTrailCompute.shader"
                 },
-                "ImageDescriptor": {
-                    "Format": "R32_FLOAT",
-                    // ShaderReadWrite allows compute UAV writes; ShaderRead allows ForwardPass sampling
-                    "BindFlags": ["ShaderReadWrite", "ShaderRead"]
-                }
+                "TargetThreadCountX": 512,
+                "TargetThreadCountY": 512,
+                "TargetThreadCountZ": 1
             }
-        ],
-
-        // Connects the local TrailMaskBuffer attachment to the TrailMaskUAV shader slot
-        "Connections": [
-            {
-                "LocalSlot": "TrailMaskUAV",
-                "AttachmentRef": {
-                    "Pass": "This",
-                    "Attachment": "TrailMaskBuffer"
-                }
-            }
-        ],
-
-        // Configures compute dispatch dimensions (Atom divides 512x512 by [numthreads(8,8,1)] -> 64x64 groups)
-        "PassData": {
-            "$type": "ComputePassData",
-            "ShaderAsset": {
-                "FilePath": "Shaders/Snow/SnowTrailCompute.shader"
-            },
-            "TargetThreadCountX": 512,
-            "TargetThreadCountY": 512,
-            "TargetThreadCountZ": 1
         }
     }
 }
