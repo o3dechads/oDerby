@@ -46,7 +46,7 @@
             "PassData": {
                 "$type": "ComputePassData",
                 "ShaderAsset": {
-                    "FilePath": "Shaders/Snow/SnowTrailCompute.shader"
+                    "FilePath": "Assets/Shaders/Snow/SnowTrailCompute.shader"
                 },
                 "FullscreenDispatch": true
             }
