@@ -1,0 +1,53 @@
+#pragma once
+
+#include <Atom/Features/SrgSemantics.azsli>
+
+// Per-pass Shader Resource Group populated by SnowTrailComputePass and C++ FeatureProcessor
+ShaderResourceGroup PassSrg : SRG_PerPass
+{
+    // Read-write 32-bit float texture storing persistent trail depth/compression
+    RWTexture2D<float> m_trailMaskUAV;
+
+    // Current world-space XY position of the moving object/character (O3DE is Z-up)
+    float2 m_characterWorldXY;
+
+    // World-space bounds matching Snow.materialtype so UV coordinates align 1:1
+    float2 m_worldBoundsMin;
+    float2 m_worldBoundsSize;
+
+    // Footprint radius in world meters and compression strength [0, 1]
+    float m_radiusMeters;
+    float m_strength;
+};
+
+// Dispatch 8x8 thread groups (64 threads per group) across the 512x512 mask texture
+[numthreads(8, 8, 1)]
+void TrailCompute_MainCS(uint3 dispatchThreadId : SV_DispatchThreadID)
+{
+    // Query texture dimensions and exit early if this thread falls outside the texture bounds
+    uint width, height;
+    PassSrg::m_trailMaskUAV.GetDimensions(width, height);
+    if (dispatchThreadId.x >= width || dispatchThreadId.y >= height)
+    {
+        return;
+    }
+
+    // Compute normalized [0, 1] UV at the center of the current texel (+0.5 half-texel offset)
+    float2 uv = (float2(dispatchThreadId.xy) + 0.5) / float2(width, height);
+
+    // Convert texel UV into world-space XY coordinates
+    float2 texelWorldXY = PassSrg::m_worldBoundsMin + uv * PassSrg::m_worldBoundsSize;
+
+    // Compute radial distance in meters from the moving object to this texel
+    float dist = distance(texelWorldXY, PassSrg::m_characterWorldXY);
+
+    // Normalized linear falloff (1.0 at center, 0.0 at m_radiusMeters), guarding against divide-by-zero
+    float falloff = saturate(1.0 - (dist / max(PassSrg::m_radiusMeters, 0.001)));
+
+    // Smooth Hermite interpolation for a natural, rounded snow indentation rim
+    falloff = smoothstep(0.0, 1.0, falloff);
+
+    // Read existing compression value and keep the maximum so trails persist permanently on the GPU
+    float current = PassSrg::m_trailMaskUAV[dispatchThreadId.xy];
+    PassSrg::m_trailMaskUAV[dispatchThreadId.xy] = max(current, falloff * PassSrg::m_strength);
+}

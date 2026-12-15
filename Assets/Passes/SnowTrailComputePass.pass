@@ -1,0 +1,54 @@
+{
+    "PassTemplate": {
+        "Name": "SnowTrailComputePass",
+        "PassClass": "ComputePass",
+
+        // Exposes m_trailMaskUAV as an InputOutput slot so Atom preserves its contents across frames
+        "Slots": [
+            {
+                "Name": "TrailMaskUAV",
+                "SlotType": "InputOutput",
+                "ShaderInputName": "m_trailMaskUAV"
+            }
+        ],
+
+        // Allocates a persistent 512x512 R32_FLOAT GPU image owned by this pass
+        "ImageAttachments": [
+            {
+                "Name": "TrailMaskBuffer",
+                "SizeSource": {
+                    "Type": "Absolute",
+                    "Width": 512,
+                    "Height": 512
+                },
+                "ImageDescriptor": {
+                    "Format": "R32_FLOAT",
+                    // ShaderReadWrite allows compute UAV writes; ShaderRead allows ForwardPass sampling
+                    "BindFlags": ["ShaderReadWrite", "ShaderRead"]
+                }
+            }
+        ],
+
+        // Connects the local TrailMaskBuffer attachment to the TrailMaskUAV shader slot
+        "Connections": [
+            {
+                "LocalSlot": "TrailMaskUAV",
+                "AttachmentRef": {
+                    "Pass": "This",
+                    "Attachment": "TrailMaskBuffer"
+                }
+            }
+        ],
+
+        // Configures compute dispatch dimensions (Atom divides 512x512 by [numthreads(8,8,1)] -> 64x64 groups)
+        "PassData": {
+            "$type": "ComputePassData",
+            "ShaderAsset": {
+                "FilePath": "Shaders/Snow/SnowTrailCompute.shader"
+            },
+            "TargetThreadCountX": 512,
+            "TargetThreadCountY": 512,
+            "TargetThreadCountZ": 1
+        }
+    }
+}
