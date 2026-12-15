@@ -79,9 +79,18 @@ namespace oDerby
 
         AZ::Vector3 GetCurrentSlideVelocity() const;
 
+        AZ::Vector3 GetCurrentFallVelocity() const;
+
         AZ::Vector2 GetGameplayInputVectorUnnormalized() const;
 
         AZ::Vector3 GetPreviousTickNetMoveVelocity() const;
+
+        void SetIsGrounded(bool newValue);
+        bool GetIsGrounded() const;
+
+        void TickGroundedMovement(float deltaTime);
+
+        void TickAirborneMovement(float deltaTime);
 
     private:
 
@@ -91,6 +100,10 @@ namespace oDerby
         //!       level. Maybe a level component along with a request bus to get this data would work better. We could also imagine there might
         //!       be a spline in the level to determine the direction of the track, if we decided to scope this out to be that complex.
         AZ::Vector3 m_slideForwardDir{};
+
+        AZ::Vector3 m_nextTickLaunchVelocity{};
+
+        AZ::Vector3 m_currentTickNetMoveDisplacement{};
 
         AZ::Vector3 m_previousTickNetMoveDisplacement{};
 
@@ -109,11 +122,20 @@ namespace oDerby
 
         float m_autoSlideSpeed{0.5f};
 
+        float m_gravity{0.5f};
+
+        float m_finalRampLaunchMultiplier{20.f};
+
         float m_steepnessSpeedMultiplier{0.5f};
 
         // This is basically like friction, but, the lower the value, the higher the friction.
-        float m_preserveSpeedRatio{0.9f};
+        float m_preserveSpeedRatio{0.95f};
+
+        // This is basically like air resistance, but, the lower the value, the higher the friction.
+        float m_airbornePreserveSpeedRatio{1.f};
 
         float m_previousTickDeltaTime{};
+
+        bool m_isGrounded{true};
     };
 }

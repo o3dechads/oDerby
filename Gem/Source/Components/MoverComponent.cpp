@@ -41,8 +41,11 @@ namespace oDerby
                 ->Field("MoveInputSpeedY", &MoverComponent::m_moveInputSpeedY)
                 ->Field("SlideForwardDir", &MoverComponent::m_slideForwardDir)
                 ->Field("AutoSlideSpeed", &MoverComponent::m_autoSlideSpeed)
+                ->Field("Gravity", &MoverComponent::m_gravity)
+                ->Field("FinalRampLaunchMultiplier", &MoverComponent::m_finalRampLaunchMultiplier)
                 ->Field("SteepnessSpeedMultiplier", &MoverComponent::m_steepnessSpeedMultiplier)
                 ->Field("PreserveSpeedRatio", &MoverComponent::m_preserveSpeedRatio)
+                ->Field("AirbornePreserveSpeedRatio", &MoverComponent::m_airbornePreserveSpeedRatio)
                 ;
 
             if (AZ::EditContext* editContext = serializeContext->GetEditContext())
@@ -52,13 +55,16 @@ namespace oDerby
                     ->Attribute(AZ::Edit::Attributes::Category, "ComponentCategory")
                     ->Attribute(AZ::Edit::Attributes::Icon, "Icons/Components/Component_Placeholder.svg")
                     ->Attribute(AZ::Edit::Attributes::AppearsInAddComponentMenu, AZ_CRC_CE("Game"))
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "Query Origin Entity Ref", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedX, "Move Input Speed X", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedY, "Move Input Speed Y", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_slideForwardDir, "Slide Forward Dir", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_autoSlideSpeed, "Auto Slide Speed", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_steepnessSpeedMultiplier, "Steepness Speed Multiplier", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_preserveSpeedRatio, "Preserve Speed Ratio", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "QueryOriginEntityRef", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedX, "MoveInput SpeedX", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedY, "MoveInputSpeedY", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_slideForwardDir, "SlideForwardDir", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_autoSlideSpeed, "AutoSlideSpeed", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_gravity, "Gravity", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_finalRampLaunchMultiplier, "FinalRampLaunchMultiplier", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_steepnessSpeedMultiplier, "SteepnessSpeedMultiplier", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_preserveSpeedRatio, "PreserveSpeedRatio", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_airbornePreserveSpeedRatio, "AirbornePreserveSpeedRatio", "")
                     ;
             }
         }
@@ -137,110 +143,16 @@ namespace oDerby
         }
 
         // Now, actually move the entity.
-
-        // Initial writing of kinematic movement physics, very rough, very undocumented, very not handling edge cases, etc.:
-
-        // @Christian: Note: We only use O3DE's character controller as a nice simple wrapper to PhysX's character controller. We ignore the additional features added on top.
-        Physics::Character* character{};
-        Physics::CharacterRequestBus::EventResult(character, GetEntityId(), &Physics::CharacterRequestBus::Events::GetCharacter);
-
-        if (!character)
+        if (GetIsGrounded())
         {
-            AZStd::fixed_string<256> logString;
-
-            logString += __func__;
-            logString += ": PhysX character is null!";
-
-            AZLOG_ERROR(logString.data());
-            return;
+            TickGroundedMovement(deltaTime);
         }
-
-        const AZ::Vector3 characterCenterPosition = character->GetCenterPosition();
-        const AZ::Vector3 characterBasePosition = character->GetBasePosition();
-
-        AZ::Vector2 moveAxisInputVector = GetGameplayInputVectorUnnormalized();
-
-        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.m_x * m_moveInputSpeedX, moveAxisInputVector.m_y * m_moveInputSpeedY, 0.f);
-        const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
-
-        const AZ::Vector3 slideVelocity = GetCurrentSlideVelocity();
-        const AZ::Vector3 slideDisplacement = slideVelocity * deltaTime;
-
-        const AZ::Vector3 combinedVelocity = inputVelocity + slideVelocity;
-        const AZ::Vector3 combinedDisplacement = inputDisplacement + slideDisplacement;
-
-        // Start the ground scene cast at where we will be displaced in this tick.
-        const AZ::Vector3 upDir = GetUpDir();
-        const AZ::Vector3 groundCastStart = characterBasePosition + combinedDisplacement + (upDir * 1.f);
-        constexpr float groundRayCastDistance = 100.f;
-
-        AzPhysics::RayCastRequest groundRayCastRequest;
-        groundRayCastRequest.m_start = groundCastStart;
-        groundRayCastRequest.m_direction = upDir * -1;
-        groundRayCastRequest.m_distance = groundRayCastDistance;
-        groundRayCastRequest.m_collisionGroup = AzPhysics::CollisionGroup::All;
-        groundRayCastRequest.m_queryType = AzPhysics::SceneQuery::QueryType::Static;
-        groundRayCastRequest.m_filterCallback =
-            [selfEntityId = GetEntityId()](const AzPhysics::SimulatedBody* body, const Physics::Shape* /*shape*/) -> AzPhysics::SceneQuery::QueryHitType
-            {
-                AZ_Assert(body, "Hit body shouldn't ever be null.");
-                if (body->GetEntityId() == selfEntityId)
-                {
-                    return AzPhysics::SceneQuery::QueryHitType::None;
-                }
-
-                return AzPhysics::SceneQuery::QueryHitType::Block;
-            };
-
-        AzPhysics::SceneInterface* sceneInterface = AZ::Interface<AzPhysics::SceneInterface>::Get();
-        if (!sceneInterface)
+        else
         {
-            return;
+            TickAirborneMovement(deltaTime);
         }
-
-        AzPhysics::SceneHandle sceneHandle = sceneInterface->GetSceneHandle(AzPhysics::DefaultPhysicsSceneName);
-        if (sceneHandle == AzPhysics::InvalidSceneHandle)
-        {
-            return;
-        }
-
-        AzPhysics::SceneQueryHits hits = sceneInterface->QueryScene(sceneHandle, &groundRayCastRequest);
-
-        AZ_Assert(hits.m_hits.size() <= 1, "We only did not query for multiple hits.");
-        if (hits.m_hits.empty())
-        {
-            return;
-        }
-
-        const AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
-
-        AZ::Vector3 queryStartToHitPositionDelta = hit.m_position - groundCastStart;
-
-        AZ::Vector3 positionPreMove = character->GetBasePosition();
-
-        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with our displacements applied.
-        character->Move(queryStartToHitPositionDelta + combinedDisplacement, deltaTime);
-
-        AZ::Vector3 positionPostMove = character->GetBasePosition();
-
-        const AZ::Vector3 actualDisplacement = positionPostMove - positionPreMove;
-
-        {
-            AZStd::fixed_string<128> logString;
-
-            logString += "actualDisplacement.m_z: ";
-            AZStd::fixed_string<32> valueString;
-            AZStd::to_string(valueString, actualDisplacement.m_z);
-
-            logString += valueString;
-            AZLOG_INFO(logString.data());
-        }
-
-        MoverNotificationBus::Event(GetEntityId(), &MoverNotificationBus::Events::OnMoved, actualDisplacement);
 
         m_previousTickDeltaTime = deltaTime;
-        m_previousTickNetMoveDisplacement = actualDisplacement;
-        m_previousTickGroundNormal = hit.m_normal;
     }
 
     float MoverComponent::GetMoveForwardAxis() const
@@ -305,6 +217,8 @@ namespace oDerby
 
     void MoverComponent::OnEnteredRamp()
     {
+        m_nextTickLaunchVelocity += GetUpDir() * m_currentTickNetMoveDisplacement.GetLength() * m_finalRampLaunchMultiplier;
+        SetIsGrounded(false);
     }
 
     void MoverComponent::OnEnteredObstacle()
@@ -358,6 +272,21 @@ namespace oDerby
         return resultVelocity;
     }
 
+    AZ::Vector3 MoverComponent::GetCurrentFallVelocity() const
+    {
+        AZ::Vector3 resultVelocity{};
+
+        // Preserve momentum from previous tick's velocity.
+        {
+            resultVelocity = GetPreviousTickNetMoveVelocity() * m_airbornePreserveSpeedRatio;
+        }
+
+        // Apply gravity.
+        resultVelocity += (GetUpDir() * -1) * m_gravity;
+
+        return resultVelocity;
+    }
+
     AZ::Vector2 MoverComponent::GetGameplayInputVectorUnnormalized() const
     {
         return AZ::Vector2(m_localGameplayInputs.m_moveRightAxis, m_localGameplayInputs.m_moveForwardAxis);
@@ -371,5 +300,189 @@ namespace oDerby
         }
 
         return m_previousTickNetMoveDisplacement / m_previousTickDeltaTime;
+    }
+
+    void MoverComponent::SetIsGrounded(bool newValue)
+    {
+        m_isGrounded = newValue;
+    }
+
+    bool MoverComponent::GetIsGrounded() const
+    {
+        return m_isGrounded;
+    }
+
+    void MoverComponent::TickGroundedMovement(float deltaTime)
+    {
+        // Initial writing of kinematic movement physics, very rough, very undocumented, very not handling edge cases, etc.:
+
+        // @Christian: Note: We only use O3DE's character controller as a nice simple wrapper to PhysX's character controller. We ignore the additional features added on top.
+        Physics::Character* character{};
+        Physics::CharacterRequestBus::EventResult(character, GetEntityId(), &Physics::CharacterRequestBus::Events::GetCharacter);
+
+        if (!character)
+        {
+            AZStd::fixed_string<256> logString;
+
+            logString += __func__;
+            logString += ": PhysX character is null!";
+
+            AZLOG_ERROR(logString.data());
+            return;
+        }
+
+        const AZ::Vector3 characterCenterPosition = character->GetCenterPosition();
+        const AZ::Vector3 characterBasePosition = character->GetBasePosition();
+
+        AZ::Vector2 moveAxisInputVector = GetGameplayInputVectorUnnormalized();
+
+        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.m_x * m_moveInputSpeedX, moveAxisInputVector.m_y * m_moveInputSpeedY, 0.f);
+        const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
+
+        const AZ::Vector3 slideVelocity = GetCurrentSlideVelocity();
+        const AZ::Vector3 slideDisplacement = slideVelocity * deltaTime;
+
+        const AZ::Vector3 launchVelocity = m_nextTickLaunchVelocity;
+        const AZ::Vector3 launchDisplacement = launchVelocity * deltaTime;
+        m_nextTickLaunchVelocity = AZ::Vector3{};
+
+        const AZ::Vector3 combinedVelocity = inputVelocity + slideVelocity + launchVelocity;
+        const AZ::Vector3 combinedDisplacement = inputDisplacement + slideDisplacement + launchDisplacement;
+
+        // Start the ground scene cast at where we will be displaced in this tick.
+        const AZ::Vector3 upDir = GetUpDir();
+        const AZ::Vector3 groundCastStart = characterBasePosition + combinedDisplacement + (upDir * 1.f);
+        constexpr float groundRayCastDistance = 100.f;
+
+        AzPhysics::RayCastRequest groundRayCastRequest;
+        groundRayCastRequest.m_start = groundCastStart;
+        groundRayCastRequest.m_direction = upDir * -1;
+        groundRayCastRequest.m_distance = groundRayCastDistance;
+        groundRayCastRequest.m_collisionGroup = AzPhysics::CollisionGroup::All;
+        groundRayCastRequest.m_queryType = AzPhysics::SceneQuery::QueryType::Static;
+        groundRayCastRequest.m_filterCallback =
+            [selfEntityId = GetEntityId()](const AzPhysics::SimulatedBody* body, const Physics::Shape* /*shape*/) -> AzPhysics::SceneQuery::QueryHitType
+            {
+                AZ_Assert(body, "Hit body shouldn't ever be null.");
+                if (body->GetEntityId() == selfEntityId)
+                {
+                    return AzPhysics::SceneQuery::QueryHitType::None;
+                }
+
+                return AzPhysics::SceneQuery::QueryHitType::Block;
+            };
+
+        AzPhysics::SceneInterface* sceneInterface = AZ::Interface<AzPhysics::SceneInterface>::Get();
+        if (!sceneInterface)
+        {
+            return;
+        }
+
+        AzPhysics::SceneHandle sceneHandle = sceneInterface->GetSceneHandle(AzPhysics::DefaultPhysicsSceneName);
+        if (sceneHandle == AzPhysics::InvalidSceneHandle)
+        {
+            return;
+        }
+
+        AzPhysics::SceneQueryHits hits = sceneInterface->QueryScene(sceneHandle, &groundRayCastRequest);
+
+        AZ_Assert(hits.m_hits.size() <= 1, "We only did not query for multiple hits.");
+        if (hits.m_hits.empty())
+        {
+            return;
+        }
+
+        const AzPhysics::SceneQueryHit& hit = hits.m_hits.at(0);
+
+        AZ::Vector3 queryStartToHitPositionDelta = hit.m_position - groundCastStart;
+
+        AZ::Vector3 positionPreMove = character->GetBasePosition();
+
+        // Finally, move ourselves, snapping to the ground using our results from the scene cast, and with our displacements applied.
+        character->Move(queryStartToHitPositionDelta + combinedDisplacement, deltaTime);
+
+        AZ::Vector3 positionPostMove = character->GetBasePosition();
+
+        const AZ::Vector3 actualDisplacement = positionPostMove - positionPreMove;
+
+        m_currentTickNetMoveDisplacement = actualDisplacement;
+
+        {
+            AZStd::fixed_string<128> logString;
+
+            logString += "actualDisplacement.m_z: ";
+            AZStd::fixed_string<32> valueString;
+            AZStd::to_string(valueString, actualDisplacement.m_z);
+
+            logString += valueString;
+            AZLOG_INFO(logString.data());
+        }
+
+        MoverNotificationBus::Event(GetEntityId(), &MoverNotificationBus::Events::OnMoved, actualDisplacement);
+
+        m_previousTickNetMoveDisplacement = actualDisplacement;
+        m_previousTickGroundNormal = hit.m_normal;
+    }
+
+    void MoverComponent::TickAirborneMovement(float deltaTime)
+    {
+        // @Christian: Note: We only use O3DE's character controller as a nice simple wrapper to PhysX's character controller. We ignore the additional features added on top.
+        Physics::Character* character{};
+        Physics::CharacterRequestBus::EventResult(character, GetEntityId(), &Physics::CharacterRequestBus::Events::GetCharacter);
+
+        if (!character)
+        {
+            AZStd::fixed_string<256> logString;
+
+            logString += __func__;
+            logString += ": PhysX character is null!";
+
+            AZLOG_ERROR(logString.data());
+            return;
+        }
+
+        const AZ::Vector3 characterCenterPosition = character->GetCenterPosition();
+        const AZ::Vector3 characterBasePosition = character->GetBasePosition();
+
+        AZ::Vector2 moveAxisInputVector = GetGameplayInputVectorUnnormalized();
+
+        const AZ::Vector3 inputVelocity = AZ::Vector3(moveAxisInputVector.m_x * m_moveInputSpeedX, moveAxisInputVector.m_y * m_moveInputSpeedY, 0.f);
+        const AZ::Vector3 inputDisplacement = inputVelocity * deltaTime;
+
+        const AZ::Vector3 fallVelocity = GetCurrentFallVelocity();
+        const AZ::Vector3 fallDisplacement = fallVelocity * deltaTime;
+
+        const AZ::Vector3 launchVelocity = m_nextTickLaunchVelocity;
+        const AZ::Vector3 launchDisplacement = launchVelocity * deltaTime;
+        m_nextTickLaunchVelocity = AZ::Vector3{};
+
+        const AZ::Vector3 combinedVelocity = inputVelocity + fallVelocity + launchVelocity;
+        const AZ::Vector3 combinedDisplacement = inputDisplacement + fallDisplacement + launchDisplacement;
+
+        AZ::Vector3 positionPreMove = character->GetBasePosition();
+
+        character->Move(combinedDisplacement, deltaTime);
+
+        AZ::Vector3 positionPostMove = character->GetBasePosition();
+
+        const AZ::Vector3 actualDisplacement = positionPostMove - positionPreMove;
+
+        m_currentTickNetMoveDisplacement = actualDisplacement;
+
+        {
+            AZStd::fixed_string<128> logString;
+
+            logString += "actualDisplacement.m_z: ";
+            AZStd::fixed_string<32> valueString;
+            AZStd::to_string(valueString, actualDisplacement.m_z);
+
+            logString += valueString;
+            AZLOG_INFO(logString.data());
+        }
+
+        MoverNotificationBus::Event(GetEntityId(), &MoverNotificationBus::Events::OnMoved, actualDisplacement);
+
+        m_previousTickNetMoveDisplacement = actualDisplacement;
+        m_previousTickGroundNormal = AZ::Vector3{};
     }
 }
