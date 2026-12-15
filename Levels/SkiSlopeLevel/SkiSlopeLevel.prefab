@@ -39,11 +39,7 @@
                 "Child Entity Order": [
                     "Entity_[1992601815650]",
                     "Instance_[2336199199330]/ContainerEntity",
-                    "Entity_[4664071473762]",
-                    "Entity_[5789352905314]",
-                    "Entity_[429867055128]",
-                    "Entity_[900430188881]",
-                    "Instance_[598096736081]/ContainerEntity"
+                    "Entity_[540834492765]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -381,7 +377,6 @@
                     "$type": "EditorEntitySortComponent",
                     "Id": 12615988188889886278,
                     "Child Entity Order": [
-                        "Entity_[434162022424]",
                         "Entity_[438456989720]"
                     ]
                 },
@@ -408,87 +403,12 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 11242334538511947913,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Rotate": [
                             0.0,
                             0.0,
                             180.0
-                        ]
-                    },
-                    "IsStatic": true
-                }
-            }
-        },
-        "Entity_[434162022424]": {
-            "Id": "Entity_[434162022424]",
-            "Name": "Plane001",
-            "Components": {
-                "AZ::Render::EditorMeshComponent": {
-                    "$type": "AZ::Render::EditorMeshComponent",
-                    "Id": 12644837545972680629,
-                    "Controller": {
-                        "Configuration": {
-                            "ModelAsset": {
-                                "assetId": {
-                                    "guid": "{E4058D8B-CB93-5755-BD61-6144AF9636D7}",
-                                    "subId": 279625919
-                                },
-                                "assetHint": "assets/art/default_aaaaaaaaa2_ea38de5e_edc1_5a51_9093_af58480ccde1_.fbx.azmodel"
-                            }
-                        }
-                    }
-                },
-                "EditorDisabledCompositionComponent": {
-                    "$type": "EditorDisabledCompositionComponent",
-                    "Id": 12191322828338546224
-                },
-                "EditorEntityIconComponent": {
-                    "$type": "EditorEntityIconComponent",
-                    "Id": 3778282108183434633
-                },
-                "EditorEntitySortComponent": {
-                    "$type": "EditorEntitySortComponent",
-                    "Id": 4861163707928106145
-                },
-                "EditorInspectorComponent": {
-                    "$type": "EditorInspectorComponent",
-                    "Id": 15716509756731319197
-                },
-                "EditorLockComponent": {
-                    "$type": "EditorLockComponent",
-                    "Id": 5447872030085389772
-                },
-                "EditorOnlyEntityComponent": {
-                    "$type": "EditorOnlyEntityComponent",
-                    "Id": 1345074932835042096
-                },
-                "EditorPendingCompositionComponent": {
-                    "$type": "EditorPendingCompositionComponent",
-                    "Id": 2789646388541839175
-                },
-                "EditorStaticRigidBodyComponent": {
-                    "$type": "EditorStaticRigidBodyComponent",
-                    "Id": 10389792225534691596
-                },
-                "EditorVisibilityComponent": {
-                    "$type": "EditorVisibilityComponent",
-                    "Id": 629513513356758006
-                },
-                "TransformComponent": {
-                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
-                    "Id": 8956918467793209100,
-                    "Parent Entity": "Entity_[429867055128]",
-                    "Transform Data": {
-                        "Translate": [
-                            5.573305606842041,
-                            -2.1891140937805176,
-                            -0.13126610219478607
-                        ],
-                        "Rotate": [
-                            0.000002504477834008867,
-                            0.000002504477834008867,
-                            -89.99998474121094
                         ]
                     },
                     "IsStatic": true
@@ -743,7 +663,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 8443077284358483364,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             -0.1345362663269043,
@@ -752,6 +672,62 @@
                         ]
                     },
                     "IsStatic": true
+                }
+            }
+        },
+        "Entity_[540834492765]": {
+            "Id": "Entity_[540834492765]",
+            "Name": "TheSlope",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 6409623453393075945
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12192283193061676548
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 4002902000112747686,
+                    "Child Entity Order": [
+                        "Entity_[4664071473762]",
+                        "Entity_[5789352905314]",
+                        "Entity_[429867055128]",
+                        "Entity_[900430188881]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 16183081352990004274
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 10679484894093718804
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 6621659543822556456
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 12317064529477482321
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10768186932340489846
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 10357985706705010812,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            45.4608268737793,
+                            -18.173419952392578
+                        ]
+                    }
                 }
             }
         },
@@ -876,7 +852,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 8443077284358483364,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             -0.1345362663269043,
@@ -890,7 +866,7 @@
         },
         "Entity_[900430188881]": {
             "Id": "Entity_[900430188881]",
-            "Name": "Entity1",
+            "Name": "PhysicalRamp",
             "Components": {
                 "AZ::Render::EditorMeshComponent": {
                     "$type": "AZ::Render::EditorMeshComponent",
@@ -997,7 +973,7 @@
                 "TransformComponent": {
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 4519243243796133808,
-                    "Parent Entity": "ContainerEntity",
+                    "Parent Entity": "Entity_[540834492765]",
                     "Transform Data": {
                         "Translate": [
                             0.0,
@@ -1021,6 +997,56 @@
             "Patches": [
                 {
                     "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[500086558265]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/0",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/1",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/EditorColliderComponent/ShapeConfiguration/Cylinder/Configuration/Scale/2",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 0.10000000149011612
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[713369289566]/Components/TransformComponent/Transform Data/UniformScale",
+                    "value": 0.25
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Translate/1",
+                    "value": -2.8873376846313477
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Translate/2",
+                    "value": 1.8447595834732056
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[805157340707]/Components/TransformComponent/Transform Data/Rotate/0",
+                    "value": -9.99998950958252
+                },
+                {
+                    "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
                     "value": "../ContainerEntity"
                 },
@@ -1032,1017 +1058,42 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 12.473795890808104
+                    "value": 13.671365737915039
                 },
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -2.456367015838623
-                }
-            ]
-        },
-        "Instance_[598096736081]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -22.933961868286133
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -11.532479286193848
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 3.9204983711242676
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -25.775720596313477
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.06855201721191406
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -0.33733612298965454
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 11.486930847167969
-                }
-            ]
-        },
-        "Instance_[606686670673]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -28.90364646911621
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -37.04557800292969
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 14.086515426635742
-                }
-            ]
-        },
-        "Instance_[619571572561]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -28.90364646911621
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -31.495712280273438
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 12.720961570739746
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.484009742736816
-                }
-            ]
-        },
-        "Instance_[632456474449]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.15546417236328
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 5.251093864440918
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -3.070626735687256
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 9.468902587890625
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 19.751148223876953
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -6.9573445320129395
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -15.337592124938965
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 4.020933628082275
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 45.77872848510742
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 4.049798965454102
-                }
-            ]
-        },
-        "Instance_[636751441745]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 12.475929260253906
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -1.0810720920562744
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -18.693023681640625
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 28.35538101196289
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -9.235006332397461
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.48400592803955
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 88.0340347290039
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.8772004842758179
-                }
-            ]
-        },
-        "Instance_[641046409041]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -22.881942749023438
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -3.4002928733825684
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 0.4207223653793335
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -25.775726318359375
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": -46.506553649902344
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.7755382061004639
-                }
-            ]
-        },
-        "Instance_[671111180113]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.15546417236328
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -6.02659273147583
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 2.2695133686065674
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.484009742736816
-                }
-            ]
-        },
-        "Instance_[675406147409]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 3.1978185176849365
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 3.1978185176849365
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 3.1978185176849365
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -22.630125045776367
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -28.869415283203125
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 10.872171401977539
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -25.775741577148438
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 0.000001707547198748216
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 40.43341827392578
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 3.1978185176849365
-                }
-            ]
-        },
-        "Instance_[679701114705]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -28.90364646911621
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -20.21802520751953
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 8.099079132080078
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.8493140935897827
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.8493140935897827
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.8493140935897827
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.8493140935897827
-                }
-            ]
-        },
-        "Instance_[683996082001]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.15546417236328
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -11.576458930969238
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 3.6350669860839844
-                }
-            ]
-        },
-        "Instance_[688291049297]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -23.185779571533203
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 13.936641693115234
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -6.53095006942749
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -25.775726318359375
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": -0.000001707547198748216
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": -61.343544006347656
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.7755382061004639
-                }
-            ]
-        },
-        "Instance_[692586016593]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -28.90364646911621
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -16.55495834350586
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 6.705569744110107
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.484009742736816
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 12.475929260253906
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -1.9866752624511719
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -1.7218191623687744
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -2.578378915786743
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 2.326709270477295
-                }
-            ]
-        },
-        "Instance_[748420591441]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 12.475929260253906
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -1.0810720920562744
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.209672927856445
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 53.31289291381836
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -16.428348541259766
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.48400592803955
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 88.0340347290039
-                }
-            ]
-        },
-        "Instance_[761305493329]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -22.881942749023438
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 42.53413772583008
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -12.629984855651855
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -25.77573013305664
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": -46.50657272338867
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.7755382061004639
-                }
-            ]
-        },
-        "Instance_[765600460625]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 12.475929260253906
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -1.0810720920562744
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.15546417236328
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 8.914163589477539
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -3.7458786964416504
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.4840087890625
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 4.26886799687054e-7
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 88.0340347290039
-                }
-            ]
-        },
-        "Instance_[769895427921]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 4.36769962310791
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 12.475929260253906
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -1.0810720920562744
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 2.326709270477295
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -18.693023681640625
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -17.57904815673828
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": 3.8157007694244385
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -13.48400592803955
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 88.0340347290039
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.8772004842758179
-                }
-            ]
-        },
-        "Instance_[774190395217]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -29.15546417236328
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 51.185523986816406
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -16.121334075927734
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 4.049798965454102
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 9.572027206420898
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 20.139190673828125
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -5.54255485534668
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -15.337592124938965
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 4.020933628082275
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 45.77872848510742
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 4.049798965454102
-                }
-            ]
-        },
-        "Instance_[778485362513]": {
-            "Source": "Assets/Art/Prefabs/PineTree.prefab",
-            "Patches": [
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 1.7755382061004639
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Parent Entity",
-                    "value": "../ContainerEntity"
-                },
-                {
-                    "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -23.185779571533203
+                    "value": -3.737457752227783
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 61.071632385253906
+                    "path": "/Entities/Entity_[508804597283]/Components/EditorCharacterControllerComponent/ShapeConfig/Capsule/Radius",
+                    "value": 0.10000000149011612
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -17.095491409301758
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/MoveInputSpeedX",
+                    "value": 0.20000000298023224
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -14.866291999816895
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/MoveInputSpeedY",
+                    "value": 0.10000000149011612
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 5.905021667480469
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AutoSlideSpeed",
+                    "value": 0.10000000149011612
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": -61.907901763916016
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/SteepnessSpeedMultiplier",
+                    "value": 0.10000000149011612
                 },
                 {
                     "op": "replace",
-                    "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.7755382061004639
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
+                    "value": 0.9800000190734863
                 }
             ]
         }
