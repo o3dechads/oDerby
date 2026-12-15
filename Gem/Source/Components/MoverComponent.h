@@ -67,6 +67,8 @@ namespace oDerby
 
         void OnEnteredObstacle();
 
+        void OnGameOver();
+
     private:
 
         //! AZ::TickBus::Handler overrides.
@@ -132,10 +134,14 @@ namespace oDerby
         float m_preserveSpeedRatio{0.95f};
 
         // This is basically like air resistance, but, the lower the value, the higher the friction.
-        float m_airbornePreserveSpeedRatio{1.f};
+        float m_airbornePreserveSpeedRatio{0.95f};
+
+        float m_obstaclePushBackVelocity{20.f};
 
         float m_previousTickDeltaTime{};
 
         bool m_isGrounded{true};
+
+        bool m_isGameOver{false};
     };
 }

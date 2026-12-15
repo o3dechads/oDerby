@@ -20,4 +20,6 @@ list(APPEND FILES
     Source/GameStates/MainMenu.cpp
     Source/Components/TriggerDetectComponent.h
     Source/Components/TriggerDetectComponent.cpp
+    Source/GameStates/GameOver.h
+    Source/GameStates/GameOver.cpp
 )

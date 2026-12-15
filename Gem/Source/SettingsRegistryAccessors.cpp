@@ -30,6 +30,27 @@ namespace oDerby::SettingsRegistryAccessors
 
             return result;
         }
+
+        AZ::SettingsRegistryInterface::FixedValueString GetGameOverCanvasPathname()
+        {
+            const AZ::SettingsRegistryInterface* settingsRegistry = AZ::SettingsRegistry::Get();
+            AZ_Assert(settingsRegistry, "Should be valid.");
+
+            AZ::SettingsRegistryInterface::FixedValueString result;
+            const bool hasRetrievedValue = settingsRegistry->Get(result, GameOverCanvasPathnameRegistryPath);
+
+            if (!hasRetrievedValue)
+            {
+                AZStd::fixed_string<256> message;
+                message += "No value specified for settings registry path '";
+                message += GameOverCanvasPathnameRegistryPath;
+                message += "'.";
+
+                AZLOG_ERROR(message.data());
+            }
+
+            return result;
+        }
     }
 #endif // #if AZ_TRAIT_CLIENT
 

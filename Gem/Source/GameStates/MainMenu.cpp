@@ -62,7 +62,7 @@ namespace oDerby::GameStates
             }
 #endif // #if AZ_TRAIT_SERVER
 
-            constexpr AZStd::string_view levelNameToLoad = LevelNames::lvl_sandbox;
+            constexpr AZStd::string_view levelNameToLoad = LevelNames::SkiSlopeLevel;
 
             // Actually load the level now.
             O3deUtils::TryLoadLevel(levelNameToLoad);

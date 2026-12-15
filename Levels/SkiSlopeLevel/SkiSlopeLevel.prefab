@@ -3316,6 +3316,11 @@
                 },
                 {
                     "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/FinalRampLaunchMultiplier",
+                    "value": 10.0
+                },
+                {
+                    "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/SteepnessSpeedMultiplier",
                     "value": 0.10000000149011612
                 },

@@ -4,7 +4,7 @@
             "ConsoleCommands": {
                 // @Christian: TODO: [placeholder][server] Right now, we have the server go directly to this gameplay level. This
                 // behavior will likely want to be changed in the future.
-                "LoadLevel": "lvl_sandbox"
+                "LoadLevel": "SkiSlopeLevel"
             }
         }
     }
