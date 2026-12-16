@@ -4924,7 +4924,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AutoSlideSpeed",
-                    "value": 0.20000000298023224
+                    "value": 0.25
                 },
                 {
                     "op": "replace",
@@ -4934,17 +4934,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/SteepnessSpeedMultiplier",
-                    "value": 0.10000000149011612
+                    "value": 0.05000000074505806
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
-                    "value": 0.9900000095367432
+                    "value": 0.9950000047683716
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AirbornePreserveSpeedRatio",
-                    "value": 0.9900000095367432
+                    "value": 0.9950000047683716
                 }
             ]
         },
