@@ -23,6 +23,8 @@ namespace
 {
 }
 
+AZ_INSTANTIATE_EBUS_MULTI_ADDRESS(ODERBY_API, oDerby::TriggerDetectNotificationInterface);
+
 namespace oDerby
 {
     AZ_COMPONENT_IMPL(TriggerDetectComponent, "TriggerDetectComponent", "{FA5B8C43-1633-4371-8138-BFB64C1F1238}");

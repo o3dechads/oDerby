@@ -28,6 +28,8 @@ namespace
     AZ_CVAR(bool, oDerby_moverComponent_enableInputLogs, false, nullptr, AZ::ConsoleFunctorFlags::Null, "Enables logs for local gameplay input values whenever ticked.");
 }
 
+AZ_INSTANTIATE_EBUS_MULTI_ADDRESS(ODERBY_API, oDerby::MoverNotificationInterface);
+
 namespace oDerby
 {
     AZ_COMPONENT_IMPL(MoverComponent, "MoverComponent", "{401F5608-412F-4FB0-B0F0-C6586A9C6040}");

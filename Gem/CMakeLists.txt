@@ -217,8 +217,9 @@ set(${gem_name}_COMMON_AUTOGEN_RULES
 
 # Add our main gem targets. These depend on their corresponding ".Private.Object" and ".API" targets.
 
+# Unified target.
 ly_add_target(
-    NAME ${gem_name}.Unified ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
+    NAME ${gem_name} ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
     NAMESPACE Gem
     FILES_CMAKE
         ${${gem_name}_COMMON_FILES_CMAKE}
@@ -235,8 +236,9 @@ ly_add_target(
         ${${gem_name}_COMMON_AUTOGEN_RULES}
 )
 
+# Servers target.
 ly_add_target(
-    NAME ${gem_name}.Servers ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
+    NAME ${gem_name}.Server ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
     NAMESPACE Gem
     FILES_CMAKE
         ${${gem_name}_COMMON_FILES_CMAKE}
@@ -251,8 +253,9 @@ ly_add_target(
         ${${gem_name}_COMMON_AUTOGEN_RULES}
 )
 
+# Clients target.
 ly_add_target(
-    NAME ${gem_name}.Clients ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
+    NAME ${gem_name}.Client ${PAL_TRAIT_MONOLITHIC_DRIVEN_MODULE_TYPE}
     NAMESPACE Gem
     FILES_CMAKE
         ${${gem_name}_COMMON_FILES_CMAKE}
@@ -272,6 +275,10 @@ ly_add_target(
 # Unset these variables, as they are no longer needed.
 unset(${gem_name}_COMMON_API_FILES_CMAKE)
 unset(${gem_name}_COMMON_PRIVATE_OBJECT_FILES_CMAKE)
+
+ly_create_alias(NAME ${gem_name}.Unified NAMESPACE Gem TARGETS Gem::${gem_name})
+ly_create_alias(NAME ${gem_name}.Servers NAMESPACE Gem TARGETS Gem::${gem_name}.Server)
+ly_create_alias(NAME ${gem_name}.Clients NAMESPACE Gem TARGETS Gem::${gem_name}.Client)
 
 # Add in CMake dependencies for each gem dependency listed in this gem's gem.json file
 # for the primary gem variants used in most o3de applications

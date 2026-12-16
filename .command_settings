@@ -1,6 +1,11 @@
 [export_project]
-project.build.config = release
+project.build.config = profile
 archive.output.format = zip
 seedlist.paths = AssetBundling/SeedLists/*.seed
 option.build.assets = True
 option.build.tools = True
+option.build.server.launcher = False
+option.build.game.launcher = False
+option.build.unified.launcher = True
+default.level.names = AssetRoom;lvl_sandbox;main_menu;MainMenuLevel;SkiSlopeLevel
+

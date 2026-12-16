@@ -46,6 +46,20 @@ namespace oDerby
     };
 }
 
+#if defined(AZ_MONOLITHIC_BUILD)
+    #if defined(O3DE_GEM_NAME)
+    AZ_DECLARE_MODULE_CLASS(AZ_JOIN(Gem_, O3DE_GEM_NAME, _Client), oDerby::oDerbyModule)
+    #else
+    AZ_DECLARE_MODULE_CLASS(Gem_${SanitizedCppName}_Client, oDerby::oDerbyModule);
+    #endif
+
+    #if defined(O3DE_GEM_NAME)
+    AZ_DECLARE_MODULE_CLASS(AZ_JOIN(Gem_, O3DE_GEM_NAME,_Server), oDerby::oDerbyModule)
+    #else
+    AZ_DECLARE_MODULE_CLASS(Gem_${SanitizedCppName}_Server, oDerby::oDerbyModule);
+    #endif
+#endif
+
 #if defined(O3DE_GEM_NAME)
 AZ_DECLARE_MODULE_CLASS(AZ_JOIN(Gem_, O3DE_GEM_NAME), oDerby::oDerbyModule)
 #else
