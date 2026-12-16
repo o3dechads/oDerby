@@ -40,6 +40,8 @@
                     "Entity_[1992601815650]",
                     "Instance_[2336199199330]/ContainerEntity",
                     "Entity_[484489373954]",
+                    "Entity_[48177277736621]",
+                    "Entity_[48194457605805]",
                     "Entity_[26382289314320]",
                     "Entity_[31937011665647]",
                     "Entity_[58491464819216]",
@@ -47,7 +49,8 @@
                     "Entity_[1883926648764]",
                     "Entity_[59427767689744]",
                     "Entity_[85103082185232]",
-                    "Entity_[2914153401069]"
+                    "Entity_[2914153401069]",
+                    "Entity_[4201107592877]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -884,6 +887,494 @@
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 12719182534172317290,
                     "Parent Entity": "ContainerEntity"
+                }
+            }
+        },
+        "Entity_[4201107592877]": {
+            "Id": "Entity_[4201107592877]",
+            "Name": "FinalRampLaunch",
+            "Components": {
+                "EditorColliderComponent": {
+                    "$type": "EditorColliderComponent",
+                    "Id": 263615437860296891,
+                    "ColliderConfiguration": {
+                        "Trigger": true,
+                        "Simulated": false,
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "Entire object"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "ShapeType": 1,
+                        "Box": {
+                            "Configuration": [
+                                400.0,
+                                20.0,
+                                20.0
+                            ]
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 11790368474816566571
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 9640549606376367248
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 13145524118158860359
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 7473740254075891342
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 10506298269563672717
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 9598659682613765125
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 1525328333217645233
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 11889915205880011342
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 11596969923802254562,
+                    "Tags": [
+                        "oDerby.Trigger",
+                        "oDerby.Trigger.Ramp"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 2715063644617724752
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 12701040546737340871,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            1283.9471435546875,
+                            -284.3406982421875
+                        ]
+                    },
+                    "IsStatic": true
+                }
+            }
+        },
+        "Entity_[48177277736621]": {
+            "Id": "Entity_[48177277736621]",
+            "Name": "snowhill_FBX",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10013841335077652959
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 17865644882720685877
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 3770169574593669250,
+                    "Child Entity Order": [
+                        "Entity_[48181572703917]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 7250821389170137723
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 11619980936993719182
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 12394008556459555071
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 11368326696625915242
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10684627262706766987
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 15782592860447853462,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            -5.014871120452881,
+                            1136.9019775390625,
+                            -312.87939453125
+                        ],
+                        "Rotate": [
+                            10.999998092651367,
+                            0.0,
+                            0.0
+                        ]
+                    }
+                }
+            }
+        },
+        "Entity_[48181572703917]": {
+            "Id": "Entity_[48181572703917]",
+            "Name": "Plane002",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 5944261737921459854,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                    "subId": 281729326
+                                },
+                                "assetHint": "assets/art/meshes/default_snowhill_6da86c60_504f_5b92_a551_bbb1c7dc0bf2_.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 43180248195206283
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 2938807016862401375
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6002443459038196221
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 3720503561431341473
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 11991666562272121798
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 6848404765161524115,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": [
+                                {
+                                    "Key": {
+                                        "materialSlotStableId": 1055326918
+                                    },
+                                    "Value": {
+                                        "MaterialAsset": {
+                                            "assetId": {
+                                                "guid": "{66E84B29-5C95-5FA7-90BA-C524226C8673}"
+                                            },
+                                            "assetHint": "assets/art/materials/snow.azmaterial"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                },
+                "EditorMeshColliderComponent": {
+                    "$type": "EditorMeshColliderComponent",
+                    "Id": 1237881436544127924,
+                    "ColliderConfiguration": {
+                        "Position": [
+                            0.0,
+                            2.0,
+                            -10.0
+                        ],
+                        "Rotation": [
+                            -0.7071066498756409,
+                            0.0,
+                            0.0,
+                            0.70710688829422
+                        ],
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "02 - Default"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "PhysicsAsset": {
+                            "Asset": {
+                                "assetId": {
+                                    "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                    "subId": 33814848
+                                },
+                                "assetHint": "assets/art/meshes/snowhill.fbx.pxmesh"
+                            },
+                            "Configuration": {
+                                "PhysicsAsset": {
+                                    "assetId": {
+                                        "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                        "subId": 33814848
+                                    },
+                                    "loadBehavior": "QueueLoad",
+                                    "assetHint": "assets/art/meshes/snowhill.fbx.pxmesh"
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 17730356115805372602
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 6986396652506359631
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 1710837103635978441
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 7675377726640405450
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 1464818477765664694,
+                    "Parent Entity": "Entity_[48177277736621]",
+                    "Transform Data": {
+                        "Translate": [
+                            1.134385585784912,
+                            176.62503051757813,
+                            -15.137309074401855
+                        ],
+                        "Rotate": [
+                            -90.00006866455078,
+                            0.3330024480819702,
+                            179.99989318847656
+                        ]
+                    }
+                }
+            }
+        },
+        "Entity_[48194457605805]": {
+            "Id": "Entity_[48194457605805]",
+            "Name": "snowhill_FBX",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10013841335077652959
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 17865644882720685877
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 3770169574593669250,
+                    "Child Entity Order": [
+                        "Entity_[48198752573101]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 7250821389170137723
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 11619980936993719182
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 12394008556459555071
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 11368326696625915242
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10684627262706766987
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 15782592860447853462,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            -5.014871120452881,
+                            1760.10791015625,
+                            -343.21954345703125
+                        ],
+                        "Rotate": [
+                            10.999998092651367,
+                            0.0,
+                            0.0
+                        ]
+                    }
+                }
+            }
+        },
+        "Entity_[48198752573101]": {
+            "Id": "Entity_[48198752573101]",
+            "Name": "Plane002",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 5944261737921459854,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                    "subId": 281729326
+                                },
+                                "assetHint": "assets/art/meshes/default_snowhill_6da86c60_504f_5b92_a551_bbb1c7dc0bf2_.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 43180248195206283
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 2938807016862401375
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6002443459038196221
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 3720503561431341473
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 11991666562272121798
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 6848404765161524115,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": [
+                                {
+                                    "Key": {
+                                        "materialSlotStableId": 1055326918
+                                    },
+                                    "Value": {
+                                        "MaterialAsset": {
+                                            "assetId": {
+                                                "guid": "{66E84B29-5C95-5FA7-90BA-C524226C8673}"
+                                            },
+                                            "assetHint": "assets/art/materials/snow.azmaterial"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                },
+                "EditorMeshColliderComponent": {
+                    "$type": "EditorMeshColliderComponent",
+                    "Id": 1237881436544127924,
+                    "ColliderConfiguration": {
+                        "Position": [
+                            0.0,
+                            2.0,
+                            -10.0
+                        ],
+                        "Rotation": [
+                            -0.7071066498756409,
+                            0.0,
+                            0.0,
+                            0.70710688829422
+                        ],
+                        "MaterialSlots": {
+                            "Slots": [
+                                {
+                                    "Name": "02 - Default"
+                                }
+                            ]
+                        }
+                    },
+                    "ShapeConfiguration": {
+                        "PhysicsAsset": {
+                            "Asset": {
+                                "assetId": {
+                                    "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                    "subId": 33814848
+                                },
+                                "assetHint": "assets/art/meshes/snowhill.fbx.pxmesh"
+                            },
+                            "Configuration": {
+                                "PhysicsAsset": {
+                                    "assetId": {
+                                        "guid": "{850D2261-E137-5644-867C-ED3624F133AB}",
+                                        "subId": 33814848
+                                    },
+                                    "loadBehavior": "QueueLoad",
+                                    "assetHint": "assets/art/meshes/snowhill.fbx.pxmesh"
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 17730356115805372602
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 6986396652506359631
+                },
+                "EditorStaticRigidBodyComponent": {
+                    "$type": "EditorStaticRigidBodyComponent",
+                    "Id": 1710837103635978441
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 7675377726640405450
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 1464818477765664694,
+                    "Parent Entity": "Entity_[48194457605805]",
+                    "Transform Data": {
+                        "Translate": [
+                            1.134385585784912,
+                            176.62503051757813,
+                            -15.137309074401855
+                        ],
+                        "Rotate": [
+                            -90.00006866455078,
+                            0.3330024480819702,
+                            179.99989318847656
+                        ]
+                    }
                 }
             }
         },
@@ -4448,6 +4939,11 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
+                    "value": 0.9900000095367432
+                },
+                {
+                    "op": "replace",
+                    "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/AirbornePreserveSpeedRatio",
                     "value": 0.9900000095367432
                 }
             ]
