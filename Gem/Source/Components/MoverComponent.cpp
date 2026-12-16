@@ -369,8 +369,8 @@ namespace oDerby
 
         // Start the ground scene cast at where we will be displaced in this tick.
         const AZ::Vector3 upDir = GetUpDir();
-        const AZ::Vector3 groundCastStart = characterBasePosition + combinedDisplacement + (upDir * 1.f);
-        constexpr float groundRayCastDistance = 100.f;
+        const AZ::Vector3 groundCastStart = characterBasePosition + combinedDisplacement + (upDir * 10.f);
+        constexpr float groundRayCastDistance = 200.f;
 
         AzPhysics::RayCastRequest groundRayCastRequest;
         groundRayCastRequest.m_start = groundCastStart;
