@@ -139,6 +139,64 @@
         }
     },
     "Entities": {
+        "Entity_[10560196667686]": {
+            "Id": "Entity_[10560196667686]",
+            "Name": "PostFX",
+            "Components": {
+                "AZ::Render::EditorDeferredFogComponent": {
+                    "$type": "AZ::Render::EditorDeferredFogComponent",
+                    "Id": 14602800106437817001,
+                    "Controller": {
+                        "Configuration": {
+                            "FogMinHeight": -400.0,
+                            "FogMaxHeight": 200.0,
+                            "FogDensityClamp": 0.25
+                        }
+                    }
+                },
+                "AZ::Render::EditorPostFxLayerComponent": {
+                    "$type": "AZ::Render::EditorPostFxLayerComponent",
+                    "Id": 4716687171143122683
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 2476524513266068199
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 10277546201113685724
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 15813643800940023534
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 17286871045930517945
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 6025342620448465190
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 18119269585773382258
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 3954376277225115762
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 10143057665409135857
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 10796757437065591495,
+                    "Parent Entity": "Entity_[1992601815650]"
+                }
+            }
+        },
         "Entity_[1883926648764]": {
             "Id": "Entity_[1883926648764]",
             "Name": "AudioPlayer",
@@ -246,7 +304,8 @@
                     "Id": 13240558687808959225,
                     "Child Entity Order": [
                         "Entity_[2125745801826]",
-                        "Entity_[548913883394]"
+                        "Entity_[548913883394]",
+                        "Entity_[10560196667686]"
                     ]
                 },
                 "EditorInspectorComponent": {
@@ -7093,7 +7152,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 1.8572731619315166e-7
+                    "value": 1.857273161931517e-7
                 },
                 {
                     "op": "replace",
