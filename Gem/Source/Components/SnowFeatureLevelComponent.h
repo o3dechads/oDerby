@@ -2,6 +2,7 @@
 #pragma once
 
 #include <AzCore/Component/Component.h>
+#include <AzCore/EBus/Event.h>
 
 namespace oDerby
 {
@@ -28,5 +29,10 @@ namespace oDerby
         void Activate() override;
         void Deactivate() override;
         //! @}
+
+    private:
+        void LoadPassTemplateMappings();
+
+        AZ::Event<>::Handler m_loadTemplatesHandler;
     };
 }

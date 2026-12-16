@@ -22,4 +22,6 @@ list(APPEND FILES
     Source/Components/TriggerDetectComponent.cpp
     Source/Components/SnowFeatureLevelComponent.h
     Source/Components/SnowFeatureLevelComponent.cpp
+    Source/Atom/SnowFeatureProcessor.h
+    Source/Atom/SnowFeatureProcessor.cpp
 )

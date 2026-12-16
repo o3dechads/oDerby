@@ -4,6 +4,11 @@
 #include <AzCore/Serialization/SerializeContext.h>
 #include <AzCore/Serialization/EditContext.h>
 #include <AzCore/RTTI/BehaviorContext.h>
+#include <Atom/RPI.Public/Pass/PassSystemInterface.h>
+#include <O3deUtils/Core/AzCoreUtils.h>
+#include <AzCore/Console/ILogger.h>
+#include <Atom/RPI.Public/FeatureProcessorFactory.h>
+#include <Source/Atom/SnowFeatureProcessor.h>
 
 namespace oDerby
 {
@@ -34,6 +39,9 @@ namespace oDerby
                 ->Attribute(AZ::Script::Attributes::Category, "oDerby Gem Group")
                 ;
         }
+
+        // Reflect the FeatureProcessor so the factory can create instances.
+        SnowFeatureProcessor::Reflect(context);
     }
 
     void SnowFeatureLevelComponent::GetProvidedServices(AZ::ComponentDescriptor::DependencyArrayType& provided)
@@ -56,9 +64,44 @@ namespace oDerby
 
     void SnowFeatureLevelComponent::Activate()
     {
+        auto* featureProcessorFactory = AZ::RPI::FeatureProcessorFactory::Get();
+        AZ_Assert(featureProcessorFactory, "Shouldn't be null.");
+
+        featureProcessorFactory->RegisterFeatureProcessor<SnowFeatureProcessor>();
+
+#if 0
+        {
+            auto& passSystemInterface = O3deUtils::GetInterfaceAsserted<AZ::RPI::PassSystemInterface>();
+
+            m_loadTemplatesHandler = AZ::RPI::PassSystemInterface::OnReadyLoadTemplatesEvent::Handler{ [this]() { LoadPassTemplateMappings(); } };
+            passSystemInterface.ConnectEvent(m_loadTemplatesHandler);
+        }
+#endif // #if 0
+
+        LoadPassTemplateMappings();
     }
 
     void SnowFeatureLevelComponent::Deactivate()
     {
+        auto* featureProcessorFactory = AZ::RPI::FeatureProcessorFactory::Get();
+        AZ_Assert(featureProcessorFactory, "Shouldn't be null.");
+
+        featureProcessorFactory->UnregisterFeatureProcessor<SnowFeatureProcessor>();
+
+#if 0
+        m_loadTemplatesHandler.Disconnect();
+#endif // #if 0
+
+    }
+
+    void SnowFeatureLevelComponent::LoadPassTemplateMappings()
+    {
+        auto& passSystemInterface = O3deUtils::GetInterfaceAsserted<AZ::RPI::PassSystemInterface>();
+
+        const bool isSuccess = passSystemInterface.LoadPassTemplateMappings("Assets/Passes/PassTemplates.azasset");
+        if (!isSuccess)
+        {
+            AZLOG_ERROR("Failed to load PassTemplates.azasset!");
+        }
     }
 }
