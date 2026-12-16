@@ -73,6 +73,8 @@
                     "$type": "EditorColliderComponent",
                     "Id": 10911147000628522565,
                     "ColliderConfiguration": {
+                        "Trigger": true,
+                        "Simulated": false,
                         "Position": [
                             0.0,
                             0.0,
@@ -89,6 +91,11 @@
                     "ShapeConfiguration": {
                         "ShapeType": 1,
                         "Box": {
+                            "Scale": [
+                                6.4403581619262695,
+                                6.4403581619262695,
+                                6.4403581619262695
+                            ],
                             "Configuration": [
                                 2.0,
                                 2.0,
@@ -172,6 +179,14 @@
                 "EditorStaticRigidBodyComponent": {
                     "$type": "EditorStaticRigidBodyComponent",
                     "Id": 17806834722331958929
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 4657238693317107914,
+                    "Tags": [
+                        "oDerby.Trigger",
+                        "oDerby.Trigger.Obstacle"
+                    ]
                 },
                 "EditorVisibilityComponent": {
                     "$type": "EditorVisibilityComponent",

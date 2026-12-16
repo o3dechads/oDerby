@@ -1,0 +1,76 @@
+{
+    "values": [
+        {
+            "$type": "{5B03C8E6-8CEE-4DA0-A7FA-CD88689DD45B} MeshGroup",
+            "id": "{794CE11D-F05D-5244-AAD2-3595F934239A}",
+            "name": "snowhill",
+            "NodeSelectionList": {
+                "selectedNodes": [
+                    "RootNode",
+                    "RootNode.Plane002"
+                ]
+            },
+            "PhysicsMaterialSlots": {
+                "Slots": [
+                    {
+                        "Name": "02 - Default"
+                    }
+                ]
+            }
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "snowhill",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    {},
+                    "RootNode",
+                    "RootNode.Plane002"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "MaterialRule"
+                    }
+                ]
+            },
+            "id": "{90FB25DE-7179-5343-8B06-4A2BF2D8AF7F}"
+        },
+        {
+            "$type": "{41DCBEAB-203C-4A05-96FA-98E1D8A96FA1} ImportGroup"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_snowhill_6DA86C60_504F_5B92_A551_BBB1C7DC0BF2_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "RootNode.Plane002"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{6DA86C60-504F-5B92-A551-BBB1C7DC0BF2}"
+        },
+        {
+            "$type": "PrefabGroup",
+            "name": "Assets/Art/Meshes/snowhill_FBX.procprefab",
+            "id": "{8EB3DA9F-B8B6-5EC5-9652-3FD1F42F3AF1}"
+        }
+    ]
+}

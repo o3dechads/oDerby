@@ -1,0 +1,2607 @@
+{
+    "values": [
+        {
+            "$type": "{5B03C8E6-8CEE-4DA0-A7FA-CD88689DD45B} MeshGroup",
+            "id": "{78B7C07E-FBBD-570B-AF86-89DEA5DFF56E}",
+            "name": "Snowman",
+            "NodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT",
+                    "ROOT.Armature",
+                    "ROOT.Armature.Bone",
+                    "ROOT.Armature.Bone.Bone_001",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003",
+                    "ROOT.Armature.Bone_003.Bone_004",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9",
+                    "ROOT.Snowman",
+                    "ROOT.Snowman.SnowMan"
+                ]
+            },
+            "PhysicsMaterialSlots": {
+                "Slots": [
+                    {
+                        "Name": "SVG_e6e6e6_001"
+                    },
+                    {
+                        "Name": "SVG_ffffff_001"
+                    },
+                    {
+                        "Name": "SVG_28170b_001"
+                    },
+                    {
+                        "Name": "SVG_000000_001"
+                    },
+                    {
+                        "Name": "SVG_d40000_001"
+                    },
+                    {
+                        "Name": "SVG_502d16_001"
+                    },
+                    {
+                        "Name": "SVG_1a1a1a_001"
+                    },
+                    {
+                        "Name": "SVG_ff8080_001"
+                    },
+                    {
+                        "Name": "SVG_dbe3e2_001"
+                    },
+                    {
+                        "Name": "SVG_5fd35f_001"
+                    },
+                    {
+                        "Name": "SVG_aa0000_001"
+                    },
+                    {
+                        "Name": "SVG_2ca02c_001"
+                    },
+                    {
+                        "Name": "SVG_ff7f2a_001"
+                    },
+                    {
+                        "Name": "SVG_217821_001"
+                    },
+                    {
+                        "Name": "SVG_ff2a2a_001"
+                    }
+                ]
+            }
+        },
+        {
+            "$type": "MotionGroup",
+            "name": "Snowman",
+            "selectedRootBone": "ROOT",
+            "id": "{279832DE-E55D-5784-8F7E-DCA907274912}",
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "MotionSamplingRule"
+                    }
+                ]
+            }
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "Snowman",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    {},
+                    "ROOT",
+                    "ROOT.Armature",
+                    "ROOT.Armature.Bone",
+                    "ROOT.Armature.Bone.Bone_001",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003",
+                    "ROOT.Armature.Bone_003.Bone_004",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9",
+                    "ROOT.Snowman",
+                    "ROOT.Snowman.SnowMan"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "MaterialRule"
+                    }
+                ]
+            },
+            "id": "{5C6E3776-26B4-56A3-8C02-36A192524C57}"
+        },
+        {
+            "$type": "{41DCBEAB-203C-4A05-96FA-98E1D8A96FA1} ImportGroup"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_C1CFB120_765A_5ADB_AF46_558F66D83A3F_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{C1CFB120-765A-5ADB-AF46-558F66D83A3F}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_51F4ACD1_D328_5A71_A1D5_42AFE770E80F_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{51F4ACD1-D328-5A71-A1D5-42AFE770E80F}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_A20302B9_B602_59A2_8969_0B09EA143A83_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.path28"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{A20302B9-B602-59A2-8969-0B09EA143A83}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_DC0C104F_0061_5E6C_BCC6_22DCDF0D1EDF_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.path23"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{DC0C104F-0061-5E6C-BCC6-22DCDF0D1EDF}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_C4720FEF_7742_53D1_8969_013DF21B0B8C_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{C4720FEF-7742-53D1-8969-013DF21B0B8C}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_11EFB3CE_3E7A_5A2F_88FA_33BBDF5EE8B0_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.path18"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{11EFB3CE-3E7A-5A2F-88FA-33BBDF5EE8B0}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_003AA853_C8BA_59E5_BF4A_99155C0F82A6_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{003AA853-C8BA-59E5-BF4A-99155C0F82A6}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_AA7A41C3_3E27_5C6B_97AE_D70D931564C3_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{AA7A41C3-3E27-5C6B-97AE-D70D931564C3}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_1A1A5C13_18F6_5154_85FA_816F7C4C0142_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.circle19"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{1A1A5C13-18F6-5154-85FA-816F7C4C0142}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_C65ED1D8_5413_5BCF_9F1D_F7521CFA768D_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{C65ED1D8-5413-5BCF-9F1D-F7521CFA768D}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_9F8A7F8B_BD16_563D_AD67_150B2C63A449_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.circle24"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{9F8A7F8B-BD16-563D-AD67-150B2C63A449}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_7A23EF67_A571_5A47_82BE_BBE5ECA805DC_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.circle25"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{7A23EF67-A571-5A47-82BE-BBE5ECA805DC}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_6D045B3A_0DDC_59D5_B8F2_165166375672_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect15"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{6D045B3A-0DDC-59D5-B8F2-165166375672}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_2C786735_0FD8_5234_AEB7_20CEC24C2CD7_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.rect9"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{2C786735-0FD8-5234-AEB7-20CEC24C2CD7}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_DF16DBEF_4E47_5858_837F_8C9C2CCC0635_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{DF16DBEF-4E47-5858-837F-8C9C2CCC0635}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_D5394C84_82F2_5C4B_AD0F_819ED328DEB1_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect14"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{D5394C84-82F2-5C4B-AD0F-819ED328DEB1}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_ED017DE6_090C_57DC_9C4B_D37738F47E7F_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.rect11"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{ED017DE6-090C-57DC-9C4B-D37738F47E7F}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_D8AA8D71_7ECE_508B_8883_E9A99A2BB0D0_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{D8AA8D71-7ECE-508B-8883-E9A99A2BB0D0}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_C3870ACD_7300_5ECC_A5FA_08C52B5F61DF_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.circle23"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{C3870ACD-7300-5ECC-A5FA-08C52B5F61DF}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_9C793CEF_43B9_5BDA_9BF6_304CD12A1A61_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.circle27"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{9C793CEF-43B9-5BDA-9BF6-304CD12A1A61}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_6E1DB5B9_7D26_5D8C_9550_6F78DDB27255_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect16"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{6E1DB5B9-7D26-5D8C-9550-6F78DDB27255}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_83B49637_DD3A_5862_89AA_0413AB62404B_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{83B49637-DD3A-5862-89AA-0413AB62404B}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_99D49EC9_9076_584B_B471_25A9F8F6C644_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.circle1"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{99D49EC9-9076-584B-B471-25A9F8F6C644}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_311EE5C3_CBB4_5176_B47D_EC749D526B57_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.circle2"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{311EE5C3-CBB4-5176-B47D-EC749D526B57}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_A43D0750_FC68_52EA_BB81_C74BDA14CA2B_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{A43D0750-FC68-52EA-BB81-C74BDA14CA2B}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_D1B0BF6E_5906_5F79_BD36_78D3B8AC2625_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.path11"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{D1B0BF6E-5906-5F79-BD36-78D3B8AC2625}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_C4CF026D_348D_52A6_A44F_147F977E5891_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect12"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{C4CF026D-348D-52A6-A44F-147F977E5891}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_8B3BCFC4_0268_52BF_A7A9_4367DBA2B53F_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{8B3BCFC4-0268-52BF-A7A9-4367DBA2B53F}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_9D031799_2160_5D26_815F_D923F62B6B96_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.circle28"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{9D031799-2160-5D26-815F-D923F62B6B96}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_E1504069_B413_527A_B780_DA2FC5F277FC_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect17"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{E1504069-B413-527A-B780-DA2FC5F277FC}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_7ACE4030_550E_5B62_9ACE_AF97ADE6F2E2_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{7ACE4030-550E-5B62-9ACE-AF97ADE6F2E2}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_142E2D9C_8542_5A2A_81DA_65E5625A26CF_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.path17"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{142E2D9C-8542-5A2A-81DA-65E5625A26CF}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_EB759C69_10FC_501B_A04E_9D65E93821D8_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.path19"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{EB759C69-10FC-501B-A04E-9D65E93821D8}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_34332336_6A4C_55F5_88DA_03D175BF3F1E_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{34332336-6A4C-55F5-88DA-03D175BF3F1E}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_16EB0AC4_D01F_52B6_A142_9BD1FCE8DF2A_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone_003.rect10"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{16EB0AC4-D01F-52B6-A142-9BD1FCE8DF2A}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_98AB614B_19DC_5B06_BDD8_3C1CC421A33F_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.rect13"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{98AB614B-19DC-5B06-BDD8-3C1CC421A33F}"
+        },
+        {
+            "$type": "{07B356B7-3635-40B5-878A-FAC4EFD5AD86} MeshGroup",
+            "name": "default_Snowman_4F2D8B68_9943_5589_9F60_E36DA3EF56A6_",
+            "nodeSelectionList": {
+                "selectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path3"
+                ],
+                "unselectedNodes": [
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle3",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle4",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle5",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle6",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle7",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle8",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.circle9",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path1",
+                    "ROOT.Armature.Bone.Bone_001.Bone_002.path2",
+                    "ROOT.Armature.Bone.Bone_001.circle1",
+                    "ROOT.Armature.Bone.Bone_001.path17",
+                    "ROOT.Armature.Bone.Bone_001.path18",
+                    "ROOT.Armature.Bone.Bone_001.rect12",
+                    "ROOT.Armature.Bone.Bone_001.rect13",
+                    "ROOT.Armature.Bone.Bone_001.rect14",
+                    "ROOT.Armature.Bone.Bone_001.rect15",
+                    "ROOT.Armature.Bone.Bone_001.rect16",
+                    "ROOT.Armature.Bone.Bone_001.rect17",
+                    "ROOT.Armature.Bone.circle19",
+                    "ROOT.Armature.Bone.circle2",
+                    "ROOT.Armature.Bone.path19",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path21",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_005.path29",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path22",
+                    "ROOT.Armature.Bone_003.Bone_004.Bone_006.path30",
+                    "ROOT.Armature.Bone_003.Bone_004.circle23",
+                    "ROOT.Armature.Bone_003.Bone_004.circle24",
+                    "ROOT.Armature.Bone_003.Bone_004.circle25",
+                    "ROOT.Armature.Bone_003.Bone_004.circle27",
+                    "ROOT.Armature.Bone_003.Bone_004.circle28",
+                    "ROOT.Armature.Bone_003.Bone_004.path23",
+                    "ROOT.Armature.Bone_003.Bone_004.path28",
+                    "ROOT.Armature.Bone_003.path11",
+                    "ROOT.Armature.Bone_003.rect10",
+                    "ROOT.Armature.Bone_003.rect11",
+                    "ROOT.Armature.Bone_003.rect9"
+                ]
+            },
+            "rules": {
+                "rules": [
+                    {
+                        "$type": "ProceduralMeshGroupRule"
+                    },
+                    {
+                        "$type": "UnmodifiableRule"
+                    },
+                    {
+                        "$type": "CoordinateSystemRule",
+                        "useAdvancedData": true
+                    },
+                    {
+                        "$type": "{6E796AC8-1484-4909-860A-6D3F22A7346F} LodRule"
+                    }
+                ]
+            },
+            "id": "{4F2D8B68-9943-5589-9F60-E36DA3EF56A6}"
+        },
+        {
+            "$type": "PrefabGroup",
+            "name": "Assets/Art/Meshes/Snowman_glb.procprefab",
+            "id": "{4C9C040A-52F0-53BE-8916-94570E2DFE5F}"
+        },
+        {
+            "$type": "ActorGroup",
+            "name": "Snowman",
+            "selectedRootBone": "ROOT",
+            "id": "{35BC69A8-B1E8-4E94-A6FB-E86DDC099F56}"
+        }
+    ]
+}

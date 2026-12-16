@@ -5,18 +5,41 @@
     "ClassData": [
         {
             "assetId": {
-                "guid": "{CE9992CF-5E32-5F9D-A95B-30F64AEA6BEA}",
-                "subId": 2344825583
+                "guid": "{89F62B55-302F-581F-9337-F645D97AD61C}",
+                "subId": 3591021458
             },
             "platformFlags": 255,
-            "pathHint": "levels/defaultlevel/defaultlevel.spawnable"
+            "pathHint": "levels/skislopelevel/skislopelevel.spawnable"
         },
         {
             "assetId": {
-                "guid": "{1CBEE567-0954-59BA-8205-93BE85D07D0B}"
+                "guid": "{4130F7CD-D337-5DD2-907E-668FD585AB9B}",
+                "subId": 3438780171
             },
             "platformFlags": 255,
-            "pathHint": "autoexec.cfg"
+            "pathHint": "levels/mainmenulevel/mainmenulevel.spawnable"
+        },
+        {
+            "assetId": {
+                "guid": "{3CC28382-7FEB-510E-B68F-903C88D24465}"
+            },
+            "platformFlags": 255,
+            "pathHint": "assets/ui/canvases/mainmenu.uicanvas"
+        },
+        {
+            "assetId": {
+                "guid": "{BCDF2A9C-8E4C-50C7-A123-DDAA050D819C}"
+            },
+            "platformFlags": 255,
+            "pathHint": "assets/ui/canvases/gameover.uicanvas"
+        },
+        {
+            "assetId": {
+                "guid": "{A938B465-3A26-5D28-B032-384DF2AF2804}",
+                "subId": 1000
+            },
+            "platformFlags": 255,
+            "pathHint": "assets/ui/textures/cursorattempt_x32.png.streamingimage"
         }
     ]
 }
