@@ -184,6 +184,26 @@ namespace oDerby
         m_localGameplayInputs.m_moveRightAxis = newValue;
     }
 
+    float MoverComponent::GetAutoSlideSpeed() const
+    {
+        return m_autoSlideSpeed;
+    }
+
+    void MoverComponent::SetAutoSlideSpeed(float newValue)
+    {
+        m_autoSlideSpeed = newValue;
+    }
+
+    float MoverComponent::GetMoveInputSpeedX() const
+    {
+        return m_moveInputSpeedX;
+    }
+
+    void MoverComponent::SetMoveInputSpeedX(float newValue)
+    {
+        m_moveInputSpeedX = newValue;
+    }
+
     void MoverComponent::OnMovedThroughTrigger(const LmbrCentral::Tags& triggerEntityTags)
     {
         // @Christian: TODO: [techdebt] Move this gameplay logic of entering triggers outside of this mover component. This "mover" component is

@@ -54,6 +54,10 @@ namespace oDerby
         float GetMoveRightAxis() const override;
         void SetMoveForwardAxis(float newValue) override;
         void SetMoveRightAxis(float newValue) override;
+        float GetAutoSlideSpeed() const override;
+        void SetAutoSlideSpeed(float newValue) override;
+        float GetMoveInputSpeedX() const override;
+        void SetMoveInputSpeedX(float newValue) override;
         //! @}
 
         //! TriggerDetectNotificationBus::Handler overrides.

@@ -77,10 +77,26 @@ namespace oDerby
         RegisterMultiplayerComponents();
 
         CrySystemEventBus::Handler::BusConnect();
+
+#if AZ_TRAIT_CLIENT && !defined(EDITOR)
+        m_restartLevelInputListener.Connect();
+#endif // #if AZ_TRAIT_CLIENT && !defined(EDITOR)
+
+#if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
+        m_imGuiMenu.Activate();
+#endif // #if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
     }
 
     void oDerbySystemComponent::Deactivate()
     {
+#if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
+        m_imGuiMenu.Deactivate();
+#endif // #if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
+
+#if AZ_TRAIT_CLIENT && !defined(EDITOR)
+        m_restartLevelInputListener.Disconnect();
+#endif // #if AZ_TRAIT_CLIENT && !defined(EDITOR)
+
         oDerbyRequestBus::Handler::BusDisconnect();
 
         CrySystemEventBus::Handler::BusDisconnect();

@@ -154,6 +154,7 @@ ly_add_target(
             Gem::StartingPointInput.Unified
             Gem::LyShine.Unified
             Gem::LmbrCentral.Unified
+            Gem::ImGui.imguilib
 )
 
 ly_add_target(
@@ -191,6 +192,7 @@ ly_add_target(
             Gem::StartingPointInput.Clients
             Gem::LyShine.Clients
             Gem::LmbrCentral.Clients
+            Gem::ImGui.imguilib
 )
 
 # Unset these variables, as they are no longer needed.

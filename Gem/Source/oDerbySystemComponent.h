@@ -5,6 +5,12 @@
 
 #include <oDerbyBus.h>
 #include <CryCommon/CrySystemBus.h>
+#if AZ_TRAIT_CLIENT && !defined(EDITOR)
+#include <Source/Client/Input/RestartLevelInputListener.h>
+#endif // #if AZ_TRAIT_CLIENT && !defined(EDITOR)
+#if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
+#include <Source/Client/Debug/oDerbyImGuiMenu.h>
+#endif // #if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
 
 namespace oDerby
 {
@@ -41,5 +47,17 @@ namespace oDerby
         //! @{
         void OnCrySystemInitialized(ISystem&, const SSystemInitParams&) override;
         //! @}
+
+    private:
+
+#if AZ_TRAIT_CLIENT && !defined(EDITOR)
+        //! Global "R" key that restarts the current level (game launchers only, not the editor).
+        RestartLevelInputListener m_restartLevelInputListener;
+#endif // #if AZ_TRAIT_CLIENT && !defined(EDITOR)
+
+#if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
+        //! The "oDerby" ImGui menu: live sleigh tuning.
+        oDerbyImGuiMenu m_imGuiMenu;
+#endif // #if AZ_TRAIT_CLIENT && defined(IMGUI_ENABLED)
     };
 }

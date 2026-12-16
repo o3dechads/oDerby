@@ -32,6 +32,15 @@ namespace oDerby
 
         virtual void SetMoveForwardAxis(float newValue) = 0;
         virtual void SetMoveRightAxis(float newValue) = 0;
+
+        //! Live tuning, used by the oDerby ImGui menu. A level reload brings back the level's own values.
+        //! @{
+        virtual float GetAutoSlideSpeed() const = 0;
+        virtual void SetAutoSlideSpeed(float newValue) = 0;
+
+        virtual float GetMoveInputSpeedX() const = 0;
+        virtual void SetMoveInputSpeedX(float newValue) = 0;
+        //! @}
     };
 
     using MoverRequestBus = AZ::EBus<MoverRequestInterface>;

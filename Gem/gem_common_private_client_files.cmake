@@ -5,4 +5,8 @@ set(FILES)
 list(APPEND FILES
     Source/Client/Input/ClientMoverInputInjector.h
     Source/Client/Input/ClientMoverInputInjector.cpp
+    Source/Client/Input/RestartLevelInputListener.h
+    Source/Client/Input/RestartLevelInputListener.cpp
+    Source/Client/Debug/oDerbyImGuiMenu.h
+    Source/Client/Debug/oDerbyImGuiMenu.cpp
 )
