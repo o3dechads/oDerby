@@ -1319,7 +1319,7 @@
                         "Box": {
                             "Scale": [
                                 517.1724853515625,
-                                5.171724796295166,
+                                51.717247009277344,
                                 51.717247009277344
                             ]
                         },
@@ -1347,12 +1347,30 @@
                     "$type": "EditorLockComponent",
                     "Id": 12636845553365505436
                 },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 16351026597964732805,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": {
+                                "{}": {
+                                    "MaterialAsset": {
+                                        "assetId": {
+                                            "guid": "{66E84B29-5C95-5FA7-90BA-C524226C8673}"
+                                        },
+                                        "assetHint": "assets/art/materials/snow.azmaterial"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
                 "EditorNonUniformScaleComponent": {
                     "$type": "EditorNonUniformScaleComponent",
                     "Id": 12540692326747279904,
                     "NonUniformScale": [
                         100.0,
-                        1.0,
+                        10.0,
                         10.0
                     ]
                 },
@@ -1379,8 +1397,13 @@
                     "Transform Data": {
                         "Translate": [
                             -94.1733169555664,
-                            646.7103881835938,
-                            -169.76742553710938
+                            640.2833251953125,
+                            -176.6344451904297
+                        ],
+                        "Rotate": [
+                            30.0,
+                            0.0,
+                            0.0
                         ],
                         "UniformScale": 5.171724796295166
                     }
@@ -2682,7 +2705,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -11.207197189331055
+                    "value": -11.207197189331056
                 },
                 {
                     "op": "replace",
@@ -2707,12 +2730,12 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 0.000054161275329533964
+                    "value": 0.00005416127532953397
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -3569,7 +3592,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 0.000013306048458616715
+                    "value": 0.000013306048458616717
                 },
                 {
                     "op": "replace",
@@ -3584,7 +3607,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -3796,12 +3819,12 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 15.644824981689453
+                    "value": 15.644824981689451
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -120.04580688476563
+                    "value": -120.04580688476564
                 },
                 {
                     "op": "replace",
@@ -3821,7 +3844,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -4133,7 +4156,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -11.073512077331543
+                    "value": -11.073512077331545
                 },
                 {
                     "op": "replace",
@@ -4148,7 +4171,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 0.000011405884833948221
+                    "value": 0.00001140588483394822
                 },
                 {
                     "op": "replace",
@@ -4158,12 +4181,12 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 0.000019383331164135598
+                    "value": 0.0000193833311641356
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 }
             ]
         },
@@ -4278,7 +4301,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[508804597283]/Components/MoverComponent/m_template/PreserveSpeedRatio",
-                    "value": 0.9800000190734864
+                    "value": 0.9900000095367432
                 }
             ]
         },
@@ -6250,7 +6273,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 2.5822410583496094
+                    "value": 2.58224105834961
                 },
                 {
                     "op": "replace",
@@ -6280,7 +6303,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -6785,7 +6808,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 1.6508979797363281
+                    "value": 1.650897979736328
                 },
                 {
                     "op": "replace",
@@ -6860,7 +6883,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -39.194759368896484
+                    "value": -39.19475936889648
                 },
                 {
                     "op": "replace",
@@ -6870,7 +6893,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -107.53155517578125
+                    "value": -107.53155517578124
                 },
                 {
                     "op": "replace",
@@ -7040,17 +7063,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -7070,7 +7093,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 1.8572731619315164e-7
+                    "value": 1.8572731619315166e-7
                 },
                 {
                     "op": "replace",
@@ -7115,7 +7138,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 }
             ]
         },
@@ -7165,7 +7188,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 402.63458251953125
+                    "value": 402.6345825195313
                 },
                 {
                     "op": "replace",
@@ -7240,12 +7263,12 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 361.29083251953125
+                    "value": 361.2908325195313
                 },
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -99.39656066894531
+                    "value": -99.39656066894533
                 },
                 {
                     "op": "replace",
@@ -7255,7 +7278,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 1.2968649864196777
+                    "value": 1.2968649864196775
                 },
                 {
                     "op": "replace",
@@ -7310,22 +7333,22 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -7400,7 +7423,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -9.694473266601563
+                    "value": -9.694473266601564
                 },
                 {
                     "op": "replace",
@@ -7715,7 +7738,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -7765,7 +7788,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -0.014122486114501953
+                    "value": -0.014122486114501951
                 },
                 {
                     "op": "replace",
@@ -7800,7 +7823,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 404.15057373046875
+                    "value": 404.1505737304687
                 },
                 {
                     "op": "replace",
@@ -7835,17 +7858,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -7900,7 +7923,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 }
             ]
         },
@@ -8030,12 +8053,12 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -36.883968353271484
+                    "value": -36.88396835327149
                 },
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -9.694473266601563
+                    "value": -9.694473266601564
                 },
                 {
                     "op": "replace",
@@ -8135,17 +8158,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -8215,7 +8238,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 }
             ]
         },
@@ -8360,7 +8383,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 2.3639018535614014
+                    "value": 2.363901853561402
                 },
                 {
                     "op": "replace",
@@ -8420,7 +8443,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -8500,7 +8523,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -12.343179702758789
+                    "value": -12.343179702758787
                 },
                 {
                     "op": "replace",
@@ -8525,17 +8548,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -8590,7 +8613,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 }
             ]
         },
@@ -8728,17 +8751,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 },
                 {
                     "op": "replace",
@@ -8808,7 +8831,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 12.294533729553223
+                    "value": 12.294533729553224
                 }
             ]
         },
@@ -8868,7 +8891,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -9.694473266601563
+                    "value": -9.694473266601564
                 },
                 {
                     "op": "replace",
@@ -8953,7 +8976,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -114.19012451171875
+                    "value": -114.19012451171876
                 },
                 {
                     "op": "replace",
@@ -9118,7 +9141,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -11.508993148803711
+                    "value": -11.508993148803713
                 },
                 {
                     "op": "replace",
@@ -9193,7 +9216,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": 0.09021264314651489
+                    "value": 0.09021264314651488
                 },
                 {
                     "op": "replace",
@@ -9298,7 +9321,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 97.61393737792969
+                    "value": 97.61393737792967
                 },
                 {
                     "op": "replace",
@@ -9323,22 +9346,22 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
@@ -9378,7 +9401,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -9403,7 +9426,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 227.19009399414063
+                    "value": 227.19009399414065
                 },
                 {
                     "op": "replace",
@@ -9488,7 +9511,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -0.014122486114501953
+                    "value": -0.014122486114501951
                 },
                 {
                     "op": "replace",
@@ -9553,7 +9576,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -211.59292602539063
+                    "value": -211.59292602539065
                 },
                 {
                     "op": "replace",
@@ -9613,7 +9636,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -0.014122486114501953
+                    "value": -0.014122486114501951
                 },
                 {
                     "op": "replace",
@@ -9658,7 +9681,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 0.9918273091316223
+                    "value": 0.9918273091316224
                 },
                 {
                     "op": "replace",
@@ -9883,7 +9906,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 10.509552001953125
+                    "value": 10.509552001953123
                 },
                 {
                     "op": "replace",
@@ -9898,7 +9921,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/1",
-                    "value": -10.046309471130371
+                    "value": -10.046309471130373
                 },
                 {
                     "op": "replace",
@@ -10013,7 +10036,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -0.014122486114501953
+                    "value": -0.014122486114501951
                 },
                 {
                     "op": "replace",
@@ -10048,7 +10071,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 109.89192199707031
+                    "value": 109.89192199707033
                 },
                 {
                     "op": "replace",
@@ -10093,7 +10116,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 370.30499267578125
+                    "value": 370.3049926757813
                 },
                 {
                     "op": "replace",
@@ -10223,17 +10246,17 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/0",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/1",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/EditorColliderComponent/ShapeConfiguration/Box/Scale/2",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 },
                 {
                     "op": "replace",
@@ -10288,7 +10311,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 13.949310302734375
+                    "value": 13.949310302734377
                 }
             ]
         },
@@ -10343,7 +10366,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -98.40789794921875
+                    "value": -98.40789794921876
                 },
                 {
                     "op": "replace",
@@ -10438,7 +10461,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -96.21186828613281
+                    "value": -96.2118682861328
                 },
                 {
                     "op": "replace",
@@ -10468,7 +10491,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 381.26678466796875
+                    "value": 381.2667846679687
                 },
                 {
                     "op": "replace",
@@ -10613,7 +10636,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 100.64086151123047
+                    "value": 100.64086151123048
                 },
                 {
                     "op": "replace",
@@ -10643,7 +10666,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -10708,7 +10731,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -105.71710205078125
+                    "value": -105.71710205078124
                 },
                 {
                     "op": "replace",
@@ -10753,7 +10776,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -1.2289199829101563
+                    "value": -1.2289199829101565
                 },
                 {
                     "op": "replace",
@@ -10763,7 +10786,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 1.4790171384811401
+                    "value": 1.47901713848114
                 },
                 {
                     "op": "replace",
@@ -10838,7 +10861,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": -12.343179702758789
+                    "value": -12.343179702758787
                 },
                 {
                     "op": "replace",
@@ -10908,7 +10931,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -11338,7 +11361,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 0.0072879791259765625
+                    "value": 0.007287979125976563
                 },
                 {
                     "op": "replace",
@@ -11408,7 +11431,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[438001349348]/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": -0.014122486114501953
+                    "value": -0.014122486114501951
                 },
                 {
                     "op": "replace",
@@ -11443,7 +11466,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/1",
-                    "value": 184.21290588378906
+                    "value": 184.21290588378903
                 },
                 {
                     "op": "replace",
@@ -11538,7 +11561,7 @@
                 {
                     "op": "replace",
                     "path": "/ContainerEntity/Components/TransformComponent/Transform Data/Translate/2",
-                    "value": -26.247018814086914
+                    "value": -26.24701881408691
                 },
                 {
                     "op": "replace",
@@ -11785,7 +11808,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 }
             ]
         },
@@ -11967,7 +11990,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/0",
-                    "value": 0.000013306048458616715
+                    "value": 0.000013306048458616717
                 },
                 {
                     "op": "replace",
@@ -11982,7 +12005,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -12189,7 +12212,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": -11.207197189331055
+                    "value": -11.207197189331056
                 },
                 {
                     "op": "replace",
@@ -12214,12 +12237,12 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Rotate/2",
-                    "value": 0.000054161275329533964
+                    "value": 0.00005416127532953397
                 },
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
@@ -12426,7 +12449,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/Translate/0",
-                    "value": 2.5822410583496094
+                    "value": 2.58224105834961
                 },
                 {
                     "op": "replace",
@@ -12456,7 +12479,7 @@
                 {
                     "op": "replace",
                     "path": "/Entities/Entity_[2910275394628]/Components/TransformComponent/Transform Data/UniformScale",
-                    "value": 1.2662882804870605
+                    "value": 1.2662882804870603
                 },
                 {
                     "op": "replace",
