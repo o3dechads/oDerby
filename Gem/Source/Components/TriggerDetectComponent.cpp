@@ -209,7 +209,7 @@ namespace oDerby
         return currentTransform;
     }
 
-    LmbrCentral::Tags oDerby::TriggerDetectComponent::GetTags(const AZ::EntityId entityId)
+    LmbrCentral::Tags TriggerDetectComponent::GetTags(const AZ::EntityId entityId)
     {
         // @Christian: TODO: [todo][techdebt][tag] Use a proper "gameplay tag" system instead of LmbrCentral's tag component.
         LmbrCentral::Tags result{};

@@ -13,7 +13,10 @@
             },
             "EditorEntitySortComponent": {
                 "$type": "EditorEntitySortComponent",
-                "Id": 11308258569464746462
+                "Id": 11308258569464746462,
+                "Child Entity Order": [
+                    "Entity_[24882113795531]"
+                ]
             },
             "EditorInspectorComponent": {
                 "$type": "EditorInspectorComponent",
@@ -54,6 +57,127 @@
                 "Id": 14062671448056003542,
                 "m_template": {
                     "$type": "oDerby::MainMenuGameStateLevelComponent"
+                }
+            }
+        }
+    },
+    "Entities": {
+        "Entity_[24882113795531]": {
+            "Id": "Entity_[24882113795531]",
+            "Name": "Entity",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 3445114596315061700
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12895899016448380596
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 105824257869806045,
+                    "Child Entity Order": [
+                        "Entity_[24886408762827]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 8128214185796682905
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 10087263534884838963
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 18153129055854443635
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 12453072590744712489
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 16525375185692655916
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 4757573580187575864,
+                    "Parent Entity": "ContainerEntity"
+                }
+            }
+        },
+        "Entity_[24886408762827]": {
+            "Id": "Entity_[24886408762827]",
+            "Name": "UiClick2dSound",
+            "Components": {
+                "AudioCommandComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 18415140357429973512,
+                    "m_template": {
+                        "$type": "AudioCommandComponent"
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 15606940572964843535
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 2858288674807756641
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 3755987452693537303
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 10057969574075405625
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 12817302613194673880
+                },
+                "EditorMiniAudioPlaybackComponent": {
+                    "$type": "EditorMiniAudioPlaybackComponent",
+                    "Id": 1046609191851711272,
+                    "Controller": {
+                        "Config": {
+                            "Sound": {
+                                "assetId": {
+                                    "guid": "{551727DA-9A1E-514D-967E-A4C5B4FEF784}",
+                                    "subId": 1
+                                },
+                                "assetHint": "assets/audio/sleighbe.wav.miniaudio"
+                            },
+                            "Volume": 25.0
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 15188099102033751911
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 2850545049982824739
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 12860965473809023411,
+                    "Tags": [
+                        "oDerby.Audio.UiClick"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 4749432491862105230
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 4777541666518148821,
+                    "Parent Entity": "Entity_[24882113795531]"
                 }
             }
         }

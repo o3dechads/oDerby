@@ -18,6 +18,7 @@
 #include <AzNetworking/ConnectionLayer/ConnectionEnums.h>
 #include <O3deUtils/Core/AzCoreUtils.h>
 #include <CryCommon/ISystem.h>
+#include <oDerby/AudioCommandInterface.h>
 
 namespace oDerby::GameStates
 {
@@ -41,6 +42,8 @@ namespace oDerby::GameStates
 
             AZLOG_INFO(logString.data());
         }
+
+        AudioCommandRequests::PlayAudioByTag(AZ_CRC_CE("oDerby.Audio.UiClick"));
 
         if (actionName == UiActionNames::MainMenu_Play)
         {

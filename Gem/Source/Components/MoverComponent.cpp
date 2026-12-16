@@ -59,7 +59,7 @@ namespace oDerby
                     ->Attribute(AZ::Edit::Attributes::Icon, "Icons/Components/Component_Placeholder.svg")
                     ->Attribute(AZ::Edit::Attributes::AppearsInAddComponentMenu, AZ_CRC_CE("Game"))
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_queryOriginEntityRef, "QueryOriginEntityRef", "")
-                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedX, "MoveInput SpeedX", "")
+                    ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedX, "MoveInputSpeedX", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_moveInputSpeedY, "MoveInputSpeedY", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_slideForwardDir, "SlideForwardDir", "")
                     ->DataElement(AZ::Edit::UIHandlers::Default, &MoverComponent::m_autoSlideSpeed, "AutoSlideSpeed", "")

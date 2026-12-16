@@ -19,6 +19,7 @@
 #include <O3deUtils/Core/AzCoreUtils.h>
 #include <CryCommon/ISystem.h>
 #include <GameState/GameStateRequestBus.h>
+#include <oDerby/AudioCommandInterface.h>
 
 namespace oDerby::GameStates
 {
@@ -42,6 +43,8 @@ namespace oDerby::GameStates
 
             AZLOG_INFO(logString.data());
         }
+
+        AudioCommandRequests::PlayAudioByTag(AZ_CRC_CE("oDerby.Audio.UiClick"));
 
         // @Christian: [editor] Usages of the GameState gem are disabled in editor because the GameState gem does not provide an editor version of their target. So
         // their system component does not activate or anything.

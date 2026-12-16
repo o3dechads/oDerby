@@ -46,6 +46,7 @@ ly_add_target(
             AZ::AzNetworking
             Gem::GameState
             Gem::LmbrCentral.API
+            Gem::MiniAudio.API
 )
 
 # Add our actual ".API" targets.
@@ -130,6 +131,7 @@ ly_add_target(
             Gem::Atom_AtomBridge.Static
             Legacy::CryCommon
             Gem::PhysX
+            Gem::O3DEMiniAudio
 )
 
 # Add our ".Private.Object" targets. @Christian: TODO: [todo][techdebt][cmake][multiplayer] Support multiplayer compile definitions (`AZ_TRAIT_CLIENT` and `AZ_TRAIT_SERVER`) without needing to depend on the multiplayer gem?

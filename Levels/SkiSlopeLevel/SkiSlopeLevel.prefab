@@ -46,7 +46,8 @@
                     "Instance_[22168926396944]/ContainerEntity",
                     "Entity_[1883926648764]",
                     "Entity_[59427767689744]",
-                    "Entity_[85103082185232]"
+                    "Entity_[85103082185232]",
+                    "Entity_[2914153401069]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -199,8 +200,15 @@
         },
         "Entity_[1883926648764]": {
             "Id": "Entity_[1883926648764]",
-            "Name": "AudioPlayer",
+            "Name": "Wind2dSound",
             "Components": {
+                "AudioCommandComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 9219331155166632005,
+                    "m_template": {
+                        "$type": "AudioCommandComponent"
+                    }
+                },
                 "EditorDisabledCompositionComponent": {
                     "$type": "EditorDisabledCompositionComponent",
                     "Id": 4388098458968842018
@@ -246,6 +254,13 @@
                 "EditorPendingCompositionComponent": {
                     "$type": "EditorPendingCompositionComponent",
                     "Id": 12052548308291986512
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 12595882175513501707,
+                    "Tags": [
+                        "oDerby.Audio.Wind"
+                    ]
                 },
                 "EditorVisibilityComponent": {
                     "$type": "EditorVisibilityComponent",
@@ -682,6 +697,79 @@
                             179.99989318847656
                         ]
                     }
+                }
+            }
+        },
+        "Entity_[2914153401069]": {
+            "Id": "Entity_[2914153401069]",
+            "Name": "UiClick2dSound",
+            "Components": {
+                "AudioCommandComponent": {
+                    "$type": "GenericComponentWrapper",
+                    "Id": 13336491626033507950,
+                    "m_template": {
+                        "$type": "AudioCommandComponent"
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 17441217798050330016
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 15337920403272051958
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6669839582241005501
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 15573436038897461499
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 17485696618199835377
+                },
+                "EditorMiniAudioPlaybackComponent": {
+                    "$type": "EditorMiniAudioPlaybackComponent",
+                    "Id": 624266715386056448,
+                    "Controller": {
+                        "Config": {
+                            "Sound": {
+                                "assetId": {
+                                    "guid": "{551727DA-9A1E-514D-967E-A4C5B4FEF784}",
+                                    "subId": 1
+                                },
+                                "assetHint": "assets/audio/sleighbe.wav.miniaudio"
+                            },
+                            "Volume": 10.0
+                        }
+                    }
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 8426349723706597011
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 2708760433063930944
+                },
+                "EditorTagComponent": {
+                    "$type": "EditorTagComponent",
+                    "Id": 13897506944969252447,
+                    "Tags": [
+                        "oDerby.Audio.UiClick"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 2288994567429729790
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 3872738513932869633,
+                    "Parent Entity": "ContainerEntity"
                 }
             }
         },

@@ -12,4 +12,5 @@ list(APPEND FILES
     Include/oDerby/MoverInterface.h
     Include/oDerby/MoverNetworkInputInterface.h
     Include/oDerby/TriggerDetectInterface.h
+    Include/oDerby/AudioCommandInterface.h
 )

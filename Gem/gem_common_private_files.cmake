@@ -22,4 +22,6 @@ list(APPEND FILES
     Source/Components/TriggerDetectComponent.cpp
     Source/GameStates/GameOver.h
     Source/GameStates/GameOver.cpp
+    Source/Components/AudioCommandComponent.h
+    Source/Components/AudioCommandComponent.cpp
 )
