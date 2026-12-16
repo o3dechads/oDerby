@@ -15,7 +15,8 @@
                 "$type": "EditorEntitySortComponent",
                 "Id": 11308258569464746462,
                 "Child Entity Order": [
-                    "Entity_[24882113795531]"
+                    "Entity_[24882113795531]",
+                    "Entity_[906867676845]"
                 ]
             },
             "EditorInspectorComponent": {
@@ -78,7 +79,9 @@
                     "$type": "EditorEntitySortComponent",
                     "Id": 105824257869806045,
                     "Child Entity Order": [
-                        "Entity_[24886408762827]"
+                        "Entity_[24886408762827]",
+                        "Entity_[666349508269]",
+                        "Entity_[915457611437]"
                     ]
                 },
                 "EditorInspectorComponent": {
@@ -178,6 +181,587 @@
                     "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
                     "Id": 4777541666518148821,
                     "Parent Entity": "Entity_[24882113795531]"
+                }
+            }
+        },
+        "Entity_[378586699437]": {
+            "Id": "Entity_[378586699437]",
+            "Name": "PrettyBG",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 17354783143183882665,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 284301017
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10020211301167769977
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 15190743396802826255
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6428895416785456497
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4899686986255626798
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 537684705446867339
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 7210112240898794424,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": {
+                                "{}": {
+                                    "MaterialAsset": {
+                                        "assetId": {
+                                            "guid": "{C0556213-1E1C-5AC7-ABAC-9B3AADF7D7A9}"
+                                        },
+                                        "assetHint": "assets/art/grocking/mountainsskyground.azmaterial"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorNonUniformScaleComponent": {
+                    "$type": "EditorNonUniformScaleComponent",
+                    "Id": 18393231529935677827,
+                    "NonUniformScale": [
+                        1.0,
+                        0.28125,
+                        0.28125
+                    ]
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1716599126168868353
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 9094460436153277409
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 14024701439235633327
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11842268612302129102,
+                    "Parent Entity": "Entity_[915457611437]",
+                    "Transform Data": {
+                        "Translate": [
+                            0.0,
+                            12.806499481201172,
+                            0.0
+                        ],
+                        "UniformScale": 20.0
+                    }
+                }
+            }
+        },
+        "Entity_[666349508269]": {
+            "Id": "Entity_[666349508269]",
+            "Name": "Camera",
+            "Components": {
+                "EditorCameraComponent": {
+                    "$type": "{CA11DA46-29FF-4083-B5F6-E02C3A8C3A3D} EditorCameraComponent",
+                    "Id": 786151371586292285,
+                    "Controller": {
+                        "Configuration": {
+                            "Orthographic": true
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10492989685755066203
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 12416418810259970528
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 5553694504358303221
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 6277833744113074291
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 8903264416669693035
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 10038034799018158965
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 18104028299664173999
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 6763762023058980199
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 3606094229093603611,
+                    "Parent Entity": "Entity_[24882113795531]"
+                }
+            }
+        },
+        "Entity_[906867676845]": {
+            "Id": "Entity_[906867676845]",
+            "Name": "SlideBG",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 9965442136273217529
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 14184489436840546757
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 15269385946071183253
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 16611855081033521584
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 10168875266566000996
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 12420944297015740636
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 5747301154167976161
+                },
+                "EditorSequenceComponent": {
+                    "$type": "EditorSequenceComponent",
+                    "Id": 8465641666452121637,
+                    "Sequence": {
+                        "$type": "CAnimSequence",
+                        "Name": "SlideBG",
+                        "SequenceEntityId": "Entity_[906867676845]",
+                        "ID": 1,
+                        "Nodes": [
+                            {
+                                "$type": "CAnimAzEntityNode",
+                                "ID": 1,
+                                "Name": "BgWrapper",
+                                "Entity": "Entity_[915457611437]"
+                            },
+                            {
+                                "$type": "CAnimComponentNode",
+                                "ID": 2,
+                                "Name": "Transform",
+                                "Tracks": [
+                                    {
+                                        "$type": "CCompoundSplineTrack",
+                                        "Flags": 0,
+                                        "ParamType": {
+                                            "Type": 1,
+                                            "Name": "Position"
+                                        },
+                                        "NumSubTracks": 3,
+                                        "SubTracks": [
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 51
+                                                },
+                                                "Spline": {
+                                                    "Keys": [
+                                                        {
+                                                            "flags": 73,
+                                                            "ds": {
+                                                                "x": 1.0
+                                                            },
+                                                            "dd": {
+                                                                "x": 1.0
+                                                            }
+                                                        },
+                                                        {
+                                                            "time": 4.0,
+                                                            "flags": 65609,
+                                                            "value": {
+                                                                "x": 4.0,
+                                                                "y": -20.0
+                                                            },
+                                                            "ds": {
+                                                                "x": 1.3333333730697632
+                                                            },
+                                                            "dd": {
+                                                                "x": 1.3333333730697632
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                "Id": 2
+                                            },
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 52
+                                                },
+                                                "Id": 3
+                                            },
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 53
+                                                },
+                                                "Id": 4
+                                            },
+                                            null
+                                        ],
+                                        "SubTrackNames": [
+                                            "X",
+                                            "Y",
+                                            "Z",
+                                            "W"
+                                        ],
+                                        "ValueType": 1,
+                                        "Expanded": true,
+                                        "Id": 1
+                                    },
+                                    {
+                                        "$type": "CCompoundSplineTrack",
+                                        "Flags": 0,
+                                        "ParamType": {
+                                            "Type": 2,
+                                            "Name": "Rotation"
+                                        },
+                                        "NumSubTracks": 3,
+                                        "SubTracks": [
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 54
+                                                },
+                                                "Id": 6
+                                            },
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 55
+                                                },
+                                                "Id": 7
+                                            },
+                                            {
+                                                "$type": "TAnimSplineTrack<Vec2>",
+                                                "ParamType": {
+                                                    "Type": 56
+                                                },
+                                                "Id": 8
+                                            },
+                                            null
+                                        ],
+                                        "SubTrackNames": [
+                                            "Pitch",
+                                            "Roll",
+                                            "Yaw",
+                                            "W"
+                                        ],
+                                        "ValueType": 2,
+                                        "Id": 5
+                                    }
+                                ],
+                                "Parent": 1,
+                                "ComponentID": 5098173180337084098,
+                                "ComponentTypeID": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0}"
+                            }
+                        ]
+                    }
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 3221190477851425475
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 15630284470836054969,
+                    "Parent Entity": "ContainerEntity",
+                    "Transform Data": {
+                        "Translate": [
+                            2.5929102897644043,
+                            15.112987518310547,
+                            -1.095416784286499
+                        ]
+                    }
+                }
+            }
+        },
+        "Entity_[915457611437]": {
+            "Id": "Entity_[915457611437]",
+            "Name": "BgWrapper",
+            "Components": {
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 12981523124658064898
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 6030987965181219288
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 17614779862260351242,
+                    "Child Entity Order": [
+                        "Entity_[378586699437]",
+                        "Entity_[932637480621]",
+                        "Entity_[919752578733]"
+                    ]
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 5005495536401874346
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 4469052319117377819
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 7225889950492546812
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 8439572584038663156
+                },
+                "EditorSequenceAgentComponent": {
+                    "$type": "EditorSequenceAgentComponent",
+                    "Id": 3838347565822284507,
+                    "SequenceComponentEntityIds": [
+                        "Entity_[906867676845]"
+                    ]
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 8954559132319193046
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 5098173180337084098,
+                    "Parent Entity": "Entity_[24882113795531]",
+                    "Transform Data": {
+                        "Translate": [
+                            -19.993389129638672,
+                            0.0,
+                            0.0
+                        ]
+                    }
+                }
+            }
+        },
+        "Entity_[919752578733]": {
+            "Id": "Entity_[919752578733]",
+            "Name": "PrettyBG",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 17354783143183882665,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 284301017
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10020211301167769977
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 15190743396802826255
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6428895416785456497
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4899686986255626798
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 537684705446867339
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 7210112240898794424,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": {
+                                "{}": {
+                                    "MaterialAsset": {
+                                        "assetId": {
+                                            "guid": "{C0556213-1E1C-5AC7-ABAC-9B3AADF7D7A9}"
+                                        },
+                                        "assetHint": "assets/art/grocking/mountainsskyground.azmaterial"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorNonUniformScaleComponent": {
+                    "$type": "EditorNonUniformScaleComponent",
+                    "Id": 18393231529935677827,
+                    "NonUniformScale": [
+                        1.0,
+                        0.28125,
+                        0.28125
+                    ]
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1716599126168868353
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 9094460436153277409
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 14024701439235633327
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11842268612302129102,
+                    "Parent Entity": "Entity_[915457611437]",
+                    "Transform Data": {
+                        "Translate": [
+                            19.990501403808594,
+                            12.806499481201172,
+                            0.0
+                        ],
+                        "UniformScale": 20.0
+                    }
+                }
+            }
+        },
+        "Entity_[932637480621]": {
+            "Id": "Entity_[932637480621]",
+            "Name": "PrettyBG",
+            "Components": {
+                "AZ::Render::EditorMeshComponent": {
+                    "$type": "AZ::Render::EditorMeshComponent",
+                    "Id": 17354783143183882665,
+                    "Controller": {
+                        "Configuration": {
+                            "ModelAsset": {
+                                "assetId": {
+                                    "guid": "{C15CD465-9589-56ED-945F-8416FA4798A3}",
+                                    "subId": 284301017
+                                },
+                                "assetHint": "objects/_primitives/_box_1x1.fbx.azmodel"
+                            }
+                        }
+                    }
+                },
+                "EditorDisabledCompositionComponent": {
+                    "$type": "EditorDisabledCompositionComponent",
+                    "Id": 10020211301167769977
+                },
+                "EditorEntityIconComponent": {
+                    "$type": "EditorEntityIconComponent",
+                    "Id": 15190743396802826255
+                },
+                "EditorEntitySortComponent": {
+                    "$type": "EditorEntitySortComponent",
+                    "Id": 6428895416785456497
+                },
+                "EditorInspectorComponent": {
+                    "$type": "EditorInspectorComponent",
+                    "Id": 4899686986255626798
+                },
+                "EditorLockComponent": {
+                    "$type": "EditorLockComponent",
+                    "Id": 537684705446867339
+                },
+                "EditorMaterialComponent": {
+                    "$type": "EditorMaterialComponent",
+                    "Id": 7210112240898794424,
+                    "Controller": {
+                        "Configuration": {
+                            "materials": {
+                                "{}": {
+                                    "MaterialAsset": {
+                                        "assetId": {
+                                            "guid": "{C0556213-1E1C-5AC7-ABAC-9B3AADF7D7A9}"
+                                        },
+                                        "assetHint": "assets/art/grocking/mountainsskyground.azmaterial"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "EditorNonUniformScaleComponent": {
+                    "$type": "EditorNonUniformScaleComponent",
+                    "Id": 18393231529935677827,
+                    "NonUniformScale": [
+                        1.0,
+                        0.28125,
+                        0.28125
+                    ]
+                },
+                "EditorOnlyEntityComponent": {
+                    "$type": "EditorOnlyEntityComponent",
+                    "Id": 1716599126168868353
+                },
+                "EditorPendingCompositionComponent": {
+                    "$type": "EditorPendingCompositionComponent",
+                    "Id": 9094460436153277409
+                },
+                "EditorVisibilityComponent": {
+                    "$type": "EditorVisibilityComponent",
+                    "Id": 14024701439235633327
+                },
+                "TransformComponent": {
+                    "$type": "{27F1E1A1-8D9D-4C3B-BD3A-AFB9762449C0} TransformComponent",
+                    "Id": 11842268612302129102,
+                    "Parent Entity": "Entity_[915457611437]",
+                    "Transform Data": {
+                        "Translate": [
+                            -19.799537658691406,
+                            12.806499481201172,
+                            0.0
+                        ],
+                        "UniformScale": 20.0
+                    }
                 }
             }
         }
